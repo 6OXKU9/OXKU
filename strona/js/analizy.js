@@ -24,6 +24,32 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-01-nasdaq", instrument: "nasdaq", data: "2026-12-01", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "Nasdaq 100 odbija na fali AI, celem 27 749", tytul_en: "Nasdaq 100 rebounds on AI, eyeing 27,749",
+    lead: "Nasdaq 100 wzrósł w poniedziałek o 1,3% do 27 065 (CNBC), a we wtorek kontrakty zyskują ponad 1%. Dopóki indeks jest nad piątkowym minimum 26 167, bazą jest wzrost do 27 749.",
+    lead_en: "The Nasdaq 100 rose 1.3% on Monday to 27,065 (CNBC), and futures gain more than 1% on Tuesday. While the index stays above Friday's low of 26,167, a rise to 27,749 is the base case.",
+    poziomy: { cena: 27065.4, opory: [27749.3, 28295.8], wsparcia: [26166.9, 25935.5] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 27 749,30 (maksimum z 19 listopada), a wyżej do 28 295,80 (maksimum z 13 listopada).", tekst_en: "Base case: a rise to 27,749.30 (the 19 November high), and higher to 28,295.80 (the 13 November high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 26 166,90 (minimum z 27 listopada) unieważnia scenariusz; dalej wsparciem jest 25 935,50.", tekst_en: "A daily close below 26,166.90 (the 27 November low) invalidates the setup; further support is 25,935.50." }
+    ],
+    tresc: [
+      "Nasdaq 100 zamknął się w poniedziałek na 27 065,40, powyżej poziomu unieważnienia 27 019, więc poprzednia analiza spadkowa została rozliczona jako nietrafiona.",
+      "Odbicie prowadzą spółki infrastruktury AI i producenci chipów; to trzecia z rzędu wzrostowa sesja kontraktów przed wystąpieniem szefa Nvidii w Kongresie. Ryzykiem jest silny dolar i wyceniana na grudzień podwyżka stóp Fed, a w piątek raport z rynku pracy.",
+      "Cele 27 749,30 i 28 295,80 to maksima z 19 i 13 listopada (CNBC). Pomijamy bliższą 20-sesyjną średnią około 27 207, bo leży zbyt blisko ceny. Unieważnienie to piątkowe minimum 26 166,90."
+    ],
+    tresc_en: [
+      "The Nasdaq 100 closed Monday at 27,065.40, above the 27,019 invalidation level, so the previous bearish analysis was settled as a miss.",
+      "The rebound is led by AI infrastructure and chip stocks; futures are up for a third straight session ahead of Nvidia's CEO testifying to Congress. The risks are the strong dollar, the Fed hike priced for December and Friday's jobs report.",
+      "The 27,749.30 and 28,295.80 targets are the 19 and 13 November highs (CNBC). We skip the nearer 20-session average around 27,207 because it sits too close to the price. The invalidation is Friday's low of 26,166.90."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: US Stocks Extend Rebound, US Futures Rebound Further (30 lis – 1 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne Nasdaq 100 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.NDX" }
+    ]
+  },
+  {
     id: "2026-11-27-dax", instrument: "dax", data: "2026-11-27", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "DAX odbija od minimum, celem 25 946", tytul_en: "DAX rebounds from its low, eyeing 25,946",
@@ -109,6 +135,7 @@ window.ANALIZY = [
     lead: "Nasdaq 100 stracił we wtorek około 2% i zamknął się na 26 214 (CNBC), oddając dużą część poniedziałkowego wzrostu o 6,9%. Dopóki indeks jest pod 27 019, bazą jest powrót do listopadowego minimum 24 911.",
     lead_en: "The Nasdaq 100 lost about 2% on Tuesday and closed at 26,214 (CNBC), giving back much of Monday's 6.9% gain. While the index stays below 27,019, a return to the November low of 24,911 is the base case.",
     poziomy: { cena: 26135, opory: [27018.9, 27749.3], wsparcia: [24910.5] },
+    wynik: { status: "nietrafiona", data: "2026-11-30", komentarz: "30 lis Nasdaq 100 zamknął się na 27 065,40, powyżej poziomu unieważnienia R1 27 018,90; najniższe minimum od publikacji, 24 970,70 z 25 lis, nie dotknęło celu S1 24 910,50. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 30 Nov the Nasdaq 100 closed at 27,065.40, above the R1 invalidation level of 27,018.90; the lowest low since publication, 24,970.70 on 25 Nov, did not touch the S1 target of 24,910.50. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 24 910,50 (minimum z 20 listopada).", tekst_en: "Base case: a fall to 24,910.50 (the 20 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 27 018,90 (maksimum z 23 listopada) unieważnia scenariusz; dalej oporem jest 27 749,30.", tekst_en: "A daily close above 27,018.90 (the 23 November high) invalidates the setup; further resistance is 27,749.30." }
