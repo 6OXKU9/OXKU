@@ -24,6 +24,84 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-02-ropa", instrument: "wti", data: "2026-12-02", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "Ropa WTI odbija na napięciach w Zatoce, celem 89,15", tytul_en: "WTI crude rebounds on Gulf tensions, eyeing 89.15",
+    lead: "Ropa WTI zyskała we wtorek 4,9% do 86,41 USD (CNBC) po atakach na tankowce w cieśninie Ormuz, a w środę rano trzyma się powyżej 86. Dopóki cena jest nad poniedziałkowym minimum 82,28, bazą jest ruch do 89,15.",
+    lead_en: "WTI crude gained 4.9% on Tuesday to $86.41 (CNBC) after attacks on tankers in the Strait of Hormuz, and holds above 86 on Wednesday morning. While the price stays above Monday's low of 82.28, a move to 89.15 is the base case.",
+    poziomy: { cena: 86.41, opory: [89.15, 91.42], wsparcia: [82.28, 79.07] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 89,15 (maksimum z 12 listopada), a wyżej do 91,42 (maksimum z 9 listopada).", tekst_en: "Base case: a rise to 89.15 (the 12 November high), and higher to 91.42 (the 9 November high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 82,28 (minimum z 30 listopada) unieważnia scenariusz; dalej wsparciem jest 79,07.", tekst_en: "A daily close below 82.28 (the 30 November low) invalidates the setup; further support is 79.07." }
+    ],
+    tresc: [
+      "Ropa WTI zamknęła się we wtorek na 86,41, powyżej poziomu unieważnienia 83,95, więc poprzednia analiza spadkowa została rozliczona jako nietrafiona.",
+      "Wzrost napędzają ataki na tankowce w cieśninie Ormuz i przechwycenia rakiet w Jemenie. Przeciw przemawia prognozowana nadwyżka podaży i decyzja OPEC+ o odłożeniu zmian w wydobyciu do czerwca 2027; w listopadzie ropa straciła blisko 20%.",
+      "Cele 89,15 i 91,42 to maksima z 12 i 9 listopada (CNBC). Pomijamy bliższe wtorkowe maksimum 87,09 i 20-sesyjną średnią około 86,1, bo leżą zbyt blisko ceny. Unieważnienie to poniedziałkowe minimum 82,28."
+    ],
+    tresc_en: [
+      "WTI crude closed Tuesday at 86.41, above the 83.95 invalidation level, so the previous bearish analysis was settled as a miss.",
+      "The rise is driven by attacks on tankers in the Strait of Hormuz and missile interceptions over Yemen. Against it are the projected supply surplus and the OPEC+ decision to postpone output changes until June 2027; crude lost nearly 20% in November.",
+      "The 89.15 and 91.42 targets are the 12 and 9 November highs (CNBC). We skip the nearer Tuesday high of 87.09 and the 20-session average around 86.1 because they sit too close to the price. The invalidation is Monday's low of 82.28."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: Oil Extends Rebound, ropa trzyma się nad 86 USD (1–2 gru 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+      { nazwa: "CNBC: świece dzienne ropy WTI (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/@CL.1" }
+    ]
+  },
+  {
+    id: "2026-12-02-usdjpy", instrument: "usdjpy", data: "2026-12-02", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "USD/JPY wybija się nad 160, celem 162,83", tytul_en: "USD/JPY breaks above 160, eyeing 162.83",
+    lead: "USD/JPY zamknął się we wtorek na 160,81 (CNBC), pierwszy raz od lipca powyżej 160, przy dolarze na najwyższym poziomie od marca 2025. Dopóki kurs jest nad minimum z 20 listopada 158,40, bazą jest ruch do 162,83.",
+    lead_en: "USD/JPY closed Tuesday at 160.81 (CNBC), above 160 for the first time since July, with the dollar at its highest since March 2025. While the rate stays above the 20 November low of 158.40, a move to 162.83 is the base case.",
+    poziomy: { cena: 160.81, opory: [162.83, 163.98], wsparcia: [158.4, 157.21] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 162,83 (maksimum z 1 lipca), a wyżej do 163,98 (maksimum z 23 lipca).", tekst_en: "Base case: a rise to 162.83 (the 1 July high), and higher to 163.98 (the 23 July high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 158,40 (minimum z 20 listopada) unieważnia scenariusz; dalej wsparciem jest 157,21.", tekst_en: "A daily close below 158.40 (the 20 November low) invalidates the setup; further support is 157.21." }
+    ],
+    tresc: [
+      "USD/JPY zamknął się we wtorek na 160,81, powyżej górnej granicy zakresu 160, więc poprzednia analiza neutralna została rozliczona jako nietrafiona.",
+      "Dolar zyskuje po mocnych danych ISM i JOLTS, a rynek wycenia około 88% szans na grudniową podwyżkę stóp Fed o 25 pb. Ryzykiem dla scenariusza jest możliwa reakcja władz Japonii na słabość jena oraz piątkowy raport z rynku pracy.",
+      "Cele 162,83 i 163,98 to maksima z 1 i 23 lipca (CNBC). Pomijamy bliższe wtorkowe maksimum 160,89 i poniedziałkowe minimum 159,36, bo leżą zbyt blisko ceny. Unieważnienie to minimum z 20 listopada 158,40."
+    ],
+    tresc_en: [
+      "USD/JPY closed Tuesday at 160.81, above the 160 upper bound of its range, so the previous neutral analysis was settled as a miss.",
+      "The dollar gains after strong ISM and JOLTS data, and markets price about an 88% chance of a 25bp Fed hike in December. Risks to the setup are a possible response from Japanese authorities to yen weakness and Friday's jobs report.",
+      "The 162.83 and 163.98 targets are the 1 and 23 July highs (CNBC). We skip the nearer Tuesday high of 160.89 and Monday's low of 159.36 because they sit too close to the price. The invalidation is the 20 November low of 158.40."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: dolar zmierza w stronę 105 (2 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "CNBC: świece dzienne USD/JPY (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/JPY=" }
+    ]
+  },
+  {
+    id: "2026-12-02-usdpln", instrument: "usdpln", data: "2026-12-02", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "USD/PLN pod szczytem 4,1127, celem 4,0114", tytul_en: "USD/PLN below the 4.1127 peak, eyeing 4.0114",
+    lead: "USD/PLN zamknął się we wtorek na 4,0877 (CNBC), po wycofaniu z poniedziałkowego szczytu 4,1127. Dopóki kurs nie zamknie się nad tym szczytem, bazą jest powrót do 20-sesyjnej średniej około 4,0114.",
+    lead_en: "USD/PLN closed Tuesday at 4.0877 (CNBC), after pulling back from Monday's 4.1127 peak. Unless the rate closes above that peak, a return to the 20-session average around 4.0114 is the base case.",
+    poziomy: { cena: 4.0877, opory: [4.1127], wsparcia: [4.0114, 3.9957] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 4,0114 (20-sesyjna średnia), a niżej do 3,9957 (minimum z 18 listopada).", tekst_en: "Base case: a fall to 4.0114 (the 20-session average), and lower to 3.9957 (the 18 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 4,1127 (maksimum z 30 listopada, najwyższe w danych od maja) unieważnia scenariusz.", tekst_en: "A daily close above 4.1127 (the 30 November high, the highest in the data since May) invalidates the setup." }
+    ],
+    tresc: [
+      "USD/PLN zamknął się w poniedziałek na 4,0975, powyżej poziomu unieważnienia 4,0864, więc poprzednia analiza spadkowa została rozliczona jako nietrafiona.",
+      "Złoty słabnie razem z euro przy dolarze na najwyższym poziomie od marca 2025, ale we wtorek kurs cofnął się z poniedziałkowego szczytu. Inflacja w strefie euro spadła w listopadzie do 3,7% (oczekiwano 3,9%). Ryzykiem jest dalsze umocnienie dolara przed piątkowym raportem z rynku pracy.",
+      "Cel 4,0114 to 20-sesyjna średnia, a 3,9957 to minimum z 18 listopada (CNBC). Unieważnienie to poniedziałkowe maksimum 4,1127, tylko około 0,6% nad ceną, bo w danych nie ma wyższego poziomu."
+    ],
+    tresc_en: [
+      "USD/PLN closed Monday at 4.0975, above the 4.0864 invalidation level, so the previous bearish analysis was settled as a miss.",
+      "The zloty weakens along with the euro as the dollar sits at its highest since March 2025, but on Tuesday the rate pulled back from Monday's peak. Euro area inflation fell to 3.7% in November (3.9% expected). The risk is further dollar strength ahead of Friday's jobs report.",
+      "The 4.0114 target is the 20-session average, and 3.9957 is the 18 November low (CNBC). The invalidation is Monday's high of 4.1127, only about 0.6% above the price, because the data has no higher level."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: inflacja w strefie euro (listopad 2026), dolar (2 gru 2026)", url: "https://tradingeconomics.com/euro-area/inflation-cpi" },
+      { nazwa: "CNBC: świece dzienne USD/PLN (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/PLN=" }
+    ]
+  },
+  {
     id: "2026-12-01-nasdaq", instrument: "nasdaq", data: "2026-12-01", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "Nasdaq 100 odbija na fali AI, celem 27 749", tytul_en: "Nasdaq 100 rebounds on AI, eyeing 27,749",
@@ -296,6 +374,7 @@ window.ANALIZY = [
     lead: "Ropa WTI spadła we wtorek poniżej 80 USD, najniżej od trzech miesięcy, na nadziejach na porozumienie USA z Iranem. Dopóki cena jest pod 83,95, bazą jest spadek do 77,78.",
     lead_en: "WTI crude fell below $80 on Tuesday, a three-month low, on hopes of a US-Iran deal. While the price stays below 83.95, a fall to 77.78 is the base case.",
     poziomy: { cena: 79.8, opory: [83.95, 85.95], wsparcia: [77.78, 74.24] },
+    wynik: { status: "nietrafiona", data: "2026-12-01", komentarz: "1 gru ropa WTI zamknęła się na 86,41, powyżej poziomu unieważnienia R1 83,95; najniższe minimum od publikacji, 79,07 z 24 lis, nie dotknęło celu S1 77,78. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 1 Dec WTI crude closed at 86.41, above the R1 invalidation level of 83.95; the lowest low since publication, 79.07 on 24 Nov, did not touch the S1 target of 77.78. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 77,78 (minimum z 28 lipca), a niżej do 74,24 (minimum z 5 sierpnia).", tekst_en: "Base case: a fall to 77.78 (the 28 July low), and lower to 74.24 (the 5 August low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 83,95 (maksimum z 23 listopada) unieważnia scenariusz; dalej oporem jest 85,95.", tekst_en: "A daily close above 83.95 (the 23 November high) invalidates the setup; further resistance is 85.95." }
@@ -322,6 +401,7 @@ window.ANALIZY = [
     lead: "USD/PLN wzrósł w dwa tygodnie o ponad 3% do 4,0864 (CNBC) i jest wysoko nad 20-sesyjną średnią 3,97, a dolar we wtorek przestał się umacniać. Dopóki kurs jest pod 4,0864, bazą jest korekta do 4,0092.",
     lead_en: "USD/PLN rose more than 3% in two weeks to 4.0864 (CNBC) and sits well above its 20-day average of 3.97, while the dollar stopped strengthening on Tuesday. While the rate stays below 4.0864, a pullback to 4.0092 is the base case.",
     poziomy: { cena: 4.075, opory: [4.0864], wsparcia: [4.0092, 3.9957] },
+    wynik: { status: "nietrafiona", data: "2026-11-30", komentarz: "30 lis USD/PLN zamknął się na 4,0975, powyżej poziomu unieważnienia R1 4,0864; najniższe minimum od publikacji, 4,0579 z 24 lis, nie dotknęło celu S1 4,0092. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 30 Nov USD/PLN closed at 4.0975, above the R1 invalidation level of 4.0864; the lowest low since publication, 4.0579 on 24 Nov, did not touch the S1 target of 4.0092. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo korekta do 4,0092 (minimum z 19 listopada), a niżej do 3,9957 (minimum z 18 listopada).", tekst_en: "Base case: a pullback to 4.0092 (the 19 November low), and lower to 3.9957 (the 18 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 4,0864 (maksimum z 23 listopada) unieważnia scenariusz.", tekst_en: "A daily close above 4.0864 (the 23 November high) invalidates the setup." }
@@ -600,6 +680,7 @@ window.ANALIZY = [
     lead: "USD/JPY zamknął piątek na 158,53 (CNBC), a rano kosztuje około 158,95. Poziom 160 zatrzymywał kurs przez cały zeszły tydzień, a rynek ogranicza zakłady na agresywne podwyżki Fed, więc bazą jest ruch w zakresie 157,21–160.",
     lead_en: "USD/JPY closed Friday at 158.53 (CNBC) and costs around 158.95 this morning. The 160 level capped the pair all last week, and markets trim bets on aggressive Fed hikes, so trading within the 157.21–160 range is the base case.",
     poziomy: { cena: 158.95, opory: [160], wsparcia: [157.21] },
+    wynik: { status: "nietrafiona", data: "2026-12-01", komentarz: "1 gru USD/JPY zamknął się na 160,81, powyżej górnej granicy zakresu 160. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 1 Dec USD/JPY closed at 160.81, above the 160 upper bound of the range. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "neutralny", tekst: "Bazowo kurs zostaje między 157,21 (minimum z 6 listopada) a 160 (bariera według The Concept Trader) do końca horyzontu.", tekst_en: "Base case: the pair stays between 157.21 (the 6 November low) and 160 (the barrier according to The Concept Trader) until the end of the horizon." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 160 albo poniżej 157,21 unieważnia scenariusz.", tekst_en: "A daily close above 160 or below 157.21 invalidates the setup." }
