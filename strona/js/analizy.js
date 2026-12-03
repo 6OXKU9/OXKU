@@ -24,6 +24,58 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-03-sp500", instrument: "sp500", data: "2026-12-03", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "S&P 500 nad 7 400, celem 7 516", tytul_en: "S&P 500 above 7,400, eyeing 7,516",
+    lead: "S&P 500 zamknął środę na 7 401 (CNBC), po trzech sesjach odbicia od listopadowego dołka. Dopóki indeks jest nad poniedziałkowym minimum 7 305, bazą jest ruch do 7 516.",
+    lead_en: "The S&P 500 closed Wednesday at 7,401 (CNBC), after three sessions of rebound from the November low. While the index stays above Monday's low of 7,305, a move to 7,516 is the base case.",
+    poziomy: { cena: 7401.26, opory: [7515.6, 7621.78], wsparcia: [7304.94, 7211.46] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 7 515,60 (maksimum z 16 listopada), a wyżej do 7 621,78 (maksimum z 13 listopada).", tekst_en: "Base case: a rise to 7,515.60 (the 16 November high), and higher to 7,621.78 (the 13 November high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 7 304,94 (minimum z 30 listopada) unieważnia scenariusz; dalej wsparciem jest 7 211,46.", tekst_en: "A daily close below 7,304.94 (the 30 November low) invalidates the setup; further support is 7,211.46." }
+    ],
+    tresc: [
+      "S&P 500 dotarł 1 grudnia do 7 417,36, powyżej celu 7 415,64, więc poprzednia analiza wzrostowa została rozliczona jako trafiona.",
+      "Indeks utrzymuje się nad 7 400 mimo przeceny producentów chipów po wystąpieniu szefa Nvidii w Kongresie. Ryzykiem są wyceniana na grudzień podwyżka stóp Fed, dolar na 21-miesięcznym szczycie i piątkowy raport z rynku pracy.",
+      "Cele 7 515,60 i 7 621,78 to maksima z 16 i 13 listopada (CNBC). Pomijamy bliższe środowe maksimum 7 427,36 i 20-sesyjną średnią około 7 375, bo leżą zbyt blisko ceny. Unieważnienie to poniedziałkowe minimum 7 304,94."
+    ],
+    tresc_en: [
+      "The S&P 500 reached 7,417.36 on 1 December, above the 7,415.64 target, so the previous bullish analysis was settled as a hit.",
+      "The index holds above 7,400 despite the chipmaker sell-off after Nvidia's CEO testified to Congress. The risks are the Fed hike priced for December, the dollar at a 21-month high and Friday's jobs report.",
+      "The 7,515.60 and 7,621.78 targets are the 16 and 13 November highs (CNBC). We skip the nearer Wednesday high of 7,427.36 and the 20-session average around 7,375 because they sit too close to the price. The invalidation is Monday's low of 7,304.94."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: US Futures Mixed as Traders Reassess AI Prospects (3 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne S&P 500 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.SPX" }
+    ]
+  },
+  {
+    id: "2026-12-03-bitcoin", instrument: "btcusd", data: "2026-12-03", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Bitcoin pod 57 000, celem minimum z 21 listopada", tytul_en: "Bitcoin below 57,000, eyeing the 21 November low",
+    lead: "Bitcoin spadł w czwartek rano do 56 998 USD (Coinbase), najniżej od 21 listopada, przy dolarze na 21-miesięcznym szczycie. Dopóki kurs nie zamknie się nad 60 672, bazą jest test minimum 55 111.",
+    lead_en: "Bitcoin fell to $56,998 on Thursday morning (Coinbase), its lowest since 21 November, with the dollar at a 21-month high. Unless the price closes above 60,672, a test of the 55,111 low is the base case.",
+    poziomy: { cena: 57077.9, opory: [60672, 61435.1], wsparcia: [55111] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 55 111 (minimum z 21 listopada, najniżej w danych od grudnia 2025).", tekst_en: "Base case: a fall to 55,111 (the 21 November low, the lowest in the data since December 2025)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 60 672 (maksimum z 2 grudnia) unieważnia scenariusz; dalej oporem jest 61 435,10.", tekst_en: "A daily close above 60,672 (the 2 December high) invalidates the setup; further resistance is 61,435.10." }
+    ],
+    tresc: [
+      "Bitcoin spadł 3 grudnia do 56 997,80 USD, poniżej celu 57 208,20, więc poprzednia analiza spadkowa została rozliczona jako trafiona.",
+      "Presję tworzą dolar na najwyższym poziomie od marca 2025 i rosnące szanse na grudniową podwyżkę stóp Fed. Kurs jest wyraźnie poniżej 20-sesyjnej średniej około 61 000.",
+      "Cel 55 111 to minimum z 21 listopada (Coinbase). Unieważnienie to środowe maksimum 60 672, a wyżej oporem jest wtorkowe maksimum 61 435,10."
+    ],
+    tresc_en: [
+      "Bitcoin fell to $56,997.80 on 3 December, below the 57,208.20 target, so the previous bearish analysis was settled as a hit.",
+      "The pressure comes from the dollar at its highest since March 2025 and rising odds of a December Fed hike. The price is well below the 20-session average around 61,000.",
+      "The 55,111 target is the 21 November low (Coinbase). The invalidation is Wednesday's high of 60,672, and above that Tuesday's high of 61,435.10 is resistance."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: Dollar Index Climbs to 21-Month Highs (3 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "Coinbase: świece dzienne BTC/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.coinbase.com/price/bitcoin" }
+    ]
+  },
+  {
     id: "2026-12-02-ropa", instrument: "wti", data: "2026-12-02", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "Ropa WTI odbija na napięciach w Zatoce, celem 89,15", tytul_en: "WTI crude rebounds on Gulf tensions, eyeing 89.15",
@@ -187,6 +239,7 @@ window.ANALIZY = [
     lead: "Bitcoin spadł w środę do 57 208 USD (Coinbase), a rano jest z powrotem przy 60 450 (Gemini), wciąż ponad 8% pod 20-dniową średnią 65 965. Dopóki kurs jest pod 62 562, bazą jest powrót do 57 208.",
     lead_en: "Bitcoin fell to $57,208 on Wednesday (Coinbase) and is back near 60,450 this morning (Gemini), still more than 8% below its 20-day average of 65,965. While the price stays below 62,562, a return to 57,208 is the base case.",
     poziomy: { cena: 60450, opory: [62562.2, 64534], wsparcia: [57208.2, 55106] },
+    wynik: { status: "trafiona", data: "2026-12-03", komentarz: "3 gru bitcoin spadł do 56 997,80 USD, poniżej celu S1 57 208,20; od publikacji żadne zamknięcie nie przekroczyło R1 62 562,20 (najwyższe 60 495,60 z 26 lis). Źródło ceny: świece dzienne Coinbase.", komentarz_en: "On 3 Dec bitcoin fell to $56,997.80, below the S1 target of 57,208.20; since publication no close exceeded R1 62,562.20 (the highest was 60,495.60 on 26 Nov). Price source: Coinbase daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 57 208,20 (minimum z 25 listopada), a niżej do 55 106 (minimum z 21 listopada).", tekst_en: "Base case: a fall to 57,208.20 (the 25 November low), and lower to 55,106 (the 21 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 62 562,20 (maksimum z 20 listopada) unieważnia scenariusz; dalej oporem jest 64 534.", tekst_en: "A daily close above 62,562.20 (the 20 November high) invalidates the setup; further resistance is 64,534." }
@@ -240,6 +293,7 @@ window.ANALIZY = [
     lead: "S&P 500 zamknął poniedziałek na 7 237 (+4,7%, CNBC), a we wtorek rano kontrakty stoją w miejscu. Dopóki indeks jest nad poniedziałkowym minimum 7 153, bazą jest dalsze odbicie do 7 416.",
     lead_en: "The S&P 500 closed Monday at 7,237 (+4.7%, CNBC), and futures are flat on Tuesday morning. While the index stays above Monday's low of 7,153, a further rebound to 7,416 is the base case.",
     poziomy: { cena: 7250, opory: [7415.64, 7477.25], wsparcia: [7152.66, 6882.66] },
+    wynik: { status: "trafiona", data: "2026-12-01", komentarz: "1 gru S&P 500 dotarł do 7 417,36, powyżej celu R1 7 415,64; od publikacji żadne zamknięcie nie spadło poniżej S1 7 152,66 (najniższe 7 182,78 z 25 lis). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 1 Dec the S&P 500 reached 7,417.36, above the R1 target of 7,415.64; since publication no close fell below S1 7,152.66 (the lowest was 7,182.78 on 25 Nov). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 7 415,64 (maksimum z 19 listopada), a wyżej do 20-sesyjnej średniej 7 477,25.", tekst_en: "Base case: a rise to 7,415.64 (the 19 November high), and higher to the 20-day average of 7,477.25." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 7 152,66 (minimum z 23 listopada) unieważnia scenariusz; dalej wsparciem jest 6 882,66.", tekst_en: "A daily close below 7,152.66 (the 23 November low) invalidates the setup; further support is 6,882.66." }
