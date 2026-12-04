@@ -24,6 +24,110 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-04-zloto", instrument: "xauusd", data: "2026-12-04", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Złoto oddaje wzrosty, celem 3 571", tytul_en: "Gold gives back its gains, eyeing 3,571",
+    lead: "Złoto zamknęło czwartek na 3 733 USD (CNBC) po wybiciu do 3 775, ale w piątek rano traci ponad 2% do około 3 650 przy mocnym dolarze i oczekiwanej podwyżce stóp Fed. Dopóki cena nie zamknie się nad 3 775, bazą jest powrót do 3 571.",
+    lead_en: "Gold closed Thursday at $3,733 (CNBC) after spiking to 3,775, but on Friday morning it loses more than 2% to about 3,650 amid a strong dollar and an expected Fed hike. Unless the price closes above 3,775, a return to 3,571 is the base case.",
+    poziomy: { cena: 3732.86, opory: [3774.8, 3855.09], wsparcia: [3571.3, 3430.1] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 3 571,30 (minimum z 2 grudnia), a niżej do 3 430,10 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 3,571.30 (the 2 December low), and lower to 3,430.10 (the 25 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 3 774,80 (maksimum z 3 grudnia) unieważnia scenariusz; dalej oporem jest 3 855,09.", tekst_en: "A daily close above 3,774.80 (the 3 December high) invalidates the setup; further resistance is 3,855.09." }
+    ],
+    tresc: [
+      "Złoto dotarło 3 grudnia do 3 774,80, powyżej celu 3 723, więc poprzednia analiza wzrostowa została rozliczona jako trafiona.",
+      "W piątek kruszec traci na fali wyprzedaży spółek AI po doniesieniach o słabszych przychodach OpenAI, a dolar zmierza do szóstego z rzędu tygodniowego wzrostu. Ryzykiem dla scenariusza jest popyt na bezpieczne aktywa po załamaniu na rynku kryptowalut oraz dzisiejszy raport z rynku pracy.",
+      "Cele 3 571,30 i 3 430,10 to minima z 2 grudnia i 25 listopada (CNBC). Unieważnienie to czwartkowe maksimum 3 774,80, a wyżej opór 3 855,09 z 18 listopada."
+    ],
+    tresc_en: [
+      "Gold reached 3,774.80 on 3 December, above the 3,723 target, so the previous bullish analysis was settled as a hit.",
+      "On Friday the metal falls amid the AI stock sell-off after reports of weaker OpenAI revenue, while the dollar heads for a sixth straight weekly gain. Risks to the setup are safe-haven demand after the crypto crash and today's jobs report.",
+      "The 3,571.30 and 3,430.10 targets are the 2 December and 25 November lows (CNBC). The invalidation is Thursday's high of 3,774.80, with resistance at 3,855.09 from 18 November above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: Gold Slides on Renewed AI-Driven Selloff (4 gru 2026)", url: "https://tradingeconomics.com/commodity/gold" },
+      { nazwa: "CNBC: świece dzienne złota (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAU=" }
+    ]
+  },
+  {
+    id: "2026-12-04-srebro", instrument: "xagusd", data: "2026-12-04", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Srebro cofa się spod 47, celem 42,22", tytul_en: "Silver retreats from below 47, eyeing 42.22",
+    lead: "Srebro zamknęło czwartek na 45,56 USD (CNBC) po wybiciu do 46,82, a w piątek rano traci 4,5% do około 43,5. Dopóki cena nie zamknie się nad 46,82, bazą jest spadek do 42,22.",
+    lead_en: "Silver closed Thursday at $45.56 (CNBC) after spiking to 46.82, and on Friday morning it loses 4.5% to about 43.5. Unless the price closes above 46.82, a fall to 42.22 is the base case.",
+    poziomy: { cena: 45.561, opory: [46.82, 47.69], wsparcia: [42.22, 40.66] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 42,22 (minimum z 2 grudnia), a niżej do 40,66 (minimum z 24 listopada).", tekst_en: "Base case: a fall to 42.22 (the 2 December low), and lower to 40.66 (the 24 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 46,82 (maksimum z 3 grudnia) unieważnia scenariusz; dalej oporem jest 47,69.", tekst_en: "A daily close above 46.82 (the 3 December high) invalidates the setup; further resistance is 47.69." }
+    ],
+    tresc: [
+      "Srebro dotarło 3 grudnia do 46,82, powyżej celu 45, więc poprzednia analiza wzrostowa została rozliczona jako trafiona.",
+      "Czwartkowe wybicie do dwutygodniowego maksimum szybko się odwraca: w piątek metale tracą razem z akcjami spółek AI, a dolar pozostaje przy 105. Ryzykiem jest dzisiejszy raport z rynku pracy.",
+      "Cele 42,22 i 40,66 to minima z 2 grudnia i 24 listopada (CNBC). Unieważnienie to czwartkowe maksimum 46,82, a wyżej opór 47,69 z 18 listopada. 20-sesyjna średnia około 45,97 leży zbyt blisko ceny, by ją wykorzystać."
+    ],
+    tresc_en: [
+      "Silver reached 46.82 on 3 December, above the 45 target, so the previous bullish analysis was settled as a hit.",
+      "Thursday's spike to a two-week high is quickly reversing: on Friday metals fall along with AI stocks, and the dollar stays near 105. The risk is today's jobs report.",
+      "The 42.22 and 40.66 targets are the 2 December and 24 November lows (CNBC). The invalidation is Thursday's high of 46.82, with resistance at 47.69 from 18 November above. The 20-session average around 45.97 sits too close to the price to use."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: Silver Climbs to Two-Week High (3 gru 2026), Gold Slides (4 gru 2026)", url: "https://tradingeconomics.com/commodity/silver" },
+      { nazwa: "CNBC: świece dzienne srebra (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAG=" }
+    ]
+  },
+  {
+    id: "2026-12-04-gbpusd", instrument: "gbpusd", data: "2026-12-04", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "GBP/USD na minimum od maja, odbicie do 1,3095?", tytul_en: "GBP/USD at its lowest since May, a rebound to 1.3095?",
+    lead: "GBP/USD spadł w czwartek do 1,2949 (CNBC), najniżej w danych od maja, przy dolarze na 21-miesięcznym szczycie. Szkic zakłada odbicie do 1,3095, ale tylko dopóki kurs nie zamknie się poniżej 1,2949.",
+    lead_en: "GBP/USD fell to 1.2949 on Thursday (CNBC), the lowest in the data since May, with the dollar at a 21-month high. The draft assumes a rebound to 1.3095, but only while the rate does not close below 1.2949.",
+    poziomy: { cena: 1.2968, opory: [1.3095, 1.3153], wsparcia: [1.2949] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,3095 (maksimum z 1 grudnia), a wyżej do 1,3153 (20-sesyjna średnia).", tekst_en: "Base case: a rebound to 1.3095 (the 1 December high), and higher to 1.3153 (the 20-session average)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,2949 (minimum z 3 grudnia, najniżej w danych od maja) unieważnia scenariusz.", tekst_en: "A daily close below 1.2949 (the 3 December low, the lowest in the data since May) invalidates the setup." }
+    ],
+    tresc: [
+      "GBP/USD spadł 3 grudnia do 1,2949, poniżej celu 1,2965, więc poprzednia analiza spadkowa została rozliczona jako trafiona.",
+      "Funt jest wyprzedany po pięciu sesjach umocnienia dolara, a słabszy od oczekiwań raport z rynku pracy w USA mógłby wywołać odbicie. Ryzyko jest wysokie: w piątek rano kurs jest tuż przy poziomie unieważnienia, a rynek wycenia grudniową podwyżkę stóp Fed.",
+      "Cel 1,3095 to maksimum z 1 grudnia (CNBC), a 1,3153 to 20-sesyjna średnia. Unieważnienie to czwartkowe minimum 1,2949, tylko około 0,15% pod ceną, bo w danych od maja nie ma niższego poziomu."
+    ],
+    tresc_en: [
+      "GBP/USD fell to 1.2949 on 3 December, below the 1.2965 target, so the previous bearish analysis was settled as a hit.",
+      "The pound is oversold after five sessions of dollar strength, and a weaker-than-expected US jobs report could trigger a rebound. The risk is high: on Friday morning the rate sits right at the invalidation level, and markets price a December Fed hike.",
+      "The 1.3095 target is the 1 December high (CNBC), and 1.3153 is the 20-session average. The invalidation is Thursday's low of 1.2949, only about 0.15% below the price, because the data since May has no lower level."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: Dollar Heads for Sixth Straight Weekly Rise (4 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "CNBC: świece dzienne GBP/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/GBP=" }
+    ]
+  },
+  {
+    id: "2026-12-04-bitcoin", instrument: "btcusd", data: "2026-12-04", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "Bitcoin po krachu, odbicie do 55 111?", tytul_en: "Bitcoin after the crash, a rebound to 55,111?",
+    lead: "Bitcoin spadł w czwartek do 50 730 USD (Coinbase), najniżej od dwóch lat, po apelu dużych firm technologicznych o mocniejsze szyfrowanie wobec zagrożeń ze strony AI. W piątek rano kurs stabilizuje się około 52 100. Dopóki nie zamknie się poniżej 50 730, bazą jest odbicie do 55 111.",
+    lead_en: "Bitcoin fell to $50,730 on Thursday (Coinbase), a two-year low, after major tech firms called for stronger encryption against AI threats. On Friday morning the price steadies around 52,100. While it does not close below 50,730, a rebound to 55,111 is the base case.",
+    poziomy: { cena: 52103.9, opory: [55111, 57658.7], wsparcia: [50730.1] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo odbicie do 55 111 (minimum z 21 listopada, teraz opór), a wyżej do 57 658,70 (minimum z 20 listopada).", tekst_en: "Base case: a rebound to 55,111 (the 21 November low, now resistance), and higher to 57,658.70 (the 20 November low)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 50 730,10 (minimum z 3 grudnia, najniżej w danych od grudnia 2025) unieważnia scenariusz.", tekst_en: "A daily close below 50,730.10 (the 3 December low, the lowest in the data since December 2025) invalidates the setup." }
+    ],
+    tresc: [
+      "Bitcoin spadł 3 grudnia do 50 730,10, poniżej celu 55 111, więc poprzednia analiza spadkowa została rozliczona jako trafiona.",
+      "Po spadku o ponad 10% w jeden dzień rynek szuka dna; piątkowa świeca ma wyższe minimum (51 281,60). Ryzykiem jest dalsza panika wokół bezpieczeństwa kryptografii i mocny dolar przed raportem z rynku pracy.",
+      "Cele 55 111 i 57 658,70 to minima z 21 i 20 listopada (Coinbase), które po przebiciu działają jako opór. Unieważnienie to czwartkowe minimum 50 730,10, około 2,6% pod ceną."
+    ],
+    tresc_en: [
+      "Bitcoin fell to 50,730.10 on 3 December, below the 55,111 target, so the previous bearish analysis was settled as a hit.",
+      "After a drop of more than 10% in one day the market is looking for a bottom; Friday's candle has a higher low (51,281.60). The risk is further panic over cryptographic security and a strong dollar ahead of the jobs report.",
+      "The 55,111 and 57,658.70 targets are the 21 and 20 November lows (Coinbase), which act as resistance after being broken. The invalidation is Thursday's low of 50,730.10, about 2.6% below the price."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: apel o mocniejsze szyfrowanie i spadek bitcoina (3–4 gru 2026)", url: "https://tradingeconomics.com/commodity/silver" },
+      { nazwa: "Coinbase: świece dzienne BTC/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.coinbase.com/price/bitcoin" }
+    ]
+  },
+  {
     id: "2026-12-03-sp500", instrument: "sp500", data: "2026-12-03", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "S&P 500 nad 7 400, celem 7 516", tytul_en: "S&P 500 above 7,400, eyeing 7,516",
@@ -56,6 +160,7 @@ window.ANALIZY = [
     lead: "Bitcoin spadł w czwartek rano do 56 998 USD (Coinbase), najniżej od 21 listopada, przy dolarze na 21-miesięcznym szczycie. Dopóki kurs nie zamknie się nad 60 672, bazą jest test minimum 55 111.",
     lead_en: "Bitcoin fell to $56,998 on Thursday morning (Coinbase), its lowest since 21 November, with the dollar at a 21-month high. Unless the price closes above 60,672, a test of the 55,111 low is the base case.",
     poziomy: { cena: 57077.9, opory: [60672, 61435.1], wsparcia: [55111] },
+    wynik: { status: "trafiona", data: "2026-12-03", komentarz: "3 gru bitcoin spadł do 50 730,10 USD, poniżej celu S1 55 111; od publikacji żadne zamknięcie nie przekroczyło R1 60 672. Źródło ceny: świece dzienne Coinbase.", komentarz_en: "On 3 Dec bitcoin fell to $50,730.10, below the S1 target of 55,111; since publication no close exceeded R1 60,672. Price source: Coinbase daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 55 111 (minimum z 21 listopada, najniżej w danych od grudnia 2025).", tekst_en: "Base case: a fall to 55,111 (the 21 November low, the lowest in the data since December 2025)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 60 672 (maksimum z 2 grudnia) unieważnia scenariusz; dalej oporem jest 61 435,10.", tekst_en: "A daily close above 60,672 (the 2 December high) invalidates the setup; further resistance is 61,435.10." }
@@ -374,6 +479,7 @@ window.ANALIZY = [
     lead: "GBP/USD zamknął poniedziałek na 1,3031, najniżej w danych CNBC od maja, a dolar jest na 20-miesięcznym szczycie. Dopóki kurs jest pod 1,3144, bazą jest spadek do 1,2965.",
     lead_en: "GBP/USD closed Monday at 1.3031, the lowest in CNBC data since May, and the dollar is at a 20-month high. While the rate stays below 1.3144, a fall to 1.2965 is the base case.",
     poziomy: { cena: 1.3043, opory: [1.3144, 1.3194], wsparcia: [1.2965, 1.2773] },
+    wynik: { status: "trafiona", data: "2026-12-03", komentarz: "3 gru GBP/USD spadł do 1,2949, poniżej celu S1 1,2965; od publikacji żadne zamknięcie nie przekroczyło R1 1,3144 (najwyższe 1,3113 z 24 lis). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 3 Dec GBP/USD fell to 1.2949, below the S1 target of 1.2965; since publication no close exceeded R1 1.3144 (the highest was 1.3113 on 24 Nov). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 1,2965 (100% rozszerzenia spadku z sierpnia według FOREX.com), a niżej do 1,2773.", tekst_en: "Base case: a fall to 1.2965 (the 100% extension of the August decline according to FOREX.com), and lower to 1.2773." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 1,3144 (maksimum z 23 listopada) unieważnia scenariusz; dalej oporem jest 1,3194.", tekst_en: "A daily close above 1.3144 (the 23 November high) invalidates the setup; further resistance is 1.3194." }
@@ -509,6 +615,7 @@ window.ANALIZY = [
     lead: "Złoto spadło w piątek do 3 503 USD, a w poniedziałek rano odbija o około 2,5% do 3 624, bo rynek ogranicza zakłady na agresywne podwyżki Fed. Dopóki cena jest nad 3 500, bazą jest dalsze odbicie do 3 723.",
     lead_en: "Gold fell to $3,503 on Friday and rebounds about 2.5% to $3,624 on Monday morning as markets trim bets on aggressive Fed hikes. While the price stays above $3,500, a further rebound to $3,723 is the base case.",
     poziomy: { cena: 3623.54, opory: [3723, 3850], wsparcia: [3500, 3450] },
+    wynik: { status: "trafiona", data: "2026-12-03", komentarz: "3 gru złoto dotarło do 3 774,80 USD, powyżej celu R1 3 723; od publikacji żadne zamknięcie nie spadło poniżej S1 3 500 (najniższe 3 555,61 z 24 lis). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 3 Dec gold reached $3,774.80, above the R1 target of 3,723; since publication no close fell below S1 3,500 (the lowest was 3,555.61 on 24 Nov). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 3 723 USD, a wyżej do 3 850 (opory według NordFX).", tekst_en: "Base case: a rebound to $3,723, and higher to $3,850 (resistance according to NordFX)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 3 500 unieważnia scenariusz i otwiera drogę do 3 450 (NordFX).", tekst_en: "A daily close below $3,500 invalidates the setup and opens the way to $3,450 (NordFX)." }
@@ -537,6 +644,7 @@ window.ANALIZY = [
     lead: "Srebro spadło w piątek do 40,76 USD, a w poniedziałek rano zyskuje około 3,6% do 42,67. Po spadku o ponad 20% w miesiąc bazą jest odbicie do 45, dopóki cena jest nad piątkowym minimum.",
     lead_en: "Silver fell to $40.76 on Friday and gains about 3.6% to $42.67 on Monday morning. After a drop of more than 20% in a month, a rebound to $45 is the base case while the price stays above Friday's low.",
     poziomy: { cena: 42.67, opory: [45, 47.4], wsparcia: [40.77, 40] },
+    wynik: { status: "trafiona", data: "2026-12-03", komentarz: "3 gru srebro dotarło do 46,82 USD, powyżej celu R1 45; od publikacji żadne zamknięcie nie spadło poniżej S1 40,77 (najniższe 40,91 z 24 lis). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 3 Dec silver reached $46.82, above the R1 target of 45; since publication no close fell below S1 40.77 (the lowest was 40.91 on 24 Nov). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 45 USD, a wyżej do 47,40 (opory według NordFX).", tekst_en: "Base case: a rebound to $45, and higher to $47.40 (resistance according to NordFX)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 40,77 (piątkowe minimum, wsparcie według NordFX) unieważnia scenariusz i otwiera drogę do 40.", tekst_en: "A daily close below $40.77 (Friday's low, support according to NordFX) invalidates the setup and opens the way to $40." }

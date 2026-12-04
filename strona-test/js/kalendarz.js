@@ -11,7 +11,7 @@
 //   opis        jedno zdanie: dlaczego to ważne
 //   zrodlo      numer źródła z listy `zrodla` (od 0)
 window.KALENDARZ = {
-  aktualizacja: "2026-12-03T22:35:00+01:00",
+  aktualizacja: "2026-12-04T07:55:00+01:00",
   zrodla: [
     { nazwa: "Investrade: Weekly Event Calendar 19–23 paź 2026 (godziny ET)", url: "https://investrade.com/weekly-event-calendar-10-19-2026-10-23-2026/" },
     { nazwa: "Yelza: Economic Calendar 19–23 paź 2026", url: "https://yelza.com/research/economic-calendar-october-19-23-2026" },
@@ -132,8 +132,6 @@ window.KALENDARZ = {
 
 
 
-    { czas: "2026-12-01T11:00:00+01:00", kraj: "EZ", nazwa: "Wstępna inflacja CPI w strefie euro (listopad)", wplyw: 3, instrumenty: ["eurusd", "dax"], poprzednio: "4,0% r/r", poprzednio_en: "4.0% y/y", prognoza: "3,9% r/r", prognoza_en: "3.9% y/y", aktualnie: "3,7% r/r (bazowa 2,4%)", aktualnie_en: "3.7% y/y (core 2.4%)", opis: "Szybki szacunek Eurostatu; kluczowy dla decyzji EBC i kursu euro.", nazwa_en: "Euro area flash CPI (November)", opis_en: "Eurostat's flash estimate; key for ECB decisions and the euro.", zrodlo: 108 },
-    { czas: "2026-12-01T16:00:00+01:00", kraj: "US", nazwa: "ISM przemysł (listopad)", wplyw: 3, instrumenty: ["sp500", "nasdaq", "eurusd"], poprzednio: "55,5", prognoza: "53,8 (Wells Fargo)", aktualnie: "55,4 (ceny 70,2, najniżej od stycznia)", aktualnie_en: "55.4 (prices 70.2, lowest since January)", opis: "Kondycja przemysłu w USA; godzina według stałego harmonogramu ISM.", nazwa_en: "ISM manufacturing (November)", opis_en: "The state of US manufacturing; time per ISM's fixed schedule.", poprzednio_en: "55.5", prognoza_en: "53.8 (Wells Fargo)", zrodlo: 107 },
     { czas: "2026-12-02T01:30:00+01:00", kraj: "AU", nazwa: "PKB Australii za III kw.", wplyw: 2, instrumenty: ["xauusd"], poprzednio: "0,5% k/k (po korekcie)", poprzednio_en: "0.5% q/q (revised)", prognoza: "0,5% k/k", prognoza_en: "0.5% q/q", aktualnie: "0,3% k/k (1,9% r/r)", aktualnie_en: "0.3% q/q (1.9% y/y)", opis: "Tempo wzrostu australijskiej gospodarki; wpływa na oczekiwania wobec RBA i nastroje w Azji.", nazwa_en: "Australia GDP (Q3)", opis_en: "The pace of Australian growth; shapes RBA expectations and Asian sentiment.", zrodlo: 106 },
     { czas: "2026-12-02T14:15:00+01:00", kraj: "US", nazwa: "Zatrudnienie ADP (listopad)", wplyw: 2, instrumenty: ["eurusd", "usdjpy", "sp500"], poprzednio: "67 tys. (po korekcie z 86 tys.)", poprzednio_en: "67K (revised from 86K)", prognoza: "80 tys.", prognoza_en: "80K", aktualnie: "76 tys.", aktualnie_en: "76K", opis: "Prywatny szacunek zatrudnienia przed piątkowym raportem z rynku pracy.", nazwa_en: "ADP employment change (November)", opis_en: "A private estimate of hiring ahead of Friday's jobs report.", zrodlo: 109 },
     { czas: "2026-12-03T14:30:00+01:00", kraj: "US", nazwa: "Wnioski o zasiłek dla bezrobotnych", wplyw: 2, instrumenty: ["eurusd", "usdjpy", "sp500"], poprzednio: "191 tys. (po korekcie)", poprzednio_en: "191K (revised)", prognoza: "195 tys.", prognoza_en: "195K", aktualnie: "181 tys. (najniżej od 57 lat)", aktualnie_en: "181K (a 57-year low)", opis: "Cotygodniowy sygnał z rynku pracy dzień przed raportem NFP.", nazwa_en: "Initial jobless claims", opis_en: "A weekly labour-market signal a day before the NFP report.", zrodlo: 110 },
