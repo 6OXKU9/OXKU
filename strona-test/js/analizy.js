@@ -24,12 +24,117 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-07-zloto", instrument: "xauusd", data: "2026-12-07", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "Złoto odbija po słabym raporcie z USA, celem 3 855", tytul_en: "Gold rebounds after weak US jobs data, eyeing 3,855",
+    lead: "Złoto zamknęło piątek na 3 790 USD (CNBC), najwyżej od dwóch tygodni, po spadku zatrudnienia w USA. W poniedziałek rano cofa się o około 0,8% do 3 767 przed posiedzeniem Fed. Dopóki cena nie zamknie się pod 3 631, bazą jest ruch do 3 855.",
+    lead_en: "Gold closed Friday at $3,790 (CNBC), a two-week high, after US payrolls fell. On Monday morning it slips about 0.8% to 3,767 ahead of the Fed meeting. Unless the price closes below 3,631, a move to 3,855 is the base case.",
+    poziomy: { cena: 3790.05, opory: [3855.09, 3922.35], wsparcia: [3630.84, 3571.3] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 3 855,09 (maksimum z 18 listopada), a wyżej do 3 922,35 (maksimum z 13 listopada).", tekst_en: "Base case: a rise to 3,855.09 (the 18 November high), and higher to 3,922.35 (the 13 November high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 3 630,84 (minimum z 4 grudnia) unieważnia scenariusz; dalej wsparciem jest 3 571,30.", tekst_en: "A daily close below 3,630.84 (the 4 December low) invalidates the setup; further support is 3,571.30." }
+    ],
+    tresc: [
+      "Złoto zamknęło się 4 grudnia na 3 790,05, powyżej poziomu unieważnienia 3 774,80, więc poprzednia analiza spadkowa została rozliczona jako nietrafiona.",
+      "Kruszec zyskał po spadku zatrudnienia w USA o 6 tys. i osłabieniu dolara, ale rynek wycenia w około 95% podwyżkę stóp Fed w tym tygodniu, co jest głównym ryzykiem dla scenariusza. Pierwszym wsparciem jest średnia 20-sesyjna 3 745,70, blisko obecnej ceny.",
+      "Cele 3 855,09 i 3 922,35 to maksima z 18 i 13 listopada (CNBC). Unieważnienie to piątkowe minimum 3 630,84, a niżej wsparcie 3 571,30 z 2 grudnia."
+    ],
+    tresc_en: [
+      "Gold closed at 3,790.05 on 4 December, above the 3,774.80 invalidation level, so the previous bearish analysis was settled as a miss.",
+      "The metal gained after US payrolls fell by 6K and the dollar weakened, but markets price about a 95% chance of a Fed hike this week, the main risk to the setup. The first support is the 20-session average of 3,745.70, close to the current price.",
+      "The 3,855.09 and 3,922.35 targets are the 18 and 13 November highs (CNBC). The invalidation is Friday's low of 3,630.84, with support at 3,571.30 from 2 December below."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: złoto (7 gru 2026)", url: "https://tradingeconomics.com/commodity/gold" },
+      { nazwa: "CNBC: świece dzienne złota (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAU=" }
+    ]
+  },
+  {
+    id: "2026-12-07-bitcoin", instrument: "btcusd", data: "2026-12-07", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Bitcoin odbija pod oporem 50 730, celem 45 871", tytul_en: "Bitcoin rebounds below 50,730 resistance, eyeing 45,871",
+    lead: "Bitcoin spadł w piątek do 41 679 USD (Coinbase), a w weekend do 40 811. W poniedziałek rano odbija do około 48 280 (Gemini), ale wciąż jest daleko pod średnimi. Dopóki cena nie zamknie się nad 50 730, bazą jest powrót do 45 871.",
+    lead_en: "Bitcoin fell to $41,679 on Friday (Coinbase) and to 40,811 over the weekend. On Monday morning it rebounds to about 48,280 (Gemini) but remains far below its averages. Unless the price closes above 50,730, a return to 45,871 is the base case.",
+    poziomy: { cena: 48277.28, opory: [50730.1, 53527.6], wsparcia: [45871.3, 42883.6] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 45 871,30 (maksimum z 5 grudnia), a niżej do 42 883,60 (minimum z 6 grudnia).", tekst_en: "Base case: a fall to 45,871.30 (the 5 December high), and lower to 42,883.60 (the 6 December low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 50 730,10 (minimum z 3 grudnia) unieważnia scenariusz; dalej oporem jest 53 527,60.", tekst_en: "A daily close above 50,730.10 (the 3 December low) invalidates the setup; further resistance is 53,527.60." }
+    ],
+    tresc: [
+      "Bitcoin zamknął się 4 grudnia na 45 442,60, poniżej poziomu unieważnienia 50 730,10, więc poprzednia analiza wzrostowa została rozliczona jako nietrafiona.",
+      "Kryptowaluta jest w silnym trendzie spadkowym: średnia 20-sesyjna to 57 797, a 50-sesyjna 69 038. Poniedziałkowe odbicie może być korektą po wyprzedaży; ryzykiem dla scenariusza jest dalszy powrót apetytu na ryzyko.",
+      "Cele 45 871,30 i 42 883,60 to maksimum z 5 i minimum z 6 grudnia (Coinbase). Unieważnienie to dawne wsparcie 50 730,10 z 3 grudnia, a wyżej opór 53 527,60 z 4 grudnia."
+    ],
+    tresc_en: [
+      "Bitcoin closed at 45,442.60 on 4 December, below the 50,730.10 invalidation level, so the previous bullish analysis was settled as a miss.",
+      "The cryptocurrency is in a strong downtrend: the 20-session average is 57,797 and the 50-session average 69,038. Monday's rebound may be a correction after the sell-off; a further return of risk appetite is the risk to the setup.",
+      "The 45,871.30 and 42,883.60 targets are the 5 December high and 6 December low (Coinbase). The invalidation is the former 50,730.10 support from 3 December, with resistance at 53,527.60 from 4 December above."
+    ],
+    zrodla: [
+      { nazwa: "Gemini: notowanie BTC/USD (7 gru 2026)", url: "https://www.gemini.com/prices/bitcoin" },
+      { nazwa: "Coinbase: świece dzienne bitcoina (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.coinbase.com/price/bitcoin" }
+    ]
+  },
+  {
+    id: "2026-12-07-sp500", instrument: "sp500", data: "2026-12-07", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "S&P 500 pod średnią po wyprzedaży AI, celem 7 211", tytul_en: "S&P 500 below its average after the AI sell-off, eyeing 7,211",
+    lead: "S&P 500 stracił w piątek 1,5% do 7 297 (CNBC) po słabym raporcie z rynku pracy i wyprzedaży spółek AI, a w poniedziałek rano kontrakty tracą około 0,4%. Dopóki indeks nie zamknie się nad 7 372, bazą jest spadek do 7 211.",
+    lead_en: "The S&P 500 lost 1.5% on Friday to 7,297 (CNBC) after a weak jobs report and an AI sell-off, and on Monday morning futures lose about 0.4%. Unless the index closes above 7,372, a fall to 7,211 is the base case.",
+    poziomy: { cena: 7297.07, opory: [7372.14, 7427.36], wsparcia: [7211.46, 7138.93] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 7 211,46 (minimum z 27 listopada), a niżej do 7 138,93 (minimum z 24 listopada).", tekst_en: "Base case: a fall to 7,211.46 (the 27 November low), and lower to 7,138.93 (the 24 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 7 372,14 (maksimum z 4 grudnia) unieważnia scenariusz; dalej oporem jest 7 427,36.", tekst_en: "A daily close above 7,372.14 (the 4 December high) invalidates the setup; further resistance is 7,427.36." }
+    ],
+    tresc: [
+      "S&P 500 zamknął się 4 grudnia na 7 297,07, poniżej poziomu unieważnienia 7 304,94, więc poprzednia analiza wzrostowa została rozliczona jako nietrafiona.",
+      "Indeks spadł pod średnią 20-sesyjną 7 358 po doniesieniach o słabszych przychodach OpenAI i spadku zatrudnienia w USA. Ryzykiem dla scenariusza jest środowa decyzja Fed i czwartkowa inflacja CPI. Średnię 7 358 pominęliśmy jako opór, bo leży mniej niż 1% nad ceną.",
+      "Cele 7 211,46 i 7 138,93 to minima z 27 i 24 listopada (CNBC). Unieważnienie to piątkowe maksimum 7 372,14, a wyżej opór 7 427,36 z 2 grudnia."
+    ],
+    tresc_en: [
+      "The S&P 500 closed at 7,297.07 on 4 December, below the 7,304.94 invalidation level, so the previous bullish analysis was settled as a miss.",
+      "The index fell below its 20-session average of 7,358 after reports of weaker OpenAI revenue and a drop in US payrolls. Risks to the setup are Wednesday's Fed decision and Thursday's CPI inflation. We skipped the 7,358 average as resistance because it lies less than 1% above the price.",
+      "The 7,211.46 and 7,138.93 targets are the 27 and 24 November lows (CNBC). The invalidation is Friday's high of 7,372.14, with resistance at 7,427.36 from 2 December above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w USA (7 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne S&P 500 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.SPX" }
+    ]
+  },
+  {
+    id: "2026-12-07-dax", instrument: "dax", data: "2026-12-07", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "DAX nad średnimi po pięciu wzrostowych sesjach, celem 26 441", tytul_en: "DAX above its averages after five up sessions, eyeing 26,441",
+    lead: "DAX zamknął piątek na 25 917 (CNBC), piątą wzrostową sesję z rzędu, mimo wyprzedaży w USA. Indeks jest nad średnimi 20-, 50- i 100-sesyjną. Dopóki nie zamknie się pod 25 603, bazą jest ruch do 26 441.",
+    lead_en: "The DAX closed Friday at 25,917 (CNBC), its fifth straight up session, despite the US sell-off. The index is above its 20-, 50- and 100-session averages. Unless it closes below 25,603, a move to 26,441 is the base case.",
+    poziomy: { cena: 25917, opory: [26440.6, 26662.8], wsparcia: [25602.51, 25359.5] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 26 440,60 (maksimum z 17 listopada), a wyżej do 26 662,80 (maksimum z 11 listopada).", tekst_en: "Base case: a rise to 26,440.60 (the 17 November high), and higher to 26,662.80 (the 11 November high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 25 602,51 (średnia 50-sesyjna) unieważnia scenariusz; dalej wsparciem jest 25 359,50.", tekst_en: "A daily close below 25,602.51 (the 50-session average) invalidates the setup; further support is 25,359.50." }
+    ],
+    tresc: [
+      "DAX dotarł 4 grudnia do 25 996,20, powyżej celu 25 945,50, więc poprzednia analiza wzrostowa została rozliczona jako trafiona.",
+      "Wzrosty prowadzą spółki zbrojeniowe, z Rheinmetall na czele. Ryzykiem dla scenariusza jest dalsza wyprzedaż spółek technologicznych w USA i decyzja Fed. Maksimum 26 139,20 z 18 listopada i piątkowe minimum 25 683,30 pominęliśmy, bo leżą mniej niż 1% od ceny.",
+      "Cele 26 440,60 i 26 662,80 to maksima z 17 i 11 listopada (CNBC). Unieważnienie to średnia 50-sesyjna 25 602,51, a niżej wsparcie 25 359,50 z 30 listopada."
+    ],
+    tresc_en: [
+      "The DAX reached 25,996.20 on 4 December, above the 25,945.50 target, so the previous bullish analysis was settled as a hit.",
+      "Defence stocks lead the gains, with Rheinmetall in front. Risks to the setup are a further US tech sell-off and the Fed decision. We skipped the 26,139.20 high from 18 November and Friday's low of 25,683.30 because they lie less than 1% from the price.",
+      "The 26,440.60 and 26,662.80 targets are the 17 and 11 November highs (CNBC). The invalidation is the 50-session average of 25,602.51, with support at 25,359.50 from 30 November below."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: DAX (4 gru 2026)", url: "https://tradingeconomics.com/germany/stock-market" },
+      { nazwa: "CNBC: świece dzienne DAX (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.GDAXI" }
+    ]
+  },
+  {
     id: "2026-12-04-zloto", instrument: "xauusd", data: "2026-12-04", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "Złoto oddaje wzrosty, celem 3 571", tytul_en: "Gold gives back its gains, eyeing 3,571",
     lead: "Złoto zamknęło czwartek na 3 733 USD (CNBC) po wybiciu do 3 775, ale w piątek rano traci ponad 2% do około 3 650 przy mocnym dolarze i oczekiwanej podwyżce stóp Fed. Dopóki cena nie zamknie się nad 3 775, bazą jest powrót do 3 571.",
     lead_en: "Gold closed Thursday at $3,733 (CNBC) after spiking to 3,775, but on Friday morning it loses more than 2% to about 3,650 amid a strong dollar and an expected Fed hike. Unless the price closes above 3,775, a return to 3,571 is the base case.",
     poziomy: { cena: 3732.86, opory: [3774.8, 3855.09], wsparcia: [3571.3, 3430.1] },
+    wynik: { status: "nietrafiona", data: "2026-12-04", komentarz: "4 gru złoto zamknęło się na 3 790,05 USD, powyżej poziomu unieważnienia R1 3 774,80; minimum dnia 3 630,84 nie dotknęło celu S1 3 571,30. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 4 Dec gold closed at $3,790.05, above the R1 invalidation level of 3,774.80; the day's low of 3,630.84 did not touch the S1 target of 3,571.30. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 3 571,30 (minimum z 2 grudnia), a niżej do 3 430,10 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 3,571.30 (the 2 December low), and lower to 3,430.10 (the 25 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 3 774,80 (maksimum z 3 grudnia) unieważnia scenariusz; dalej oporem jest 3 855,09.", tekst_en: "A daily close above 3,774.80 (the 3 December high) invalidates the setup; further resistance is 3,855.09." }
@@ -108,6 +213,7 @@ window.ANALIZY = [
     lead: "Bitcoin spadł w czwartek do 50 730 USD (Coinbase), najniżej od dwóch lat, po apelu dużych firm technologicznych o mocniejsze szyfrowanie wobec zagrożeń ze strony AI. W piątek rano kurs stabilizuje się około 52 100. Dopóki nie zamknie się poniżej 50 730, bazą jest odbicie do 55 111.",
     lead_en: "Bitcoin fell to $50,730 on Thursday (Coinbase), a two-year low, after major tech firms called for stronger encryption against AI threats. On Friday morning the price steadies around 52,100. While it does not close below 50,730, a rebound to 55,111 is the base case.",
     poziomy: { cena: 52103.9, opory: [55111, 57658.7], wsparcia: [50730.1] },
+    wynik: { status: "nietrafiona", data: "2026-12-04", komentarz: "4 gru bitcoin zamknął się na 45 442,60 USD, poniżej poziomu unieważnienia S1 50 730,10; maksimum 53 527,60 nie dotknęło celu R1 55 111. Źródło ceny: świece dzienne Coinbase.", komentarz_en: "On 4 Dec bitcoin closed at $45,442.60, below the S1 invalidation level of 50,730.10; the high of 53,527.60 did not touch the R1 target of 55,111. Price source: Coinbase daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 55 111 (minimum z 21 listopada, teraz opór), a wyżej do 57 658,70 (minimum z 20 listopada).", tekst_en: "Base case: a rebound to 55,111 (the 21 November low, now resistance), and higher to 57,658.70 (the 20 November low)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 50 730,10 (minimum z 3 grudnia, najniżej w danych od grudnia 2025) unieważnia scenariusz.", tekst_en: "A daily close below 50,730.10 (the 3 December low, the lowest in the data since December 2025) invalidates the setup." }
@@ -134,6 +240,7 @@ window.ANALIZY = [
     lead: "S&P 500 zamknął środę na 7 401 (CNBC), po trzech sesjach odbicia od listopadowego dołka. Dopóki indeks jest nad poniedziałkowym minimum 7 305, bazą jest ruch do 7 516.",
     lead_en: "The S&P 500 closed Wednesday at 7,401 (CNBC), after three sessions of rebound from the November low. While the index stays above Monday's low of 7,305, a move to 7,516 is the base case.",
     poziomy: { cena: 7401.26, opory: [7515.6, 7621.78], wsparcia: [7304.94, 7211.46] },
+    wynik: { status: "nietrafiona", data: "2026-12-04", komentarz: "4 gru S&P 500 zamknął się na 7 297,07, poniżej poziomu unieważnienia S1 7 304,94; najwyższe maksimum od publikacji, 7 421,78 z 3 gru, nie dotknęło celu R1 7 515,60. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 4 Dec the S&P 500 closed at 7,297.07, below the S1 invalidation level of 7,304.94; the highest high since publication, 7,421.78 on 3 Dec, did not touch the R1 target of 7,515.60. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 7 515,60 (maksimum z 16 listopada), a wyżej do 7 621,78 (maksimum z 13 listopada).", tekst_en: "Base case: a rise to 7,515.60 (the 16 November high), and higher to 7,621.78 (the 13 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 7 304,94 (minimum z 30 listopada) unieważnia scenariusz; dalej wsparciem jest 7 211,46.", tekst_en: "A daily close below 7,304.94 (the 30 November low) invalidates the setup; further support is 7,211.46." }
@@ -291,6 +398,7 @@ window.ANALIZY = [
     lead: "DAX zyskał w czwartek 2,1% i zamknął się na 25 216 (CNBC), a w piątek rano Azja mocno rośnie. Dopóki indeks jest nad środowym minimum 24 698, bazą jest powrót do 25 946.",
     lead_en: "The DAX gained 2.1% on Thursday and closed at 25,216 (CNBC), and Asia rallies strongly on Friday morning. While the index stays above Wednesday's low of 24,698, a return to 25,946 is the base case.",
     poziomy: { cena: 25216, opory: [25945.5, 26139.2], wsparcia: [24698.2, 24421.8] },
+    wynik: { status: "trafiona", data: "2026-12-04", komentarz: "4 gru DAX dotarł do 25 996,20, powyżej celu R1 25 945,50; od publikacji żadne zamknięcie nie spadło poniżej S1 24 698,20 (najniższe 25 373,70 z 30 lis). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 4 Dec the DAX reached 25,996.20, above the R1 target of 25,945.50; since publication no close fell below S1 24,698.20 (the lowest was 25,373.70 on 30 Nov). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 25 945,50 (maksimum z 19 listopada), a wyżej do 26 139,20 (maksimum z 18 listopada).", tekst_en: "Base case: a rise to 25,945.50 (the 19 November high), and higher to 26,139.20 (the 18 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 24 698,20 (minimum z 25 listopada) unieważnia scenariusz; dalej wsparciem jest 24 421,80.", tekst_en: "A daily close below 24,698.20 (the 25 November low) invalidates the setup; further support is 24,421.80." }
