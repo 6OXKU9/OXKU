@@ -11,7 +11,7 @@
 //   opis        jedno zdanie: dlaczego to ważne
 //   zrodlo      numer źródła z listy `zrodla` (od 0)
 window.KALENDARZ = {
-  aktualizacja: "2026-12-07T07:55:00+01:00",
+  aktualizacja: "2026-12-07T13:55:00+01:00",
   zrodla: [
     { nazwa: "Investrade: Weekly Event Calendar 19–23 paź 2026 (godziny ET)", url: "https://investrade.com/weekly-event-calendar-10-19-2026-10-23-2026/" },
     { nazwa: "Yelza: Economic Calendar 19–23 paź 2026", url: "https://yelza.com/research/economic-calendar-october-19-23-2026" },
@@ -137,7 +137,7 @@ window.KALENDARZ = {
 
 
 
-    { czas: "2026-12-07T08:00:00+01:00", kraj: "DE", nazwa: "Zamówienia w niemieckim przemyśle (październik)", wplyw: 2, instrumenty: ["dax", "eurusd"], poprzednio: "+4,4% m/m", poprzednio_en: "+4.4% m/m", prognoza: "+1,0% m/m", prognoza_en: "+1.0% m/m", aktualnie: null, opis: "Miara popytu na niemieckie towary przemysłowe.", nazwa_en: "German factory orders (October)", opis_en: "A gauge of demand for German industrial goods.", zrodlo: 113 },
+    { czas: "2026-12-07T08:00:00+01:00", kraj: "DE", nazwa: "Zamówienia w niemieckim przemyśle (październik)", wplyw: 2, instrumenty: ["dax", "eurusd"], poprzednio: "+4,9% m/m (po korekcie z 4,4%)", poprzednio_en: "+4.9% m/m (revised from 4.4%)", prognoza: "+1,0% m/m", prognoza_en: "+1.0% m/m", aktualnie: "-3,1% m/m", aktualnie_en: "-3.1% m/m", opis: "Miara popytu na niemieckie towary przemysłowe.", nazwa_en: "German factory orders (October)", opis_en: "A gauge of demand for German industrial goods.", zrodlo: 113 },
     { czas: "2026-12-08T00:50:00+01:00", kraj: "JP", nazwa: "PKB Japonii za III kw. (finalny)", wplyw: 2, instrumenty: ["usdjpy"], poprzednio: "0,0% k/k (odczyt wstępny)", poprzednio_en: "0.0% q/q (preliminary)", prognoza: "0,0% k/k", prognoza_en: "0.0% q/q", aktualnie: null, opis: "Finalny odczyt PKB tuż przed posiedzeniem Fed.", nazwa_en: "Japan Q3 GDP (final)", opis_en: "The final GDP reading just before the Fed meeting.", zrodlo: 114 },
     { czas: "2026-12-08T04:00:00+01:00", kraj: "CN", nazwa: "Bilans handlowy Chin (listopad)", wplyw: 2, instrumenty: ["xauusd", "wti"], poprzednio: "105,28 mld USD", poprzednio_en: "$105.28B", prognoza: "122 mld USD", prognoza_en: "$122B", aktualnie: null, opis: "Nadwyżka handlowa Chin i popyt na surowce.", nazwa_en: "China trade balance (November)", opis_en: "China's trade surplus and demand for commodities.", zrodlo: 115 },
     { czas: "2026-12-09T20:00:00+01:00", kraj: "US", nazwa: "Decyzja Fed w sprawie stóp procentowych", wplyw: 4, instrumenty: ["eurusd", "usdjpy", "xauusd", "sp500", "nasdaq"], poprzednio: null, prognoza: "podwyżka o 25 pb (oczekiwania rynku według Trading Economics)", prognoza_en: "25bp hike (market expectations according to Trading Economics)", aktualnie: null, opis: "Ostatnie posiedzenie Fed w 2026 r., z nowymi projekcjami ekonomicznymi.", nazwa_en: "Fed interest rate decision", opis_en: "The Fed's last meeting of 2026, with new economic projections.", zrodlo: 112 },
