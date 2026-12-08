@@ -24,6 +24,84 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-08-sp500", instrument: "sp500", data: "2026-12-08", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "S&P 500 pod średnimi przed Fed, celem 7 139", tytul_en: "S&P 500 below its averages ahead of the Fed, eyeing 7,139",
+    lead: "S&P 500 stracił w poniedziałek około 1% do 7 223 (CNBC) po opóźnieniu raportu kwartalnego Nvidii i spadku Tesli. We wtorek rano kontrakty odbijają o około 0,4%. Dopóki indeks nie zamknie się nad 7 350, bazą jest dalszy spadek do 7 139.",
+    lead_en: "The S&P 500 lost about 1% on Monday to 7,223 (CNBC) after Nvidia delayed its quarterly filing and Tesla fell. On Tuesday morning futures rebound about 0.4%. Unless the index closes above 7,350, a further fall to 7,139 is the base case.",
+    poziomy: { cena: 7222.54, opory: [7350.28, 7427.36], wsparcia: [7138.93, 6970.11] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 7 138,93 (minimum z 24 listopada), a niżej do 6 970,11 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 7,138.93 (the 24 November low), and lower to 6,970.11 (the 25 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 7 350,28 (średnia 20-sesyjna) unieważnia scenariusz; dalej oporem jest 7 427,36.", tekst_en: "A daily close above 7,350.28 (the 20-session average) invalidates the setup; further resistance is 7,427.36." }
+    ],
+    tresc: [
+      "S&P 500 spadł 7 grudnia do 7 200,67, poniżej celu 7 211,46, więc poprzednia analiza spadkowa została rozliczona jako trafiona.",
+      "Indeks jest pod średnimi 20-, 50- i 100-sesyjną, a wyprzedaż spółek AI trwa od tygodnia. Ryzykiem dla scenariusza jest odbicie spółek technologicznych, które sygnalizują poranne kontrakty, oraz środowa decyzja Fed i czwartkowa inflacja CPI. Maksimum 7 265,63 z 7 grudnia pominęliśmy, bo leży mniej niż 1% nad ceną.",
+      "Cele 7 138,93 i 6 970,11 to minima z 24 i 25 listopada (CNBC). Unieważnienie to średnia 20-sesyjna 7 350,28, a wyżej opór 7 427,36 z 2 grudnia."
+    ],
+    tresc_en: [
+      "The S&P 500 fell to 7,200.67 on 7 December, below the 7,211.46 target, so the previous bearish analysis was settled as a hit.",
+      "The index is below its 20-, 50- and 100-session averages, and the AI stock sell-off has lasted a week. Risks to the setup are the tech rebound signalled by morning futures, Wednesday's Fed decision and Thursday's CPI inflation. We skipped the 7,265.63 high from 7 December because it lies less than 1% above the price.",
+      "The 7,138.93 and 6,970.11 targets are the 24 and 25 November lows (CNBC). The invalidation is the 20-session average of 7,350.28, with resistance at 7,427.36 from 2 December above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w USA (8 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne S&P 500 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.SPX" }
+    ]
+  },
+  {
+    id: "2026-12-08-ropa", instrument: "wti", data: "2026-12-08", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Ropa WTI spada trzeci dzień, celem 79,87", tytul_en: "WTI crude falls for a third day, eyeing 79.87",
+    lead: "Ropa WTI zamknęła poniedziałek na 81,59 USD (CNBC), trzeci spadek z rzędu, przy rosnącym eksporcie z Bliskiego Wschodu i prognozach nadwyżki podaży w 2027 r. Dopóki cena nie zamknie się nad 84,58, bazą jest spadek do 79,87.",
+    lead_en: "WTI crude closed Monday at $81.59 (CNBC), its third straight fall, as Middle East exports rise and forecasts point to a supply surplus in 2027. Unless the price closes above 84.58, a fall to 79.87 is the base case.",
+    poziomy: { cena: 81.59, opory: [84.58, 87.09], wsparcia: [79.87, 79.07] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 79,87 (minimum z 23 listopada), a niżej do 79,07 (minimum z 24 listopada).", tekst_en: "Base case: a fall to 79.87 (the 23 November low), and lower to 79.07 (the 24 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 84,58 (maksimum z 4 grudnia) unieważnia scenariusz; dalej oporem jest 87,09.", tekst_en: "A daily close above 84.58 (the 4 December high) invalidates the setup; further resistance is 87.09." }
+    ],
+    tresc: [
+      "Ropa zamknęła się 7 grudnia na 81,59, poniżej poziomu unieważnienia 82,28, więc poprzednia analiza wzrostowa została rozliczona jako nietrafiona.",
+      "Cena jest pod średnimi 20- i 50-sesyjną (84,64 i 91,01). Ryzykiem dla scenariusza są ataki na tankowce w Zatoce Perskiej i starcia Huti z Arabią Saudyjską. Poziom 82,28 i poniedziałkowe minimum 80,80 pominęliśmy, bo leżą mniej niż 1% od ceny.",
+      "Cele 79,87 i 79,07 to minima z 23 i 24 listopada (CNBC). Unieważnienie to maksimum 84,58 z 4 grudnia, a wyżej opór 87,09 z 1 grudnia."
+    ],
+    tresc_en: [
+      "Crude closed at 81.59 on 7 December, below the 82.28 invalidation level, so the previous bullish analysis was settled as a miss.",
+      "The price is below its 20- and 50-session averages (84.64 and 91.01). Risks to the setup are attacks on tankers in the Persian Gulf and Houthi-Saudi clashes. We skipped the 82.28 level and Monday's low of 80.80 because they lie less than 1% from the price.",
+      "The 79.87 and 79.07 targets are the 23 and 24 November lows (CNBC). The invalidation is the 4 December high of 84.58, with resistance at 87.09 from 1 December above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: ropa naftowa (8 gru 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+      { nazwa: "CNBC: świece dzienne ropy WTI (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/@CL.1" }
+    ]
+  },
+  {
+    id: "2026-12-08-eurusd", instrument: "eurusd", data: "2026-12-08", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "EUR/USD odbija po słabych danych z USA, celem 1,0952", tytul_en: "EUR/USD rebounds after weak US data, eyeing 1.0952",
+    lead: "EUR/USD zamknął poniedziałek na 1,0871 (CNBC), drugi wzrost z rzędu po spadku zatrudnienia w USA. Dolar słabnie mimo oczekiwanej podwyżki stóp Fed. Dopóki kurs nie zamknie się pod 1,0789, bazą jest ruch do 1,0952.",
+    lead_en: "EUR/USD closed Monday at 1.0871 (CNBC), its second straight rise after US payrolls fell. The dollar weakens despite an expected Fed hike. Unless the rate closes below 1.0789, a move to 1.0952 is the base case.",
+    poziomy: { cena: 1.0871, opory: [1.0952, 1.0992], wsparcia: [1.0789] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 1,0952 (średnia 20-sesyjna), a wyżej do 1,0992 (maksimum z 25 listopada).", tekst_en: "Base case: a rise to 1.0952 (the 20-session average), and higher to 1.0992 (the 25 November high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,0789 (minimum z 4 grudnia) unieważnia scenariusz.", tekst_en: "A daily close below 1.0789 (the 4 December low) invalidates the setup." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa z 24 listopada minęła bez rozstrzygnięcia: przez 10 sesji kurs nie dotknął celu 1,0762 ani nie zamknął się nad 1,1023.",
+      "Rynek wycenia w około 95% podwyżkę stóp Fed w środę, więc decyzja jest w dużej mierze w cenie; ryzykiem dla scenariusza jest jastrzębi komunikat Fed i czwartkowa inflacja CPI. Poniżej ceny jest tylko jedno wsparcie ze świec, 1,0789, więc podajemy jeden poziom unieważnienia.",
+      "Cele 1,0952 i 1,0992 to średnia 20-sesyjna i maksimum z 25 listopada (CNBC). Unieważnienie to minimum 1,0789 z 4 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish analysis from 24 November ended without a resolution: over 10 sessions the rate neither touched the 1.0762 target nor closed above 1.1023.",
+      "Markets price about a 95% chance of a Fed hike on Wednesday, so the decision is largely priced in; risks to the setup are a hawkish Fed message and Thursday's CPI inflation. There is only one candle support below the price, 1.0789, so we give a single invalidation level.",
+      "The 1.0952 and 1.0992 targets are the 20-session average and the 25 November high (CNBC). The invalidation is the 4 December low of 1.0789."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: dolar amerykański (8 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "CNBC: świece dzienne EUR/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/EUR=" }
+    ]
+  },
+  {
     id: "2026-12-07-zloto", instrument: "xauusd", data: "2026-12-07", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "Złoto odbija po słabym raporcie z USA, celem 3 855", tytul_en: "Gold rebounds after weak US jobs data, eyeing 3,855",
@@ -82,6 +160,7 @@ window.ANALIZY = [
     lead: "S&P 500 stracił w piątek 1,5% do 7 297 (CNBC) po słabym raporcie z rynku pracy i wyprzedaży spółek AI, a w poniedziałek rano kontrakty tracą około 0,4%. Dopóki indeks nie zamknie się nad 7 372, bazą jest spadek do 7 211.",
     lead_en: "The S&P 500 lost 1.5% on Friday to 7,297 (CNBC) after a weak jobs report and an AI sell-off, and on Monday morning futures lose about 0.4%. Unless the index closes above 7,372, a fall to 7,211 is the base case.",
     poziomy: { cena: 7297.07, opory: [7372.14, 7427.36], wsparcia: [7211.46, 7138.93] },
+    wynik: { status: "trafiona", data: "2026-12-07", komentarz: "7 gru S&P 500 spadł do 7 200,67, poniżej celu S1 7 211,46; od publikacji żadne zamknięcie nie przekroczyło R1 7 372,14 (zamknięcie 7 222,54). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 7 Dec the S&P 500 fell to 7,200.67, below the S1 target of 7,211.46; since publication no close exceeded R1 7,372.14 (the close was 7,222.54). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 7 211,46 (minimum z 27 listopada), a niżej do 7 138,93 (minimum z 24 listopada).", tekst_en: "Base case: a fall to 7,211.46 (the 27 November low), and lower to 7,138.93 (the 24 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 7 372,14 (maksimum z 4 grudnia) unieważnia scenariusz; dalej oporem jest 7 427,36.", tekst_en: "A daily close above 7,372.14 (the 4 December high) invalidates the setup; further resistance is 7,427.36." }
@@ -294,6 +373,7 @@ window.ANALIZY = [
     lead: "Ropa WTI zyskała we wtorek 4,9% do 86,41 USD (CNBC) po atakach na tankowce w cieśninie Ormuz, a w środę rano trzyma się powyżej 86. Dopóki cena jest nad poniedziałkowym minimum 82,28, bazą jest ruch do 89,15.",
     lead_en: "WTI crude gained 4.9% on Tuesday to $86.41 (CNBC) after attacks on tankers in the Strait of Hormuz, and holds above 86 on Wednesday morning. While the price stays above Monday's low of 82.28, a move to 89.15 is the base case.",
     poziomy: { cena: 86.41, opory: [89.15, 91.42], wsparcia: [82.28, 79.07] },
+    wynik: { status: "nietrafiona", data: "2026-12-07", komentarz: "7 gru ropa WTI zamknęła się na 81,59 USD, poniżej poziomu unieważnienia S1 82,28; najwyższe maksimum od publikacji, 88,09 z 2 gru, nie dotknęło celu R1 89,15. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 7 Dec WTI crude closed at $81.59, below the S1 invalidation level of 82.28; the highest high since publication, 88.09 on 2 Dec, did not touch the R1 target of 89.15. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 89,15 (maksimum z 12 listopada), a wyżej do 91,42 (maksimum z 9 listopada).", tekst_en: "Base case: a rise to 89.15 (the 12 November high), and higher to 91.42 (the 9 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 82,28 (minimum z 30 listopada) unieważnia scenariusz; dalej wsparciem jest 79,07.", tekst_en: "A daily close below 82.28 (the 30 November low) invalidates the setup; further support is 79.07." }
@@ -696,6 +776,7 @@ window.ANALIZY = [
     lead: "EUR/USD spadł w poniedziałek do 1,0880, najniżej od 19 miesięcy, a rano jest przy 1,0910. Dopóki kurs jest pod 1,1023, bazą jest dalszy spadek do 1,0762.",
     lead_en: "EUR/USD fell to 1.0880 on Monday, a 19-month low, and is near 1.0910 this morning. While the rate stays below 1.1023, a further fall to 1.0762 is the base case.",
     poziomy: { cena: 1.091, opory: [1.1023, 1.111], wsparcia: [1.0762] },
+    wynik: { status: "bez rozstrzygnięcia", data: "2026-12-07", komentarz: "Przez 10 sesji (24 lis – 7 gru) kurs nie dotknął celu S1 1,0762 (najniżej 1,0789 4 gru) ani nie zamknął się powyżej R1 1,1023 (najwyżej 1,0971 25 lis). Horyzont minął bez rozstrzygnięcia. Źródło ceny: świece dzienne CNBC.", komentarz_en: "Over 10 sessions (24 Nov – 7 Dec) the rate neither touched the S1 target of 1.0762 (the lowest was 1.0789 on 4 Dec) nor closed above R1 1.1023 (the highest was 1.0971 on 25 Nov). The horizon passed without a resolution. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 1,0762 (rozszerzenie 161,8% spadku ze stycznia według FOREX.com).", tekst_en: "Base case: a fall to 1.0762 (the 161.8% extension of the January decline according to FOREX.com)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 1,1023 (początkowy opór według FOREX.com) unieważnia scenariusz; dalej kluczowym oporem jest 1,1110.", tekst_en: "A daily close above 1.1023 (initial resistance according to FOREX.com) invalidates the setup; further key resistance is 1.1110." }
