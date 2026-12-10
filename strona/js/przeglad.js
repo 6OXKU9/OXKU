@@ -1,51 +1,51 @@
 // PRZEGLĄD RYNKU AI. Plik nadpisywany przez Claude przy każdej aktualizacji.
 // Każda liczba ma źródło. Gdy dana nie została potwierdzona w źródle, pole zostaje puste (null) i strona pokazuje „brak danych”.
 window.PRZEGLAD = {
-  aktualizacja: "2026-12-09T22:35:00+01:00",
-  stanNa_en: "Wednesday, 9 Dec 2026 (after the US session)",
-  stanNa: "środa, 9 gru 2026 (po sesji w USA)",
-  naglowek_en: "The Fed raised rates by 25bp to 4.00–4.25% and signals at least two more hikes in 2027. US stocks recovered their losses, while silver rose 4.4% to $47 and gold 1.9% to 3,829. The Bank of Canada also hiked.",
-  naglowek: "Fed podniósł stopy o 25 pb do 4,00–4,25% i sygnalizuje co najmniej dwie podwyżki w 2027 r. Giełdy w USA odrobiły spadki, a srebro wzrosło o 4,4% do 47 USD, złoto o 1,9% do 3 829. Bank Kanady też podniósł stopy.",
+  aktualizacja: "2026-12-10T07:55:00+01:00",
+  stanNa_en: "Thursday, 10 Dec 2026 (morning)",
+  stanNa: "czwartek, 10 gru 2026 (rano)",
+  naglowek_en: "The day after the Fed hike: Nikkei +0.9% on an AI rebound, gold -1.4% to $3,780, silver -3% to 45.6. The SNB decides at 9:30 today, US CPI inflation is due at 14:30. The silver draft was settled as a miss.",
+  naglowek: "Dzień po podwyżce stóp Fed: Nikkei +0,9% na odbiciu spółek AI, złoto -1,4% do 3 780 USD, srebro -3% do 45,6. Dziś o 9:30 SNB, o 14:30 inflacja CPI w USA. Szkic na srebrze rozliczony jako nietrafiony.",
   punkty: [
-    "Fed jednogłośnie podniósł stopy o 25 pb do 4,00–4,25%, drugi raz w tym roku, zgodnie z oczekiwaniami. Projekcje zakładają co najmniej dwie kolejne podwyżki w 2027 r.; inflacja PCE ma wynieść 3,7% w 2026 r. i 2,4% w 2027 r. Bank Kanady podniósł stopę o 25 pb do 2,75%.",
-    "Według Trading Economics S&P 500 zamknął się niemal bez zmian (około -0,1%) do 7 262, Nasdaq 100 wzrósł o 0,6% do 26 831, Dow spadł o 0,3%; po decyzji indeksy traciły nawet około 1%. DAX wzrósł o 0,8% do około 25 970, najwyżej od 17 listopada.",
-    "Dolar po decyzji dotknął 105,2, najwyżej od marca 2025 r., ale potem oddał zyski: indeks -0,14% do 104,6. EUR/USD 1,0891, GBP/USD 1,3052, USD/JPY 161,12.",
-    "Srebro wzrosło o 4,4% do 47,04 USD, powyżej poziomu unieważnienia 46,82 szkicu spadkowego; złoto +1,9% do 3 829. Zapasy ropy w USA wzrosły piąty tydzień z rzędu, o 2,36 mln baryłek; WTI bez zmian przy 82,3 USD. Bitcoin dotknął 52 420 USD, teraz około 50 200 (Gemini).",
-    "Jeśli dzienne zamknięcia potwierdzą ruch, szkice spadkowe na srebrze i bitcoinie będą nietrafione; rozliczenie jutro rano na świecach dziennych. Jutro o 14:30 inflacja CPI w USA (konsensus 3,7% r/r)."
+    "Nikkei wzrósł o 0,94% do 59 915 pkt, w ciągu dnia powyżej 60 200, przy odbiciu spółek technologicznych i AI; Nvidia zyskała około 2% po publikacji opóźnionego raportu. Prowadził SoftBank.",
+    "Wczoraj Fed podniósł stopy o 25 pb do 4,00–4,25% i zapowiada kolejne podwyżki w 2027 r.; S&P 500 zamknął się niemal bez zmian. Kierunek kontraktów w USA jest dziś rano niejasny: Trading Economics podaje sprzeczne informacje.",
+    "Indeks dolara przy 104,6. EUR/USD 1,0882, GBP/USD 1,3036, USD/JPY 160,93; jen stabilizuje się przy obawach o interwencję. O 9:30 decyzja SNB (oczekiwane 0,00%).",
+    "Złoto traci 1,4% do 3 780 USD, a srebro 3% do 45,6 po wczorajszym skoku. Ropa WTI przy 82,1 USD przy dużej podaży. Bitcoin około 48 600 USD (Coinbase).",
+    "Srebro zamknęło się w środę na 46,99, powyżej poziomu unieważnienia 46,82, więc szkic spadkowy jest nietrafiony (124 rozliczone, 65 trafionych); nowy szkic spadkowy ma cel 44,72. O 14:30 inflacja CPI w USA (konsensus 3,7% r/r) i wnioski o zasiłek (konsensus 191 tys.)."
   ],
   punkty_en: [
-    "The Fed unanimously raised rates by 25bp to 4.00–4.25%, its second hike this year, as expected. Projections show at least two more hikes in 2027; PCE inflation is seen at 3.7% in 2026 and 2.4% in 2027. The Bank of Canada raised its rate by 25bp to 2.75%.",
-    "According to Trading Economics the S&P 500 closed nearly flat (about -0.1%) at 7,262, the Nasdaq 100 rose 0.6% to 26,831 and the Dow fell 0.3%; after the decision the indices were down as much as about 1%. The DAX rose 0.8% to around 25,970, its highest since 17 November.",
-    "The dollar touched 105.2 after the decision, its highest since March 2025, but then gave back gains: the index -0.14% to 104.6. EUR/USD 1.0891, GBP/USD 1.3052, USD/JPY 161.12.",
-    "Silver rose 4.4% to $47.04, above the bearish draft's 46.82 invalidation level; gold +1.9% to 3,829. US crude stocks rose for a fifth week, by 2.36M barrels; WTI flat near $82.3. Bitcoin touched $52,420, now around 50,200 (Gemini).",
-    "If daily closes confirm the move, the bearish silver and bitcoin drafts will be misses; settlement tomorrow morning on daily candles. US CPI inflation is due tomorrow at 14:30 (consensus 3.7% y/y)."
+    "The Nikkei rose 0.94% to 59,915, above 60,200 intraday, as tech and AI stocks rebounded; Nvidia gained about 2% after releasing its delayed filing. SoftBank led.",
+    "Yesterday the Fed raised rates by 25bp to 4.00–4.25% and signals more hikes in 2027; the S&P 500 closed nearly flat. The direction of US futures this morning is unclear: Trading Economics gives conflicting information.",
+    "The dollar index near 104.6. EUR/USD 1.0882, GBP/USD 1.3036, USD/JPY 160.93; the yen stabilises amid intervention concerns. The SNB decides at 9:30 (0.00% expected).",
+    "Gold loses 1.4% to $3,780 and silver 3% to 45.6 after yesterday's jump. WTI crude near $82.1 amid ample supply. Bitcoin around $48,600 (Coinbase).",
+    "Silver closed Wednesday at 46.99, above the 46.82 invalidation level, so the bearish draft is a miss (124 settled, 65 hits); the new bearish draft targets 44.72. US CPI inflation (consensus 3.7% y/y) and jobless claims (consensus 191K) are due at 14:30."
   ],
   instrumenty: {
-    sp500: { kurs: 7262, zmiana: 0.07, tydzien: -1.92, notka: "Trading Economics, po sesji. Szkic spadkowy: cel 7 139, unieważnienie 7 350.", notka_en: "Trading Economics, after the session. Bearish draft: target 7,139, invalidation 7,350.", zrodlo: 1 },
-    nasdaq: { kurs: 26831, zmiana: 0.52, tydzien: -2.52, notka: "Trading Economics, po sesji. Szkic wzrostowy: cel 27 749, unieważnienie 26 167.", notka_en: "Trading Economics, after the session. Bullish draft: target 27,749, invalidation 26,167.", zrodlo: 1 },
-    xauusd: { kurs: 3829, zmiana: 1.88, tydzien: 6.18, notka: "Szkic wzrostowy: cel 3 855, unieważnienie 3 631.", notka_en: "Bullish draft: target 3,855, invalidation 3,631.", zrodlo: 0 },
-    eurusd: { kurs: 1.0891, zmiana: 0.26, tydzien: 0.32, notka: "Nowy szkic wzrostowy: cel 1,0952, unieważnienie 1,0789.", notka_en: "New bullish draft: target 1.0952, invalidation 1.0789.", zrodlo: 2 },
-    gbpusd: { kurs: 1.3052, zmiana: 0.3, tydzien: 0.28, notka: "Szkic wzrostowy: cel 1,3095, unieważnienie 1,2949.", notka_en: "Bullish draft: target 1.3095, invalidation 1.2949.", zrodlo: 2 },
-    usdjpy: { kurs: 161.12, zmiana: 0.23, tydzien: 0.19, notka: "Szkic wzrostowy: cel 162,83, unieważnienie 158,40.", notka_en: "Bullish draft: target 162.83, invalidation 158.40.", zrodlo: 2 },
-    xagusd: { kurs: 47.04, zmiana: 4.43, tydzien: 8.94, notka: "Szkic spadkowy: cel 42,22, unieważnienie 46,82 (cena nad nim).", notka_en: "Bearish draft: target 42.22, invalidation 46.82 (price above it).", zrodlo: 0 },
-    usdpln: { kurs: 4.0983, zmiana: 0.0, tydzien: 0.26, notka: "Wtorkowe zamknięcie (CNBC). Szkic spadkowy: cel 4,0114, unieważnienie 4,1127.", notka_en: "Tuesday's close (CNBC). Bearish draft: target 4.0114, invalidation 4.1127.", zrodlo: 5 },
-    wti: { kurs: 82.31, zmiana: 0.02, tydzien: -4.74, notka: "Trading Economics (CFD). Nowy szkic spadkowy: cel 79,87, unieważnienie 84,58.", notka_en: "Trading Economics (CFD). New bearish draft: target 79.87, invalidation 84.58.", zrodlo: 3 },
-    dax: { kurs: 25970, zmiana: 0.82, tydzien: 1.61, notka: "Zamknięcie według Trading Economics. Szkic wzrostowy: cel 26 441, unieważnienie 25 603.", notka_en: "Close according to Trading Economics. Bullish draft: target 26,441, invalidation 25,603.", zrodlo: 4 },
-    btcusd: { kurs: 50189, zmiana: 6.14, tydzien: -15.83, notka: "Gemini. Szkic spadkowy: cel 45 871, unieważnienie 50 730 (maksimum dnia 52 420 nad nim; liczy się zamknięcie).", notka_en: "Gemini. Bearish draft: target 45,871, invalidation 50,730 (the day's high of 52,420 is above it; the close is what counts).", zrodlo: 6 }
+    sp500: { kurs: 7258, zmiana: -0.0, tydzien: -1.94, notka: "Środowe zamknięcie (CNBC). Szkic spadkowy: cel 7 139, unieważnienie 7 350.", notka_en: "Wednesday's close (CNBC). Bearish draft: target 7,139, invalidation 7,350.", zrodlo: 1 },
+    nasdaq: { kurs: 26852, zmiana: -0.0, tydzien: -1.88, notka: "Środowe zamknięcie (CNBC). Szkic wzrostowy: cel 27 749, unieważnienie 26 167.", notka_en: "Wednesday's close (CNBC). Bullish draft: target 27,749, invalidation 26,167.", zrodlo: 1 },
+    xauusd: { kurs: 3780.4, zmiana: -1.33, tydzien: 3.27, notka: "Szkic wzrostowy: cel 3 855, unieważnienie 3 631.", notka_en: "Bullish draft: target 3,855, invalidation 3,631.", zrodlo: 0 },
+    eurusd: { kurs: 1.0882, zmiana: -0.06, tydzien: 0.42, notka: "Nowy szkic wzrostowy: cel 1,0952, unieważnienie 1,0789.", notka_en: "New bullish draft: target 1.0952, invalidation 1.0789.", zrodlo: 2 },
+    gbpusd: { kurs: 1.3036, zmiana: -0.11, tydzien: 0.19, notka: "Szkic wzrostowy: cel 1,3095, unieważnienie 1,2949.", notka_en: "Bullish draft: target 1.3095, invalidation 1.2949.", zrodlo: 2 },
+    usdjpy: { kurs: 160.93, zmiana: -0.06, tydzien: 0.07, notka: "Szkic wzrostowy: cel 162,83, unieważnienie 158,40.", notka_en: "Bullish draft: target 162.83, invalidation 158.40.", zrodlo: 2 },
+    xagusd: { kurs: 45.58, zmiana: -3.0, tydzien: 2.38, notka: "Nowy szkic spadkowy: cel 44,72, unieważnienie 47,69.", notka_en: "New bearish draft: target 44.72, invalidation 47.69.", zrodlo: 0 },
+    usdpln: { kurs: 4.0757, zmiana: 0.0, tydzien: -0.2, notka: "Środowe zamknięcie (CNBC). Szkic spadkowy: cel 4,0114, unieważnienie 4,1127.", notka_en: "Wednesday's close (CNBC). Bearish draft: target 4.0114, invalidation 4.1127.", zrodlo: 5 },
+    wti: { kurs: 82.1, zmiana: 0.11, tydzien: -5.62, notka: "Trading Economics (CFD). Nowy szkic spadkowy: cel 79,87, unieważnienie 84,58.", notka_en: "Trading Economics (CFD). New bearish draft: target 79.87, invalidation 84.58.", zrodlo: 3 },
+    dax: { kurs: 25975, zmiana: -0.0, tydzien: 0.67, notka: "Środowe zamknięcie (CNBC). Szkic wzrostowy: cel 26 441, unieważnienie 25 603.", notka_en: "Wednesday's close (CNBC). Bullish draft: target 26,441, invalidation 25,603.", zrodlo: 5 },
+    btcusd: { kurs: 48605, zmiana: -3.64, tydzien: -17.42, notka: "Coinbase. Szkic spadkowy: cel 45 871, unieważnienie 50 730.", notka_en: "Coinbase. Bearish draft: target 45,871, invalidation 50,730.", zrodlo: 6 }
   },
   kalendarz: [
-    { dzien: "Czw 10 gru", wydarzenia: ["USA: inflacja CPI (14:30)"] }
+    { dzien: "Czw 10 gru", wydarzenia: ["Szwajcaria: decyzja SNB (9:30)", "USA: inflacja CPI (14:30)", "USA: wnioski o zasiłek (14:30)"] }
   ],
   zrodla: [
-    { nazwa: "Trading Economics: złoto (9 gru 2026)", nazwa_en: "Trading Economics: gold (9 Dec 2026)", url: "https://tradingeconomics.com/commodity/gold" },
-    { nazwa: "Trading Economics: giełda w USA (9 gru 2026)", nazwa_en: "Trading Economics: US stock market (9 Dec 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
-    { nazwa: "Trading Economics: dolar amerykański (9 gru 2026)", nazwa_en: "Trading Economics: US dollar (9 Dec 2026)", url: "https://tradingeconomics.com/united-states/currency" },
-    { nazwa: "Trading Economics: ropa naftowa (9 gru 2026)", nazwa_en: "Trading Economics: crude oil (9 Dec 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
-    { nazwa: "Trading Economics: DAX (9 gru 2026)", nazwa_en: "Trading Economics: DAX (9 Dec 2026)", url: "https://tradingeconomics.com/germany/stock-market" },
+    { nazwa: "Trading Economics: złoto (10 gru 2026)", nazwa_en: "Trading Economics: gold (10 Dec 2026)", url: "https://tradingeconomics.com/commodity/gold" },
+    { nazwa: "Trading Economics: giełda w USA (10 gru 2026)", nazwa_en: "Trading Economics: US stock market (10 Dec 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+    { nazwa: "Trading Economics: dolar amerykański (10 gru 2026)", nazwa_en: "Trading Economics: US dollar (10 Dec 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+    { nazwa: "Trading Economics: ropa naftowa (10 gru 2026)", nazwa_en: "Trading Economics: crude oil (10 Dec 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+    { nazwa: "Trading Economics: Nikkei 225 (10 gru 2026)", nazwa_en: "Trading Economics: Nikkei 225 (10 Dec 2026)", url: "https://tradingeconomics.com/japan/stock-market" },
     { nazwa: "CNBC: zamknięcia USD/PLN i DAX", nazwa_en: "CNBC: USD/PLN and DAX closes", url: "https://www.cnbc.com/quotes/PLN=" },
-    { nazwa: "Gemini: notowanie BTC/USD (9 gru 2026)", nazwa_en: "Gemini: BTC/USD quote (9 Dec 2026)", url: "https://www.gemini.com/prices/bitcoin" },
-    { nazwa: "Trading Economics: stopy procentowe w Kanadzie (9 gru 2026)", nazwa_en: "Trading Economics: Canada interest rate (9 Dec 2026)", url: "https://tradingeconomics.com/canada/interest-rate" },
-    { nazwa: "Trading Economics: zapasy ropy w USA (EIA, 9 gru 2026)", nazwa_en: "Trading Economics: US crude oil stocks (EIA, 9 Dec 2026)", url: "https://tradingeconomics.com/united-states/crude-oil-stocks-change" },
+    { nazwa: "Coinbase: notowanie BTC/USD (10 gru 2026)", nazwa_en: "Coinbase: BTC/USD quote (10 Dec 2026)", url: "https://www.coinbase.com/price/bitcoin" },
+    { nazwa: "Trading Economics: inflacja CPI w USA (kalendarz)", nazwa_en: "Trading Economics: US CPI inflation (calendar)", url: "https://tradingeconomics.com/united-states/inflation-cpi" },
+    { nazwa: "Trading Economics: stopy procentowe w Szwajcarii (kalendarz)", nazwa_en: "Trading Economics: Switzerland interest rate (calendar)", url: "https://tradingeconomics.com/switzerland/interest-rate" },
     { nazwa: "Trading Economics: decyzja Fed (9 gru 2026)", nazwa_en: "Trading Economics: Fed decision (9 Dec 2026)", url: "https://tradingeconomics.com/united-states/interest-rate" }
   ]
 };

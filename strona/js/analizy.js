@@ -24,6 +24,32 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-10-srebro", instrument: "xagusd", data: "2026-12-10", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Srebro oddaje skok po Fed, celem 44,72", tytul_en: "Silver gives back its post-Fed jump, eyeing 44.72",
+    lead: "Srebro wzrosło w środę o 4,3% do 46,99 USD (CNBC), ale w czwartek rano traci około 3% do 45,6 po jastrzębich projekcjach Fed. Dopóki cena nie zamknie się nad 47,69, bazą jest powrót do średniej 20-sesyjnej 44,72.",
+    lead_en: "Silver rose 4.3% on Wednesday to $46.99 (CNBC), but on Thursday morning it loses about 3% to 45.6 after hawkish Fed projections. Unless the price closes above 47.69, a return to the 20-session average of 44.72 is the base case.",
+    poziomy: { cena: 46.991, opory: [47.69, 49.049], wsparcia: [44.722, 42.22] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 44,722 (średnia 20-sesyjna), a niżej do 42,22 (minimum z 2 grudnia).", tekst_en: "Base case: a fall to 44.722 (the 20-session average), and lower to 42.22 (the 2 December low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 47,69 (maksimum z 18 listopada) unieważnia scenariusz; dalej oporem jest 49,049.", tekst_en: "A daily close above 47.69 (the 18 November high) invalidates the setup; further resistance is 49.049." }
+    ],
+    tresc: [
+      "Srebro zamknęło się 9 grudnia na 46,991, powyżej poziomu unieważnienia 46,82, więc poprzednia analiza spadkowa została rozliczona jako nietrafiona.",
+      "Fed podniósł stopy do 4,00–4,25% i zapowiada kolejne podwyżki w 2027 r., co ciąży metalom szlachetnym; cena wciąż jest wyraźnie pod średnią 50-sesyjną 51,46. Ryzykiem dla scenariusza jest dzisiejsza inflacja CPI w USA i słabszy dolar. Maksimum 47,264 z 9 grudnia pominęliśmy, bo leży mniej niż 1% nad ceną.",
+      "Cele 44,722 i 42,22 to średnia 20-sesyjna i minimum z 2 grudnia (CNBC). Unieważnienie to maksimum 47,69 z 18 listopada, a wyżej opór 49,049 z 16 listopada."
+    ],
+    tresc_en: [
+      "Silver closed at 46.991 on 9 December, above the 46.82 invalidation level, so the previous bearish analysis was settled as a miss.",
+      "The Fed raised rates to 4.00–4.25% and signals more hikes in 2027, which weighs on precious metals; the price is still well below its 50-session average of 51.46. Risks to the setup are today's US CPI inflation and a weaker dollar. We skipped the 47.264 high from 9 December because it lies less than 1% above the price.",
+      "The 44.722 and 42.22 targets are the 20-session average and the 2 December low (CNBC). The invalidation is the 18 November high of 47.69, with resistance at 49.049 from 16 November above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: srebro (10 gru 2026)", url: "https://tradingeconomics.com/commodity/silver" },
+      { nazwa: "CNBC: świece dzienne srebra (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAG=" }
+    ]
+  },
+  {
     id: "2026-12-08-sp500", instrument: "sp500", data: "2026-12-08", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "S&P 500 pod średnimi przed Fed, celem 7 139", tytul_en: "S&P 500 below its averages ahead of the Fed, eyeing 7,139",
@@ -240,6 +266,7 @@ window.ANALIZY = [
     lead: "Srebro zamknęło czwartek na 45,56 USD (CNBC) po wybiciu do 46,82, a w piątek rano traci 4,5% do około 43,5. Dopóki cena nie zamknie się nad 46,82, bazą jest spadek do 42,22.",
     lead_en: "Silver closed Thursday at $45.56 (CNBC) after spiking to 46.82, and on Friday morning it loses 4.5% to about 43.5. Unless the price closes above 46.82, a fall to 42.22 is the base case.",
     poziomy: { cena: 45.561, opory: [46.82, 47.69], wsparcia: [42.22, 40.66] },
+    wynik: { status: "nietrafiona", data: "2026-12-09", komentarz: "9 gru srebro zamknęło się na 46,991 USD, powyżej poziomu unieważnienia R1 46,82; najniższe minimum od publikacji, 43,083 z 4 gru, nie dotknęło celu S1 42,22. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 9 Dec silver closed at $46.991, above the R1 invalidation level of 46.82; the lowest low since publication, 43.083 on 4 Dec, did not touch the S1 target of 42.22. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 42,22 (minimum z 2 grudnia), a niżej do 40,66 (minimum z 24 listopada).", tekst_en: "Base case: a fall to 42.22 (the 2 December low), and lower to 40.66 (the 24 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 46,82 (maksimum z 3 grudnia) unieważnia scenariusz; dalej oporem jest 47,69.", tekst_en: "A daily close above 46.82 (the 3 December high) invalidates the setup; further resistance is 47.69." }
