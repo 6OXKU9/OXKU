@@ -24,12 +24,169 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-11-srebro", instrument: "xagusd", data: "2026-12-11", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Srebro pod średnią 20 sesji, celem 42,22", tytul_en: "Silver below its 20-session average, eyeing 42.22",
+    lead: "Srebro spadło w czwartek o 8,3% do 43,10 USD (CNBC), a w piątek rano traci jeszcze około 1% do 42,6. Dopóki cena nie zamknie się nad średnią 20-sesyjną 44,38, bazą jest test minimum 42,22.",
+    lead_en: "Silver fell 8.3% on Thursday to $43.10 (CNBC) and on Friday morning loses about another 1% to 42.6. Unless the price closes above the 20-session average of 44.38, a test of the 42.22 low is the base case.",
+    poziomy: { cena: 43.095, opory: [44.376, 47.264], wsparcia: [42.22, 41.079] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 42,22 (minimum z 2 grudnia), a niżej do 41,079 (minimum z 27 listopada).", tekst_en: "Base case: a fall to 42.22 (the 2 December low), and lower to 41.079 (the 27 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 44,376 (średnia 20-sesyjna) unieważnia scenariusz; dalej oporem jest 47,264.", tekst_en: "A daily close above 44.376 (the 20-session average) invalidates the setup; further resistance is 47.264." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa srebra trafiła: 10 grudnia cena zeszła do 43,051, poniżej celu 44,722.",
+      "Jastrzębi Fed i dolar blisko 21-miesięcznego maksimum ciążą metalom; srebro jest pod średnimi 20 i 50 sesji (44,38 i 51,11) i zmierza do tygodniowej straty. Ryzykiem jest odbicie po tak dużym jednodniowym spadku.",
+      "Cele 42,22 i 41,079 to minima z 2 grudnia i 27 listopada (CNBC). Unieważnienie to średnia 20-sesyjna 44,376, a wyżej opór 47,264 (maksimum z 9 grudnia)."
+    ],
+    tresc_en: [
+      "The previous bearish silver analysis was a hit: on 10 December the price fell to 43.051, below the 44.722 target.",
+      "A hawkish Fed and a dollar near a 21-month high weigh on metals; silver is below its 20- and 50-session averages (44.38 and 51.11) and heading for a weekly loss. The risk is a rebound after such a large one-day fall.",
+      "The 42.22 and 41.079 targets are the 2 December and 27 November lows (CNBC). The invalidation is the 20-session average at 44.376, with resistance at 47.264 (the 9 December high) above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: srebro (11 gru 2026)", url: "https://tradingeconomics.com/commodity/silver" },
+      { nazwa: "CNBC: świece dzienne srebra (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAG=" }
+    ]
+  },
+  {
+    id: "2026-12-11-sp500", instrument: "sp500", data: "2026-12-11", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "S&P 500 po wyprzedaży, celem 6 970", tytul_en: "S&P 500 after the sell-off, eyeing 6,970",
+    lead: "S&P 500 spadł w czwartek o 2,9% do 7 046,57 (CNBC) na obawach o finansowanie AI i jastrzębim Fed; kontrakty rano tracą około 0,1%. Dopóki indeks nie zamknie się nad 7 266, bazą jest test minimum 6 970.",
+    lead_en: "The S&P 500 fell 2.9% on Thursday to 7,046.57 (CNBC) on AI-financing worries and a hawkish Fed; futures lose about 0.1% this morning. Unless the index closes above 7,266, a test of the 6,970 low is the base case.",
+    poziomy: { cena: 7046.57, opory: [7266.13, 7372.14], wsparcia: [6970.11, 6882.66] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 6 970,11 (minimum z 25 listopada), a niżej do 6 882,66 (minimum z 20 listopada).", tekst_en: "Base case: a fall to 6,970.11 (the 25 November low), and lower to 6,882.66 (the 20 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 7 266,13 (maksimum z 10 grudnia) unieważnia scenariusz; dalej oporem jest 7 372,14.", tekst_en: "A daily close above 7,266.13 (the 10 December high) invalidates the setup; further resistance is 7,372.14." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa S&P 500 trafiła: 10 grudnia indeks zszedł do 7 038,67, poniżej celu 7 138,93.",
+      "Indeks jest pod średnimi 20, 50 i 100 sesji (7 294, 7 522 i 7 585), a spadek objął spółki półprzewodnikowe (Nvidia -5,5%, AMD -6,9% według Trading Economics). Ryzykiem jest techniczne odbicie po trzyprocentowym spadku.",
+      "Cele 6 970,11 i 6 882,66 to minima z 25 i 20 listopada (CNBC). Unieważnienie to maksimum 7 266,13 z 10 grudnia, a wyżej opór 7 372,14 z 4 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish S&P 500 analysis was a hit: on 10 December the index fell to 7,038.67, below the 7,138.93 target.",
+      "The index is below its 20-, 50- and 100-session averages (7,294, 7,522 and 7,585), and the drop hit chipmakers (Nvidia -5.5%, AMD -6.9% per Trading Economics). The risk is a technical rebound after a 3% fall.",
+      "The 6,970.11 and 6,882.66 targets are the 25 and 20 November lows (CNBC). The invalidation is the 10 December high of 7,266.13, with resistance at 7,372.14 from 4 December above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w USA (11 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne S&P 500 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.SPX" }
+    ]
+  },
+  {
+    id: "2026-12-11-nasdaq", instrument: "nasdaq", data: "2026-12-11", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Nasdaq 100 pod średnią 20 sesji, celem 24 971", tytul_en: "Nasdaq 100 below its 20-session average, eyeing 24,971",
+    lead: "Nasdaq 100 spadł w czwartek o 3,2% do 25 980,1 (CNBC), a kontrakty rano tracą około 0,5%. Dopóki indeks nie zamknie się nad średnią 20-sesyjną 26 863, bazą jest test listopadowego minimum 24 971.",
+    lead_en: "The Nasdaq 100 fell 3.2% on Thursday to 25,980.1 (CNBC), and futures lose about 0.5% this morning. Unless the index closes above the 20-session average of 26,863, a test of the November low of 24,971 is the base case.",
+    poziomy: { cena: 25980.1, opory: [26863.46, 26995.0], wsparcia: [24970.7, 24910.5] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 24 970,7 (minimum z 25 listopada), a niżej do 24 910,5 (minimum z 20 listopada).", tekst_en: "Base case: a fall to 24,970.7 (the 25 November low), and lower to 24,910.5 (the 20 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 26 863,46 (średnia 20-sesyjna) unieważnia scenariusz; dalej oporem jest 26 995 (maksimum z 10 grudnia).", tekst_en: "A daily close above 26,863.46 (the 20-session average) invalidates the setup; further resistance is 26,995 (the 10 December high)." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa Nasdaq 100 nie trafiła: 10 grudnia indeks zamknął się na 25 980,1, poniżej poziomu unieważnienia 26 166,9.",
+      "Spółki technologiczne prowadzą spadki na obawach o koszt finansowania inwestycji w AI; w piątek w Tokio Nikkei stracił około 3,5% (Trading Economics). Minimum 25 935,5 z 24 listopada pominęliśmy, bo leży mniej niż 1% pod ceną.",
+      "Cele 24 970,7 i 24 910,5 to minima z 25 i 20 listopada (CNBC). Unieważnienie to średnia 20-sesyjna 26 863,46, a wyżej opór 26 995 z 10 grudnia."
+    ],
+    tresc_en: [
+      "The previous bullish Nasdaq 100 analysis was a miss: on 10 December the index closed at 25,980.1, below the 26,166.9 invalidation level.",
+      "Tech stocks lead the losses on worries about the cost of funding AI investment; on Friday in Tokyo the Nikkei lost about 3.5% (Trading Economics). We skipped the 25,935.5 low from 24 November because it lies less than 1% below the price.",
+      "The 24,970.7 and 24,910.5 targets are the 25 and 20 November lows (CNBC). The invalidation is the 20-session average at 26,863.46, with resistance at 26,995 from 10 December above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w USA (11 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne Nasdaq 100 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.NDX" }
+    ]
+  },
+  {
+    id: "2026-12-11-eurusd", instrument: "eurusd", data: "2026-12-11", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "EUR/USD na minimum, celem odbicia 1,0897", tytul_en: "EUR/USD at a low, rebound target 1.0897",
+    lead: "EUR/USD spadł w czwartek do 1,0761 (CNBC), najniżej w danych od czerwca, a w piątek rano odbija o około 0,1% do 1,0777. Dopóki kurs nie zamknie się pod minimum 1,0752, bazą jest odbicie do 1,0897.",
+    lead_en: "EUR/USD fell on Thursday to 1.0761 (CNBC), the lowest in the data since June, and on Friday morning rebounds about 0.1% to 1.0777. Unless the rate closes below the 1.0752 low, a rebound to 1.0897 is the base case.",
+    poziomy: { cena: 1.0761, opory: [1.0897, 1.0952], wsparcia: [1.0752] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,0897 (maksimum z 10 grudnia), a wyżej do 1,0952 (minimum z 18 listopada).", tekst_en: "Base case: a rebound to 1.0897 (the 10 December high), and higher to 1.0952 (the 18 November low)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,0752 (minimum z 10 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.0752 (the 10 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa EUR/USD nie trafiła: 10 grudnia kurs zamknął się na 1,0761, poniżej poziomu unieważnienia 1,0789.",
+      "Dolar jest blisko 21-miesięcznego maksimum po jastrzębim Fed, więc scenariusz odbicia jest kontrariański i ma ciasne unieważnienie. Ryzykiem są kolejne dane z USA wspierające podwyżki stóp.",
+      "Cel 1,0897 to maksimum z 10 grudnia, a 1,0952 to minimum z 18 listopada (CNBC). Unieważnienie to minimum 1,0752 z 10 grudnia; leży mniej niż 1% pod ceną, ale niższego poziomu w danych nie ma."
+    ],
+    tresc_en: [
+      "The previous bullish EUR/USD analysis was a miss: on 10 December the rate closed at 1.0761, below the 1.0789 invalidation level.",
+      "The dollar is near a 21-month high after a hawkish Fed, so the rebound case is contrarian and has a tight invalidation. The risk is more US data supporting rate hikes.",
+      "The 1.0897 target is the 10 December high and 1.0952 is the 18 November low (CNBC). The invalidation is the 10 December low of 1.0752; it lies less than 1% below the price, but there is no lower level in the data."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: dolar amerykański (11 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "CNBC: świece dzienne EUR/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/EUR=" }
+    ]
+  },
+  {
+    id: "2026-12-11-gbpusd", instrument: "gbpusd", data: "2026-12-11", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "GBP/USD przed PKB Wielkiej Brytanii, celem 1,3053", tytul_en: "GBP/USD ahead of UK GDP, eyeing 1.3053",
+    lead: "GBP/USD spadł w czwartek do 1,2906 (CNBC), najniżej w danych od czerwca; rano kurs stoi w miejscu przed październikowym PKB Wielkiej Brytanii o 8:00. Dopóki kurs nie zamknie się pod 1,2899, bazą jest odbicie do 1,3053.",
+    lead_en: "GBP/USD fell on Thursday to 1.2906 (CNBC), the lowest in the data since June; this morning the rate is flat ahead of UK October GDP at 8:00 Warsaw time. Unless the rate closes below 1.2899, a rebound to 1.3053 is the base case.",
+    poziomy: { cena: 1.2906, opory: [1.3053, 1.3108], wsparcia: [1.2899] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,3053 (maksimum z 10 grudnia), a wyżej do 1,3108 (maksimum z 30 listopada).", tekst_en: "Base case: a rebound to 1.3053 (the 10 December high), and higher to 1.3108 (the 30 November high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,2899 (minimum z 10 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.2899 (the 10 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa GBP/USD nie trafiła: 10 grudnia kurs zamknął się na 1,2906, poniżej poziomu unieważnienia 1,2949.",
+      "Konsensus dla październikowego PKB Wielkiej Brytanii to +0,1% m/m po +0,2% we wrześniu (Trading Economics); lepszy odczyt wsparłby funta. Scenariusz jest kontrariański wobec silnego dolara i ma ciasne unieważnienie.",
+      "Cel 1,3053 to maksimum z 10 grudnia, a 1,3108 to maksimum z 30 listopada (CNBC). Unieważnienie to minimum 1,2899 z 10 grudnia; leży mniej niż 1% pod ceną, ale niższego poziomu w danych nie ma."
+    ],
+    tresc_en: [
+      "The previous bullish GBP/USD analysis was a miss: on 10 December the rate closed at 1.2906, below the 1.2949 invalidation level.",
+      "The consensus for UK October GDP is +0.1% m/m after +0.2% in September (Trading Economics); a better reading would support the pound. The setup is contrarian to a strong dollar and has a tight invalidation.",
+      "The 1.3053 target is the 10 December high and 1.3108 is the 30 November high (CNBC). The invalidation is the 10 December low of 1.2899; it lies less than 1% below the price, but there is no lower level in the data."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: PKB Wielkiej Brytanii m/m (11 gru 2026)", url: "https://tradingeconomics.com/united-kingdom/monthly-gdp-mom" },
+      { nazwa: "CNBC: świece dzienne GBP/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/GBP=" }
+    ]
+  },
+  {
+    id: "2026-12-11-usdpln", instrument: "usdpln", data: "2026-12-11", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "USD/PLN po skoku do 4,16, celem 4,1127", tytul_en: "USD/PLN after a jump to 4.16, eyeing 4.1127",
+    lead: "USD/PLN skoczył w czwartek o 2% do 4,1580 (CNBC), najwyżej w danych od czerwca, a w piątek rano dolar lekko słabnie (EUR/USD +0,1%). Dopóki kurs nie zamknie się nad 4,1659, bazą jest cofnięcie do 4,1127.",
+    lead_en: "USD/PLN jumped 2% on Thursday to 4.1580 (CNBC), the highest in the data since June, and on Friday morning the dollar weakens slightly (EUR/USD +0.1%). Unless the rate closes above 4.1659, a pullback to 4.1127 is the base case.",
+    poziomy: { cena: 4.158, opory: [4.1659], wsparcia: [4.1127, 4.0677] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo cofnięcie do 4,1127 (maksimum z 30 listopada), a niżej do 4,0677 (średnia 20-sesyjna).", tekst_en: "Base case: a pullback to 4.1127 (the 30 November high), and lower to 4.0677 (the 20-session average)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 4,1659 (maksimum z 10 grudnia) unieważnia scenariusz; wyżej w danych CNBC od czerwca nie ma oporu.", tekst_en: "A daily close above 4.1659 (the 10 December high) invalidates the setup; there is no higher resistance in the CNBC data since June." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa USD/PLN nie trafiła: 10 grudnia kurs zamknął się na 4,1580, powyżej poziomu unieważnienia 4,1127.",
+      "Czwartkowy skok wynikał z umocnienia dolara po danych o inflacji w USA (DXY +1%); po tak dużym ruchu częste jest częściowe cofnięcie. Ryzykiem jest dalsza ucieczka od ryzyka, która osłabia złotego.",
+      "Cel 4,1127 to maksimum z 30 listopada, a 4,0677 to średnia 20-sesyjna (CNBC). Unieważnienie to maksimum 4,1659 z 10 grudnia; leży mniej niż 1% nad ceną, ale wyższego poziomu w danych nie ma."
+    ],
+    tresc_en: [
+      "The previous bearish USD/PLN analysis was a miss: on 10 December the rate closed at 4.1580, above the 4.1127 invalidation level.",
+      "Thursday's jump came from dollar strength after US inflation data (DXY +1%); a partial pullback is common after such a large move. The risk is further risk aversion that weakens the zloty.",
+      "The 4.1127 target is the 30 November high and 4.0677 is the 20-session average (CNBC). The invalidation is the 10 December high of 4.1659; it lies less than 1% above the price, but there is no higher level in the data."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: dolar amerykański (11 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "CNBC: świece dzienne USD/PLN (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/PLN=" }
+    ]
+  },
+  {
     id: "2026-12-10-srebro", instrument: "xagusd", data: "2026-12-10", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "Srebro oddaje skok po Fed, celem 44,72", tytul_en: "Silver gives back its post-Fed jump, eyeing 44.72",
     lead: "Srebro wzrosło w środę o 4,3% do 46,99 USD (CNBC), ale w czwartek rano traci około 3% do 45,6 po jastrzębich projekcjach Fed. Dopóki cena nie zamknie się nad 47,69, bazą jest powrót do średniej 20-sesyjnej 44,72.",
     lead_en: "Silver rose 4.3% on Wednesday to $46.99 (CNBC), but on Thursday morning it loses about 3% to 45.6 after hawkish Fed projections. Unless the price closes above 47.69, a return to the 20-session average of 44.72 is the base case.",
     poziomy: { cena: 46.991, opory: [47.69, 49.049], wsparcia: [44.722, 42.22] },
+    wynik: { status: "trafiona", data: "2026-12-10", komentarz: "10 gru srebro spadło do 43,051 USD, poniżej celu S1 44,722; zamknięcie 43,095 było daleko pod poziomem unieważnienia R1 47,69. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 10 Dec silver fell to $43.051, below the S1 target of 44.722; the 43.095 close was well below the R1 invalidation level of 47.69. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 44,722 (średnia 20-sesyjna), a niżej do 42,22 (minimum z 2 grudnia).", tekst_en: "Base case: a fall to 44.722 (the 20-session average), and lower to 42.22 (the 2 December low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 47,69 (maksimum z 18 listopada) unieważnia scenariusz; dalej oporem jest 49,049.", tekst_en: "A daily close above 47.69 (the 18 November high) invalidates the setup; further resistance is 49.049." }
@@ -56,6 +213,7 @@ window.ANALIZY = [
     lead: "S&P 500 stracił w poniedziałek około 1% do 7 223 (CNBC) po opóźnieniu raportu kwartalnego Nvidii i spadku Tesli. We wtorek rano kontrakty odbijają o około 0,4%. Dopóki indeks nie zamknie się nad 7 350, bazą jest dalszy spadek do 7 139.",
     lead_en: "The S&P 500 lost about 1% on Monday to 7,223 (CNBC) after Nvidia delayed its quarterly filing and Tesla fell. On Tuesday morning futures rebound about 0.4%. Unless the index closes above 7,350, a further fall to 7,139 is the base case.",
     poziomy: { cena: 7222.54, opory: [7350.28, 7427.36], wsparcia: [7138.93, 6970.11] },
+    wynik: { status: "trafiona", data: "2026-12-10", komentarz: "10 gru S&P 500 spadł do 7 038,67, poniżej celu S1 7 138,93; od publikacji żadne zamknięcie nie przekroczyło R1 7 350,28 (najwyżej 7 258,07 9 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 10 Dec the S&P 500 fell to 7,038.67, below the S1 target of 7,138.93; since publication no close exceeded R1 7,350.28 (the highest was 7,258.07 on 9 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 7 138,93 (minimum z 24 listopada), a niżej do 6 970,11 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 7,138.93 (the 24 November low), and lower to 6,970.11 (the 25 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 7 350,28 (średnia 20-sesyjna) unieważnia scenariusz; dalej oporem jest 7 427,36.", tekst_en: "A daily close above 7,350.28 (the 20-session average) invalidates the setup; further resistance is 7,427.36." }
@@ -108,6 +266,7 @@ window.ANALIZY = [
     lead: "EUR/USD zamknął poniedziałek na 1,0871 (CNBC), drugi wzrost z rzędu po spadku zatrudnienia w USA. Dolar słabnie mimo oczekiwanej podwyżki stóp Fed. Dopóki kurs nie zamknie się pod 1,0789, bazą jest ruch do 1,0952.",
     lead_en: "EUR/USD closed Monday at 1.0871 (CNBC), its second straight rise after US payrolls fell. The dollar weakens despite an expected Fed hike. Unless the rate closes below 1.0789, a move to 1.0952 is the base case.",
     poziomy: { cena: 1.0871, opory: [1.0952, 1.0992], wsparcia: [1.0789] },
+    wynik: { status: "nietrafiona", data: "2026-12-10", komentarz: "10 gru EUR/USD zamknął się na 1,0761, poniżej poziomu unieważnienia S1 1,0789; najwyższe maksimum od publikacji, 1,0908 z 8 gru, nie dotknęło celu R1 1,0952. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 10 Dec EUR/USD closed at 1.0761, below the S1 invalidation level of 1.0789; the highest high since publication, 1.0908 on 8 Dec, did not touch the R1 target of 1.0952. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 1,0952 (średnia 20-sesyjna), a wyżej do 1,0992 (maksimum z 25 listopada).", tekst_en: "Base case: a rise to 1.0952 (the 20-session average), and higher to 1.0992 (the 25 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,0789 (minimum z 4 grudnia) unieważnia scenariusz.", tekst_en: "A daily close below 1.0789 (the 4 December low) invalidates the setup." }
@@ -293,6 +452,7 @@ window.ANALIZY = [
     lead: "GBP/USD spadł w czwartek do 1,2949 (CNBC), najniżej w danych od maja, przy dolarze na 21-miesięcznym szczycie. Szkic zakłada odbicie do 1,3095, ale tylko dopóki kurs nie zamknie się poniżej 1,2949.",
     lead_en: "GBP/USD fell to 1.2949 on Thursday (CNBC), the lowest in the data since May, with the dollar at a 21-month high. The draft assumes a rebound to 1.3095, but only while the rate does not close below 1.2949.",
     poziomy: { cena: 1.2968, opory: [1.3095, 1.3153], wsparcia: [1.2949] },
+    wynik: { status: "nietrafiona", data: "2026-12-10", komentarz: "10 gru GBP/USD zamknął się na 1,2906, poniżej poziomu unieważnienia S1 1,2949; najwyższe maksimum od publikacji, 1,3062 z 9 gru, nie dotknęło celu R1 1,3095. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 10 Dec GBP/USD closed at 1.2906, below the S1 invalidation level of 1.2949; the highest high since publication, 1.3062 on 9 Dec, did not touch the R1 target of 1.3095. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,3095 (maksimum z 1 grudnia), a wyżej do 1,3153 (20-sesyjna średnia).", tekst_en: "Base case: a rebound to 1.3095 (the 1 December high), and higher to 1.3153 (the 20-session average)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,2949 (minimum z 3 grudnia, najniżej w danych od maja) unieważnia scenariusz.", tekst_en: "A daily close below 1.2949 (the 3 December low, the lowest in the data since May) invalidates the setup." }
@@ -453,6 +613,7 @@ window.ANALIZY = [
     lead: "USD/PLN zamknął się we wtorek na 4,0877 (CNBC), po wycofaniu z poniedziałkowego szczytu 4,1127. Dopóki kurs nie zamknie się nad tym szczytem, bazą jest powrót do 20-sesyjnej średniej około 4,0114.",
     lead_en: "USD/PLN closed Tuesday at 4.0877 (CNBC), after pulling back from Monday's 4.1127 peak. Unless the rate closes above that peak, a return to the 20-session average around 4.0114 is the base case.",
     poziomy: { cena: 4.0877, opory: [4.1127], wsparcia: [4.0114, 3.9957] },
+    wynik: { status: "nietrafiona", data: "2026-12-10", komentarz: "10 gru USD/PLN zamknął się na 4,1580, powyżej poziomu unieważnienia R1 4,1127; najniższe minimum od publikacji, 4,0641 z 2 gru, nie dotknęło celu S1 4,0114. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 10 Dec USD/PLN closed at 4.1580, above the R1 invalidation level of 4.1127; the lowest low since publication, 4.0641 on 2 Dec, did not touch the S1 target of 4.0114. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 4,0114 (20-sesyjna średnia), a niżej do 3,9957 (minimum z 18 listopada).", tekst_en: "Base case: a fall to 4.0114 (the 20-session average), and lower to 3.9957 (the 18 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 4,1127 (maksimum z 30 listopada, najwyższe w danych od maja) unieważnia scenariusz.", tekst_en: "A daily close above 4.1127 (the 30 November high, the highest in the data since May) invalidates the setup." }
@@ -479,6 +640,7 @@ window.ANALIZY = [
     lead: "Nasdaq 100 wzrósł w poniedziałek o 1,3% do 27 065 (CNBC), a we wtorek kontrakty zyskują ponad 1%. Dopóki indeks jest nad piątkowym minimum 26 167, bazą jest wzrost do 27 749.",
     lead_en: "The Nasdaq 100 rose 1.3% on Monday to 27,065 (CNBC), and futures gain more than 1% on Tuesday. While the index stays above Friday's low of 26,167, a rise to 27,749 is the base case.",
     poziomy: { cena: 27065.4, opory: [27749.3, 28295.8], wsparcia: [26166.9, 25935.5] },
+    wynik: { status: "nietrafiona", data: "2026-12-10", komentarz: "10 gru Nasdaq 100 zamknął się na 25 980,1, poniżej poziomu unieważnienia S1 26 166,9; najwyższe maksimum od publikacji, 27 747,1 z 3 gru, nie dotknęło celu R1 27 749,3. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 10 Dec the Nasdaq 100 closed at 25,980.1, below the S1 invalidation level of 26,166.9; the highest high since publication, 27,747.1 on 3 Dec, missed the R1 target of 27,749.3. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 27 749,30 (maksimum z 19 listopada), a wyżej do 28 295,80 (maksimum z 13 listopada).", tekst_en: "Base case: a rise to 27,749.30 (the 19 November high), and higher to 28,295.80 (the 13 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 26 166,90 (minimum z 27 listopada) unieważnia scenariusz; dalej wsparciem jest 25 935,50.", tekst_en: "A daily close below 26,166.90 (the 27 November low) invalidates the setup; further support is 25,935.50." }
