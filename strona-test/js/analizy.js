@@ -24,6 +24,84 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-14-ropa", instrument: "wti", data: "2026-12-14", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Ropa WTI odbija po krachu, celem 75,68", tytul_en: "WTI crude bounces after the slump, eyeing 75.68",
+    lead: "Ropa WTI spadła w piątek o 5,8% do 77,20 USD (CNBC), najniżej od sierpnia, a w poniedziałek rano odbija o około 1% do 78,1. Dopóki cena nie zamknie się nad 79,07, bazą jest powrót do piątkowego minimum 75,68.",
+    lead_en: "WTI crude fell 5.8% on Friday to $77.20 (CNBC), the lowest since August, and on Monday morning bounces about 1% to 78.1. Unless the price closes above 79.07, a return to Friday's low of 75.68 is the base case.",
+    poziomy: { cena: 77.2, opory: [79.07, 81.39], wsparcia: [75.68, 74.24] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 75,68 (minimum z 11 grudnia), a niżej do 74,24 (minimum z 5 sierpnia).", tekst_en: "Base case: a fall to 75.68 (the 11 December low), and lower to 74.24 (the 5 August low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 79,07 (minimum z 24 listopada) unieważnia scenariusz; dalej oporem jest 81,39.", tekst_en: "A daily close above 79.07 (the 24 November low) invalidates the setup; further resistance is 81.39." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa ropy trafiła: 11 grudnia cena zeszła do 75,68, poniżej obu celów.",
+      "Rynek liczy na deeskalację wokół Iranu, a prognozy wskazują na nadwyżkę podaży w 2027 r. (Trading Economics). Cena jest daleko pod średnimi 20 i 50 sesji (83,40 i 90,18). Ryzykiem jest nowe napięcie w regionie Ormuzu.",
+      "Cele 75,68 i 74,24 to minima z 11 grudnia i 5 sierpnia (CNBC). Unieważnienie to minimum 79,07 z 24 listopada, a wyżej opór 81,39 (maksimum z 11 grudnia)."
+    ],
+    tresc_en: [
+      "The previous bearish crude analysis was a hit: on 11 December the price fell to 75.68, below both targets.",
+      "Markets hope for de-escalation around Iran, and forecasts point to a supply surplus in 2027 (Trading Economics). The price is far below its 20- and 50-session averages (83.40 and 90.18). The risk is renewed tension around Hormuz.",
+      "The 75.68 and 74.24 targets are the 11 December and 5 August lows (CNBC). The invalidation is the 24 November low of 79.07, with resistance at 81.39 (the 11 December high) above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: ropa naftowa (14 gru 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+      { nazwa: "CNBC: świece dzienne ropy WTI (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/@CL.1" }
+    ]
+  },
+  {
+    id: "2026-12-14-dax", instrument: "dax", data: "2026-12-14", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "DAX pod średnimi, celem 24 891", tytul_en: "DAX below its averages, eyeing 24,891",
+    lead: "DAX spadł w piątek o 1,1% do 25 315,6 (CNBC) i jest pod średnimi 20, 50 i 100 sesji. Dopóki indeks nie zamknie się nad średnią 50-sesyjną 25 649, bazą jest test piątkowego minimum 24 891.",
+    lead_en: "The DAX fell 1.1% on Friday to 25,315.6 (CNBC) and is below its 20-, 50- and 100-session averages. Unless the index closes above the 50-session average of 25,649, a test of Friday's low of 24,891 is the base case.",
+    poziomy: { cena: 25315.6, opory: [25648.73, 25952.2], wsparcia: [24890.8, 24698.2] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 24 890,8 (minimum z 11 grudnia), a niżej do 24 698,2 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 24,890.8 (the 11 December low), and lower to 24,698.2 (the 25 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 25 648,73 (średnia 50-sesyjna) unieważnia scenariusz; dalej oporem jest 25 952,2.", tekst_en: "A daily close above 25,648.73 (the 50-session average) invalidates the setup; further resistance is 25,952.2." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa DAX nie trafiła: 11 grudnia indeks zamknął się na 25 315,6, poniżej poziomu unieważnienia 25 602,51.",
+      "Rynek oczekuje podwyżki stóp EBC o 25 pb w tym tygodniu, a globalne obawy o finansowanie AI ciążą spółkom technologicznym i bankom (Trading Economics). Średnią 20-sesyjną 25 564 pominęliśmy, bo leży mniej niż 1% nad ceną. Ryzykiem jest odbicie za Nikkei, który w poniedziałek zyskał około 1,9%.",
+      "Cele 24 890,8 i 24 698,2 to minima z 11 grudnia i 25 listopada (CNBC). Unieważnienie to średnia 50-sesyjna 25 648,73, a wyżej opór 25 952,2 (maksimum z 10 grudnia)."
+    ],
+    tresc_en: [
+      "The previous bullish DAX analysis was a miss: on 11 December the index closed at 25,315.6, below the 25,602.51 invalidation level.",
+      "Markets expect a 25bp ECB hike this week, and global worries about AI financing weigh on tech stocks and banks (Trading Economics). We skipped the 20-session average of 25,564 because it lies less than 1% above the price. The risk is a rebound following the Nikkei, which gained about 1.9% on Monday.",
+      "The 24,890.8 and 24,698.2 targets are the 11 December and 25 November lows (CNBC). The invalidation is the 50-session average at 25,648.73, with resistance at 25,952.2 (the 10 December high) above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: DAX (11 gru 2026)", url: "https://tradingeconomics.com/germany/stock-market" },
+      { nazwa: "CNBC: świece dzienne DAX (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.GDAXI" }
+    ]
+  },
+  {
+    id: "2026-12-14-bitcoin", instrument: "btcusd", data: "2026-12-14", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Bitcoin pod średnią 20 dni, celem 45 617", tytul_en: "Bitcoin below its 20-day average, eyeing 45,617",
+    lead: "Bitcoin zamknął niedzielę na 47 968,6 USD (Coinbase), a w poniedziałek rano kosztuje około 47 500 (Gemini). Dopóki cena nie zamknie się nad 51 134,4, bazą jest powrót do minimum 45 617.",
+    lead_en: "Bitcoin closed Sunday at $47,968.6 (Coinbase), and on Monday morning trades around 47,500 (Gemini). Unless the price closes above 51,134.4, a return to the 45,617 low is the base case.",
+    poziomy: { cena: 47968.6, opory: [51134.4, 52993.2], wsparcia: [45617.0, 42883.6] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 45 617 (minimum z 11 grudnia), a niżej do 42 883,6 (minimum z 6 grudnia).", tekst_en: "Base case: a fall to 45,617 (the 11 December low), and lower to 42,883.6 (the 6 December low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 51 134,4 (maksimum z 9 grudnia) unieważnia scenariusz; dalej oporem jest 52 993,2 (średnia 20-dniowa).", tekst_en: "A daily close above 51,134.4 (the 9 December high) invalidates the setup; further resistance is 52,993.2 (the 20-day average)." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa bitcoina trafiła: 11 grudnia cena zeszła do 45 617, poniżej celu 45 871,3.",
+      "Bitcoin jest daleko pod średnimi 20 i 50 dni (52 993 i 64 340), a jastrzębi Fed i silny dolar ograniczają apetyt na ryzyko. Ryzykiem jest dalsze odbicie spółek technologicznych.",
+      "Cele 45 617 i 42 883,6 to minima z 11 i 6 grudnia (Coinbase). Unieważnienie to maksimum 51 134,4 z 9 grudnia, a wyżej średnia 20-dniowa 52 993,2."
+    ],
+    tresc_en: [
+      "The previous bearish bitcoin analysis was a hit: on 11 December the price fell to 45,617, below the 45,871.3 target.",
+      "Bitcoin is far below its 20- and 50-day averages (52,993 and 64,340), and a hawkish Fed and strong dollar limit risk appetite. The risk is a further rebound in tech stocks.",
+      "The 45,617 and 42,883.6 targets are the 11 and 6 December lows (Coinbase). The invalidation is the 9 December high of 51,134.4, with the 20-day average of 52,993.2 above."
+    ],
+    zrodla: [
+      { nazwa: "Gemini: notowanie BTC/USD (14 gru 2026)", url: "https://www.gemini.com/prices/bitcoin" },
+      { nazwa: "Coinbase: świece dzienne BTC/USD (maksima, minima i średnie)", url: "https://www.coinbase.com/price/bitcoin" }
+    ]
+  },
+  {
     id: "2026-12-11-srebro", instrument: "xagusd", data: "2026-12-11", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "Srebro pod średnią 20 sesji, celem 42,22", tytul_en: "Silver below its 20-session average, eyeing 42.22",
@@ -240,6 +318,7 @@ window.ANALIZY = [
     lead: "Ropa WTI zamknęła poniedziałek na 81,59 USD (CNBC), trzeci spadek z rzędu, przy rosnącym eksporcie z Bliskiego Wschodu i prognozach nadwyżki podaży w 2027 r. Dopóki cena nie zamknie się nad 84,58, bazą jest spadek do 79,87.",
     lead_en: "WTI crude closed Monday at $81.59 (CNBC), its third straight fall, as Middle East exports rise and forecasts point to a supply surplus in 2027. Unless the price closes above 84.58, a fall to 79.87 is the base case.",
     poziomy: { cena: 81.59, opory: [84.58, 87.09], wsparcia: [79.87, 79.07] },
+    wynik: { status: "trafiona", data: "2026-12-11", komentarz: "11 gru ropa WTI spadła do 75,68 USD, poniżej celów S1 79,87 i S2 79,07; od publikacji żadne zamknięcie nie przekroczyło R1 84,58 (najwyżej 82,29 8 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 11 Dec WTI crude fell to $75.68, below the S1 target of 79.87 and S2 of 79.07; since publication no close exceeded R1 84.58 (the highest was 82.29 on 8 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 79,87 (minimum z 23 listopada), a niżej do 79,07 (minimum z 24 listopada).", tekst_en: "Base case: a fall to 79.87 (the 23 November low), and lower to 79.07 (the 24 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 84,58 (maksimum z 4 grudnia) unieważnia scenariusz; dalej oporem jest 87,09.", tekst_en: "A daily close above 84.58 (the 4 December high) invalidates the setup; further resistance is 87.09." }
@@ -319,6 +398,7 @@ window.ANALIZY = [
     lead: "Bitcoin spadł w piątek do 41 679 USD (Coinbase), a w weekend do 40 811. W poniedziałek rano odbija do około 48 280 (Gemini), ale wciąż jest daleko pod średnimi. Dopóki cena nie zamknie się nad 50 730, bazą jest powrót do 45 871.",
     lead_en: "Bitcoin fell to $41,679 on Friday (Coinbase) and to 40,811 over the weekend. On Monday morning it rebounds to about 48,280 (Gemini) but remains far below its averages. Unless the price closes above 50,730, a return to 45,871 is the base case.",
     poziomy: { cena: 48277.28, opory: [50730.1, 53527.6], wsparcia: [45871.3, 42883.6] },
+    wynik: { status: "trafiona", data: "2026-12-11", komentarz: "11 gru bitcoin spadł do 45 617 USD, poniżej celu S1 45 871,3; od publikacji żadne zamknięcie nie przekroczyło R1 50 730,1 (najwyżej 50 439 9 gru). Źródło ceny: świece dzienne Coinbase.", komentarz_en: "On 11 Dec bitcoin fell to $45,617, below the S1 target of 45,871.3; since publication no close exceeded R1 50,730.1 (the highest was 50,439 on 9 Dec). Price source: Coinbase daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 45 871,30 (maksimum z 5 grudnia), a niżej do 42 883,60 (minimum z 6 grudnia).", tekst_en: "Base case: a fall to 45,871.30 (the 5 December high), and lower to 42,883.60 (the 6 December low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 50 730,10 (minimum z 3 grudnia) unieważnia scenariusz; dalej oporem jest 53 527,60.", tekst_en: "A daily close above 50,730.10 (the 3 December low) invalidates the setup; further resistance is 53,527.60." }
@@ -372,6 +452,7 @@ window.ANALIZY = [
     lead: "DAX zamknął piątek na 25 917 (CNBC), piątą wzrostową sesję z rzędu, mimo wyprzedaży w USA. Indeks jest nad średnimi 20-, 50- i 100-sesyjną. Dopóki nie zamknie się pod 25 603, bazą jest ruch do 26 441.",
     lead_en: "The DAX closed Friday at 25,917 (CNBC), its fifth straight up session, despite the US sell-off. The index is above its 20-, 50- and 100-session averages. Unless it closes below 25,603, a move to 26,441 is the base case.",
     poziomy: { cena: 25917, opory: [26440.6, 26662.8], wsparcia: [25602.51, 25359.5] },
+    wynik: { status: "nietrafiona", data: "2026-12-11", komentarz: "11 gru DAX zamknął się na 25 315,6, poniżej poziomu unieważnienia S1 25 602,51; najwyższe maksimum od publikacji, 26 072,2 z 9 gru, nie dotknęło celu R1 26 440,6. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 11 Dec the DAX closed at 25,315.6, below the S1 invalidation level of 25,602.51; the highest high since publication, 26,072.2 on 9 Dec, did not touch the R1 target of 26,440.6. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 26 440,60 (maksimum z 17 listopada), a wyżej do 26 662,80 (maksimum z 11 listopada).", tekst_en: "Base case: a rise to 26,440.60 (the 17 November high), and higher to 26,662.80 (the 11 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 25 602,51 (średnia 50-sesyjna) unieważnia scenariusz; dalej wsparciem jest 25 359,50.", tekst_en: "A daily close below 25,602.51 (the 50-session average) invalidates the setup; further support is 25,359.50." }
