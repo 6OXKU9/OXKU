@@ -11,7 +11,7 @@
 //   opis        jedno zdanie: dlaczego to ważne
 //   zrodlo      numer źródła z listy `zrodla` (od 0)
 window.KALENDARZ = {
-  aktualizacja: "2026-12-14T22:35:00+01:00",
+  aktualizacja: "2026-12-15T07:55:00+01:00",
   zrodla: [
     { nazwa: "Investrade: Weekly Event Calendar 19–23 paź 2026 (godziny ET)", url: "https://investrade.com/weekly-event-calendar-10-19-2026-10-23-2026/" },
     { nazwa: "Yelza: Economic Calendar 19–23 paź 2026", url: "https://yelza.com/research/economic-calendar-october-19-23-2026" },
@@ -150,7 +150,7 @@ window.KALENDARZ = {
 
 
 
-    { czas: "2026-12-15T03:00:00+01:00", kraj: "CN", nazwa: "Produkcja przemysłowa w Chinach (listopad)", wplyw: 2, instrumenty: ["xauusd", "wti"], poprzednio: "4,8% r/r", poprzednio_en: "4.8% y/y", prognoza: "4,9% r/r", prognoza_en: "4.9% y/y", aktualnie: null, opis: "Kondycja chińskiego przemysłu i popyt na surowce.", nazwa_en: "China industrial production (November)", opis_en: "The state of Chinese industry and demand for commodities.", zrodlo: 127 },
+    { czas: "2026-12-15T03:00:00+01:00", kraj: "CN", nazwa: "Produkcja przemysłowa w Chinach (listopad)", wplyw: 2, instrumenty: ["xauusd", "wti"], poprzednio: "4,8% r/r", poprzednio_en: "4.8% y/y", prognoza: "4,9% r/r", prognoza_en: "4.9% y/y", aktualnie: "4,6% r/r (poniżej konsensusu)", aktualnie_en: "4.6% y/y (below consensus)", opis: "Kondycja chińskiego przemysłu i popyt na surowce.", nazwa_en: "China industrial production (November)", opis_en: "The state of Chinese industry and demand for commodities.", zrodlo: 127 },
     { czas: "2026-12-15T03:00:00+01:00", kraj: "CN", nazwa: "Sprzedaż detaliczna w Chinach (listopad)", wplyw: 2, instrumenty: ["xauusd", "wti"], poprzednio: "0,4% r/r", poprzednio_en: "0.4% y/y", prognoza: "0,7% r/r", prognoza_en: "0.7% y/y", aktualnie: null, opis: "Popyt konsumpcyjny w Chinach; w październiku tylko 0,4% r/r.", nazwa_en: "China retail sales (November)", opis_en: "Consumer demand in China; weak in October.", zrodlo: 128 },
     { czas: "2026-12-15T14:30:00+01:00", kraj: "US", nazwa: "Inflacja PPI w USA (listopad)", wplyw: 2, instrumenty: ["eurusd", "sp500", "nasdaq"], poprzednio: "6,5% r/r", poprzednio_en: "6.5% y/y", prognoza: null, aktualnie: null, opis: "Ceny producentów; konsensus nie jest jeszcze znany.", nazwa_en: "US PPI inflation (November)", opis_en: "Producer prices; the consensus is not known yet.", zrodlo: 126 },
   ]

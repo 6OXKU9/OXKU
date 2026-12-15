@@ -24,6 +24,110 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-15-srebro", instrument: "xagusd", data: "2026-12-15", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Srebro pod średnią 20 sesji, celem 41,08", tytul_en: "Silver below its 20-session average, eyeing 41.08",
+    lead: "Srebro spadło w poniedziałek o 4,2% do 41,93 USD (CNBC), a we wtorek rano odbija o około 1,5% do 42,5. Dopóki cena nie zamknie się nad średnią 20-sesyjną 43,88, bazą jest spadek do 41,08.",
+    lead_en: "Silver fell 4.2% on Monday to $41.93 (CNBC), and on Tuesday morning bounces about 1.5% to 42.5. Unless the price closes above the 20-session average of 43.88, a fall to 41.08 is the base case.",
+    poziomy: { cena: 41.932, opory: [43.879, 44.241], wsparcia: [41.079, 40.66] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 41,079 (minimum z 27 listopada), a niżej do 40,66 (minimum z 24 listopada).", tekst_en: "Base case: a fall to 41.079 (the 27 November low), and lower to 40.66 (the 24 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 43,879 (średnia 20-sesyjna) unieważnia scenariusz; dalej oporem jest 44,241.", tekst_en: "A daily close above 43.879 (the 20-session average) invalidates the setup; further resistance is 44.241." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa srebra trafiła: 14 grudnia cena zeszła do 41,70, poniżej celu 42,22.",
+      "Dolar jest najwyżej od marca 2025 r., a rynek oczekuje kolejnych podwyżek stóp Fed (Trading Economics). Srebro jest pod średnimi 20 i 50 sesji (43,88 i 50,41). Ryzykiem jest dzisiejsza inflacja PPI w USA i dalsze odbicie po dużych spadkach.",
+      "Cele 41,079 i 40,66 to minima z 27 i 24 listopada (CNBC). Unieważnienie to średnia 20-sesyjna 43,879, a wyżej opór 44,241 (maksimum z 14 grudnia)."
+    ],
+    tresc_en: [
+      "The previous bearish silver analysis was a hit: on 14 December the price fell to 41.70, below the 42.22 target.",
+      "The dollar is at its highest since March 2025, and markets expect more Fed hikes (Trading Economics). Silver is below its 20- and 50-session averages (43.88 and 50.41). The risks are today's US PPI inflation and a further rebound after heavy losses.",
+      "The 41.079 and 40.66 targets are the 27 and 24 November lows (CNBC). The invalidation is the 20-session average at 43.879, with resistance at 44.241 (the 14 December high) above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: srebro (15 gru 2026)", url: "https://tradingeconomics.com/commodity/silver" },
+      { nazwa: "CNBC: świece dzienne srebra (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAG=" }
+    ]
+  },
+  {
+    id: "2026-12-15-bitcoin", instrument: "btcusd", data: "2026-12-15", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Bitcoin spada dalej, celem 42 884", tytul_en: "Bitcoin keeps falling, eyeing 42,884",
+    lead: "Bitcoin zamknął poniedziałek na 45 702,6 USD (Coinbase), a we wtorek rano spadł do około 43 800 (Gemini). Dopóki cena nie zamknie się nad 48 001,9, bazą jest spadek do 42 883,6.",
+    lead_en: "Bitcoin closed Monday at $45,702.6 (Coinbase), and on Tuesday morning fell to around 43,800 (Gemini). Unless the price closes above 48,001.9, a fall to 42,883.6 is the base case.",
+    poziomy: { cena: 45702.6, opory: [48001.9, 51449.69], wsparcia: [42883.6, 41601.7] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 42 883,6 (minimum z 6 grudnia), a niżej do 41 601,7 (minimum z 4 grudnia).", tekst_en: "Base case: a fall to 42,883.6 (the 6 December low), and lower to 41,601.7 (the 4 December low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 48 001,9 (maksimum z 14 grudnia) unieważnia scenariusz; dalej oporem jest 51 449,69 (średnia 20-dniowa).", tekst_en: "A daily close above 48,001.9 (the 14 December high) invalidates the setup; further resistance is 51,449.69 (the 20-day average)." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa bitcoina trafiła: 14 grudnia wieczorem cena zeszła do 45 000, poniżej celu 45 617.",
+      "Spadki spółek technologicznych i dolar najwyżej od marca 2025 r. ograniczają apetyt na ryzyko; bitcoin jest daleko pod średnimi 20 i 50 dni (51 450 i 62 924). Minimum 43 923,7 z 15 grudnia pominęliśmy, bo padło przed publikacją. Ryzykiem jest odbicie po szybkim spadku.",
+      "Cele 42 883,6 i 41 601,7 to minima z 6 i 4 grudnia (Coinbase). Unieważnienie to maksimum 48 001,9 z 14 grudnia, a wyżej średnia 20-dniowa 51 449,69."
+    ],
+    tresc_en: [
+      "The previous bearish bitcoin analysis was a hit: late on 14 December the price fell to 45,000, below the 45,617 target.",
+      "Falling tech stocks and a dollar at its highest since March 2025 limit risk appetite; bitcoin is far below its 20- and 50-day averages (51,450 and 62,924). We skipped the 43,923.7 low from 15 December because it came before publication. The risk is a rebound after a fast fall.",
+      "The 42,883.6 and 41,601.7 targets are the 6 and 4 December lows (Coinbase). The invalidation is the 14 December high of 48,001.9, with the 20-day average of 51,449.69 above."
+    ],
+    zrodla: [
+      { nazwa: "Gemini: notowanie BTC/USD (15 gru 2026)", url: "https://www.gemini.com/prices/bitcoin" },
+      { nazwa: "Coinbase: świece dzienne BTC/USD (maksima, minima i średnie)", url: "https://www.coinbase.com/price/bitcoin" }
+    ]
+  },
+  {
+    id: "2026-12-15-eurusd", instrument: "eurusd", data: "2026-12-15", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "EUR/USD na nowym minimum, celem 1,0849", tytul_en: "EUR/USD at a new low, eyeing 1.0849",
+    lead: "EUR/USD zamknął poniedziałek na 1,0741 (CNBC), najniżej w danych od czerwca, a we wtorek rano spada do 1,0724. Scenariusz odbicia do 1,0849 jest kontrariański; unieważnia go zamknięcie poniżej 1,0736.",
+    lead_en: "EUR/USD closed Monday at 1.0741 (CNBC), the lowest in the data since June, and on Tuesday morning falls to 1.0724. The rebound case to 1.0849 is contrarian; a close below 1.0736 invalidates it.",
+    poziomy: { cena: 1.0741, opory: [1.0849, 1.0888], wsparcia: [1.0736] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,0849 (maksimum z 11 grudnia), a wyżej do 1,0888 (średnia 20-sesyjna).", tekst_en: "Base case: a rebound to 1.0849 (the 11 December high), and higher to 1.0888 (the 20-session average)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,0736 (minimum z 14 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.0736 (the 14 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa EUR/USD nie trafiła: 14 grudnia kurs zamknął się na 1,0741, poniżej poziomu unieważnienia 1,0752.",
+      "Dolar jest najwyżej od marca 2025 r. po jastrzębim Fed, a w tym tygodniu decyzję podejmuje EBC, po którym rynek oczekuje podwyżki o 25 pb. Kurs jest już poniżej unieważnienia we wtorek rano, więc ryzyko szybkiej porażki jest wysokie.",
+      "Cel 1,0849 to maksimum z 11 grudnia, a 1,0888 to średnia 20-sesyjna (CNBC). Unieważnienie to minimum 1,0736 z 14 grudnia; leży mniej niż 1% pod ceną, ale niższego poziomu w danych nie ma."
+    ],
+    tresc_en: [
+      "The previous bullish EUR/USD analysis was a miss: on 14 December the rate closed at 1.0741, below the 1.0752 invalidation level.",
+      "The dollar is at its highest since March 2025 after a hawkish Fed, and the ECB decides this week, with a 25bp hike expected. The rate is already below the invalidation level on Tuesday morning, so the risk of a quick miss is high.",
+      "The 1.0849 target is the 11 December high and 1.0888 is the 20-session average (CNBC). The invalidation is the 14 December low of 1.0736; it lies less than 1% below the price, but there is no lower level in the data."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: dolar amerykański (15 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "CNBC: świece dzienne EUR/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/EUR=" }
+    ]
+  },
+  {
+    id: "2026-12-15-gbpusd", instrument: "gbpusd", data: "2026-12-15", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "GBP/USD na minimum, celem 1,3018", tytul_en: "GBP/USD at a low, eyeing 1.3018",
+    lead: "GBP/USD zamknął poniedziałek na 1,2846 (CNBC), najniżej w danych od czerwca; we wtorek rano kurs stoi w okolicy 1,2835. Scenariusz odbicia do 1,3018 jest kontrariański; unieważnia go zamknięcie poniżej 1,2838.",
+    lead_en: "GBP/USD closed Monday at 1.2846 (CNBC), the lowest in the data since June; on Tuesday morning the rate is around 1.2835. The rebound case to 1.3018 is contrarian; a close below 1.2838 invalidates it.",
+    poziomy: { cena: 1.2846, opory: [1.3018, 1.3037], wsparcia: [1.2838] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,3018 (maksimum z 3 grudnia), a wyżej do 1,3037 (średnia 20-sesyjna).", tekst_en: "Base case: a rebound to 1.3018 (the 3 December high), and higher to 1.3037 (the 20-session average)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,2838 (minimum z 14 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.2838 (the 14 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa GBP/USD nie trafiła: 14 grudnia kurs zamknął się na 1,2846, poniżej poziomu unieważnienia 1,2899.",
+      "Funta osłabiają stagnacja PKB Wielkiej Brytanii w październiku (0,0% m/m) i silny dolar. Maksimum 1,2972 z 11 grudnia pominęliśmy, bo leży mniej niż 1% nad ceną. Kurs jest już przy unieważnieniu, więc ryzyko szybkiej porażki jest wysokie.",
+      "Cel 1,3018 to maksimum z 3 grudnia, a 1,3037 to średnia 20-sesyjna (CNBC). Unieważnienie to minimum 1,2838 z 14 grudnia; leży mniej niż 1% pod ceną, ale niższego poziomu w danych nie ma."
+    ],
+    tresc_en: [
+      "The previous bullish GBP/USD analysis was a miss: on 14 December the rate closed at 1.2846, below the 1.2899 invalidation level.",
+      "The pound is weighed down by flat UK GDP in October (0.0% m/m) and a strong dollar. We skipped the 1.2972 high from 11 December because it lies less than 1% above the price. The rate is already at the invalidation level, so the risk of a quick miss is high.",
+      "The 1.3018 target is the 3 December high and 1.3037 is the 20-session average (CNBC). The invalidation is the 14 December low of 1.2838; it lies less than 1% below the price, but there is no lower level in the data."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: dolar amerykański (15 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "CNBC: świece dzienne GBP/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/GBP=" }
+    ]
+  },
+  {
     id: "2026-12-14-ropa", instrument: "wti", data: "2026-12-14", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "Ropa WTI odbija po krachu, celem 75,68", tytul_en: "WTI crude bounces after the slump, eyeing 75.68",
@@ -82,6 +186,7 @@ window.ANALIZY = [
     lead: "Bitcoin zamknął niedzielę na 47 968,6 USD (Coinbase), a w poniedziałek rano kosztuje około 47 500 (Gemini). Dopóki cena nie zamknie się nad 51 134,4, bazą jest powrót do minimum 45 617.",
     lead_en: "Bitcoin closed Sunday at $47,968.6 (Coinbase), and on Monday morning trades around 47,500 (Gemini). Unless the price closes above 51,134.4, a return to the 45,617 low is the base case.",
     poziomy: { cena: 47968.6, opory: [51134.4, 52993.2], wsparcia: [45617.0, 42883.6] },
+    wynik: { status: "trafiona", data: "2026-12-14", komentarz: "14 gru wieczorem bitcoin spadł do 45 000 USD, poniżej celu S1 45 617 (w chwili publikacji kosztował około 47 500); zamknięcie dnia 45 702,6 było daleko pod R1 51 134,4. Źródło ceny: świece dzienne Coinbase.", komentarz_en: "Late on 14 Dec bitcoin fell to $45,000, below the S1 target of 45,617 (it traded around 47,500 at publication); the 45,702.6 daily close was well below R1 51,134.4. Price source: Coinbase daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 45 617 (minimum z 11 grudnia), a niżej do 42 883,6 (minimum z 6 grudnia).", tekst_en: "Base case: a fall to 45,617 (the 11 December low), and lower to 42,883.6 (the 6 December low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 51 134,4 (maksimum z 9 grudnia) unieważnia scenariusz; dalej oporem jest 52 993,2 (średnia 20-dniowa).", tekst_en: "A daily close above 51,134.4 (the 9 December high) invalidates the setup; further resistance is 52,993.2 (the 20-day average)." }
@@ -108,6 +213,7 @@ window.ANALIZY = [
     lead: "Srebro spadło w czwartek o 8,3% do 43,10 USD (CNBC), a w piątek rano traci jeszcze około 1% do 42,6. Dopóki cena nie zamknie się nad średnią 20-sesyjną 44,38, bazą jest test minimum 42,22.",
     lead_en: "Silver fell 8.3% on Thursday to $43.10 (CNBC) and on Friday morning loses about another 1% to 42.6. Unless the price closes above the 20-session average of 44.38, a test of the 42.22 low is the base case.",
     poziomy: { cena: 43.095, opory: [44.376, 47.264], wsparcia: [42.22, 41.079] },
+    wynik: { status: "trafiona", data: "2026-12-14", komentarz: "14 gru srebro spadło do 41,70 USD, poniżej celu S1 42,22; od publikacji żadne zamknięcie nie przekroczyło R1 44,376 (najwyżej 43,783 11 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 14 Dec silver fell to $41.70, below the S1 target of 42.22; since publication no close exceeded R1 44.376 (the highest was 43.783 on 11 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 42,22 (minimum z 2 grudnia), a niżej do 41,079 (minimum z 27 listopada).", tekst_en: "Base case: a fall to 42.22 (the 2 December low), and lower to 41.079 (the 27 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 44,376 (średnia 20-sesyjna) unieważnia scenariusz; dalej oporem jest 47,264.", tekst_en: "A daily close above 44.376 (the 20-session average) invalidates the setup; further resistance is 47.264." }
@@ -186,6 +292,7 @@ window.ANALIZY = [
     lead: "EUR/USD spadł w czwartek do 1,0761 (CNBC), najniżej w danych od czerwca, a w piątek rano odbija o około 0,1% do 1,0777. Dopóki kurs nie zamknie się pod minimum 1,0752, bazą jest odbicie do 1,0897.",
     lead_en: "EUR/USD fell on Thursday to 1.0761 (CNBC), the lowest in the data since June, and on Friday morning rebounds about 0.1% to 1.0777. Unless the rate closes below the 1.0752 low, a rebound to 1.0897 is the base case.",
     poziomy: { cena: 1.0761, opory: [1.0897, 1.0952], wsparcia: [1.0752] },
+    wynik: { status: "nietrafiona", data: "2026-12-14", komentarz: "14 gru EUR/USD zamknął się na 1,0741, poniżej poziomu unieważnienia S1 1,0752; najwyższe maksimum od publikacji, 1,0849 z 11 gru, nie dotknęło celu R1 1,0897. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 14 Dec EUR/USD closed at 1.0741, below the S1 invalidation level of 1.0752; the highest high since publication, 1.0849 on 11 Dec, did not touch the R1 target of 1.0897. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,0897 (maksimum z 10 grudnia), a wyżej do 1,0952 (minimum z 18 listopada).", tekst_en: "Base case: a rebound to 1.0897 (the 10 December high), and higher to 1.0952 (the 18 November low)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,0752 (minimum z 10 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.0752 (the 10 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
@@ -212,6 +319,7 @@ window.ANALIZY = [
     lead: "GBP/USD spadł w czwartek do 1,2906 (CNBC), najniżej w danych od czerwca; rano kurs stoi w miejscu przed październikowym PKB Wielkiej Brytanii o 8:00. Dopóki kurs nie zamknie się pod 1,2899, bazą jest odbicie do 1,3053.",
     lead_en: "GBP/USD fell on Thursday to 1.2906 (CNBC), the lowest in the data since June; this morning the rate is flat ahead of UK October GDP at 8:00 Warsaw time. Unless the rate closes below 1.2899, a rebound to 1.3053 is the base case.",
     poziomy: { cena: 1.2906, opory: [1.3053, 1.3108], wsparcia: [1.2899] },
+    wynik: { status: "nietrafiona", data: "2026-12-14", komentarz: "14 gru GBP/USD zamknął się na 1,2846, poniżej poziomu unieważnienia S1 1,2899; najwyższe maksimum od publikacji, 1,2972 z 11 gru, nie dotknęło celu R1 1,3053. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 14 Dec GBP/USD closed at 1.2846, below the S1 invalidation level of 1.2899; the highest high since publication, 1.2972 on 11 Dec, did not touch the R1 target of 1.3053. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,3053 (maksimum z 10 grudnia), a wyżej do 1,3108 (maksimum z 30 listopada).", tekst_en: "Base case: a rebound to 1.3053 (the 10 December high), and higher to 1.3108 (the 30 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,2899 (minimum z 10 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.2899 (the 10 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
