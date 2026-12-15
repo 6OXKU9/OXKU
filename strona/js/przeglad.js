@@ -1,47 +1,47 @@
 // PRZEGLĄD RYNKU AI. Plik nadpisywany przez Claude przy każdej aktualizacji.
 // Każda liczba ma źródło. Gdy dana nie została potwierdzona w źródle, pole zostaje puste (null) i strona pokazuje „brak danych”.
 window.PRZEGLAD = {
-  aktualizacja: "2026-12-15T13:55:00+01:00",
-  stanNa_en: "Tuesday, 15 Dec 2026 (before the US session)",
-  stanNa: "wtorek, 15 gru 2026 (przed sesją w USA)",
-  naglowek_en: "The DAX loses 0.3–0.6% ahead of central bank decisions; US futures rise after Oracle's results. Gold +1.2%, silver +2.6%, the dollar near 106. US PPI inflation at 14:30.",
-  naglowek: "DAX traci 0,3–0,6% przed decyzjami banków centralnych; kontrakty w USA rosną po wynikach Oracle. Złoto +1,2%, srebro +2,6%, dolar przy 106. O 14:30 inflacja PPI w USA.",
+  aktualizacja: "2026-12-15T22:35:00+01:00",
+  stanNa_en: "Tuesday, 15 Dec 2026 (after the US session)",
+  stanNa: "wtorek, 15 gru 2026 (po sesji w USA)",
+  naglowek_en: "S&P 500 -1.2–1.3% to around 6,903, Nasdaq 100 -0.9%, Dow -1.4%. Core PPI inflation hotter than expected; Nvidia falls on new export curbs. Gold +1.25%, silver +2.3%, WTI crude -2% to $76.",
+  naglowek: "S&P 500 -1,2–1,3% do około 6 903, Nasdaq 100 -0,9%, Dow -1,4%. Bazowa inflacja PPI wyższa od oczekiwań; Nvidia traci na nowych ograniczeniach eksportu. Złoto +1,25%, srebro +2,3%, ropa WTI -2% do 76 USD.",
   punkty: [
-    "DAX traci około 0,3–0,6% do około 25 200–25 270 pkt (Trading Economics), pod presją spółek technologicznych i banków oraz ostrożności przed decyzjami banków centralnych w tym tygodniu. Według nagłówka Trading Economics nastroje w niemieckiej gospodarce (ZEW) wyraźnie pogorszyły się w grudniu. Rano Nikkei stracił około 0,5–0,7%.",
-    "W poniedziałek S&P 500 zamknął się na 6 984,58 (-1,2%), a Nasdaq 100 na 25 951,6 (-1,4%) według świec CNBC. Kontrakty w USA rosną po lepszych od oczekiwań wynikach Oracle (Trading Economics, bez poziomów).",
-    "Indeks dolara około 106,0 (+0,1%), blisko najwyższego poziomu od marca 2025 r.; rynek wycenia prawdopodobną podwyżkę stóp Fed w styczniu. EUR/USD 1,0735, GBP/USD 1,2827, USD/JPY 161,99. O 14:30 USA publikują inflację PPI za listopad (poprzednio 6,5% r/r).",
-    "Złoto zyskuje 1,2% do około 3 708 USD, a srebro 2,6% do 43,01. Ropa WTI około 77,2 USD (-0,4%), blisko najniższego poziomu od sierpnia, bo rynek oczekuje nadwyżki podaży. Bitcoin odbił do około 45 800 USD po nocnym spadku do 43 464 (Gemini).",
-    "Na świecach z 14 grudnia rozliczyliśmy cztery szkice: spadkowe na srebro i bitcoina trafione, wzrostowe na EUR/USD i GBP/USD nietrafione. Dla tych instrumentów są nowe szkice; szkice wzrostowe na pary z dolarem są kontrariańskie i mają ciasne unieważnienia."
+    "Inflacja PPI w USA spadła w listopadzie do 5,7% r/r (konsensus 5,9%, poprzednio skorygowane 6,3%), ale bazowa wzrosła do 4,9% r/r z 4,8% i rynek odczytał ją jako wyższą od oczekiwań. Wzrosły oczekiwania na kolejne podwyżki stóp Fed.",
+    "Według Trading Economics S&P 500 stracił około 1,2–1,3% do około 6 903, Nasdaq 100 około 0,9% do 25 794, a Dow około 1,4%. Nvidia spadła po nowych ograniczeniach eksportu do Azji; rano kontrakty rosły po wynikach Oracle, ale wzrosty zniknęły w trakcie sesji. Notowania są przybliżone (CFD).",
+    "DAX zamknął się spadkiem o 0,9% do około 25 133 pkt (Trading Economics); nastroje ZEW w Niemczech spadły w grudniu mocniej od oczekiwań. Indeks dolara oddał 0,2% do 105,74 po ośmiu tygodniach wzrostów. EUR/USD 1,0773, GBP/USD 1,2849, USD/JPY 161,77.",
+    "Złoto zyskało 1,25% do około 3 710 USD, a srebro 2,3% do 42,89. Ropa WTI spadła o około 2% do 76,01 USD, bo rynek oczekuje nadwyżki podaży, a transport przez Cieśninę Ormuz wraca do normy. Bitcoin około 45 200 USD (Gemini).",
+    "S&P 500 jest pod celem 6 970 szkicu spadkowego; rozliczenie jutro rano na świecach dziennych. W tym tygodniu decyzja EBC; rynek oczekuje podwyżki o 25 pb."
   ],
   punkty_en: [
-    "The DAX loses about 0.3–0.6% to around 25,200–25,270 (Trading Economics), weighed down by tech stocks and banks and caution ahead of this week's central bank decisions. According to a Trading Economics headline, German economic sentiment (ZEW) fell sharply in December. Earlier the Nikkei lost about 0.5–0.7%.",
-    "On Monday the S&P 500 closed at 6,984.58 (-1.2%) and the Nasdaq 100 at 25,951.6 (-1.4%) per CNBC candles. US futures rise after Oracle beat expectations (Trading Economics, no levels given).",
-    "The dollar index is around 106.0 (+0.1%), near its highest since March 2025; markets price a likely Fed hike in January. EUR/USD 1.0735, GBP/USD 1.2827, USD/JPY 161.99. At 14:30 Warsaw time the US publishes November PPI inflation (previous 6.5% y/y).",
-    "Gold gains 1.2% to around $3,708, and silver 2.6% to 43.01. WTI crude around $77.2 (-0.4%), near the lowest since August as markets expect a supply surplus. Bitcoin rebounded to around $45,800 after an overnight fall to 43,464 (Gemini).",
-    "On the 14 December candles we settled four drafts: bearish silver and bitcoin hits, bullish EUR/USD and GBP/USD misses. These instruments have new drafts; the bullish dollar-pair drafts are contrarian with tight invalidations."
+    "US PPI inflation fell to 5.7% y/y in November (consensus 5.9%, previous revised to 6.3%), but core rose to 4.9% y/y from 4.8% and markets read it as hotter than expected. Expectations of further Fed hikes rose.",
+    "According to Trading Economics the S&P 500 lost about 1.2–1.3% to around 6,903, the Nasdaq 100 about 0.9% to 25,794 and the Dow about 1.4%. Nvidia fell on new export curbs to Asia; futures rose in the morning after Oracle's results, but the gains faded during the session. Quotes are approximate (CFD).",
+    "The DAX closed 0.9% lower at around 25,133 (Trading Economics); German ZEW sentiment fell more than expected in December. The dollar index gave back 0.2% to 105.74 after eight weeks of gains. EUR/USD 1.0773, GBP/USD 1.2849, USD/JPY 161.77.",
+    "Gold gained 1.25% to around $3,710, and silver 2.3% to 42.89. WTI crude fell about 2% to $76.01 as markets expect oversupply and shipping through the Strait of Hormuz returns to normal. Bitcoin around $45,200 (Gemini).",
+    "The S&P 500 is below the 6,970 target of its bearish draft; settlement tomorrow morning on daily candles. The ECB decides this week; markets expect a 25bp hike."
   ],
   instrumenty: {
-    sp500: { kurs: 6984.58, zmiana: 0.0, tydzien: -3.29, notka: "Poniedziałkowe zamknięcie (CNBC). Szkic spadkowy: cel 6 970, unieważnienie 7 266.", notka_en: "Monday's close (CNBC). Bearish draft: target 6,970, invalidation 7,266.", zrodlo: 1 },
-    nasdaq: { kurs: 25951.6, zmiana: 0.0, tydzien: -1.9, notka: "Poniedziałkowe zamknięcie (CNBC). Szkic spadkowy: cel 24 971, unieważnienie 26 863.", notka_en: "Monday's close (CNBC). Bearish draft: target 24,971, invalidation 26,863.", zrodlo: 1 },
-    xauusd: { kurs: 3707.8, zmiana: 1.16, tydzien: -1.93, notka: "Szkic wzrostowy: cel 3 855, unieważnienie 3 631.", notka_en: "Bullish draft: target 3,855, invalidation 3,631.", zrodlo: 3 },
-    eurusd: { kurs: 1.0735, zmiana: -0.06, tydzien: -1.25, notka: "Nowy szkic wzrostowy: cel 1,0849, unieważnienie 1,0736 (cena pod nim).", notka_en: "New bullish draft: target 1.0849, invalidation 1.0736 (price below it).", zrodlo: 2 },
-    gbpusd: { kurs: 1.2827, zmiana: -0.15, tydzien: -1.29, notka: "Nowy szkic wzrostowy: cel 1,3018, unieważnienie 1,2838 (cena pod nim).", notka_en: "New bullish draft: target 1.3018, invalidation 1.2838 (price below it).", zrodlo: 2 },
-    usdjpy: { kurs: 161.99, zmiana: 0.1, tydzien: 1.02, notka: "Szkic wzrostowy: cel 162,83, unieważnienie 158,40.", notka_en: "Bullish draft: target 162.83, invalidation 158.40.", zrodlo: 2 },
-    xagusd: { kurs: 43.01, zmiana: 2.57, tydzien: -5.05, notka: "Nowy szkic spadkowy: cel 41,08, unieważnienie 43,88.", notka_en: "New bearish draft: target 41.08, invalidation 43.88.", zrodlo: 3 },
+    sp500: { kurs: 6903, zmiana: -1.17, tydzien: -4.42, notka: "Trading Economics, po sesji (przybliżone). Szkic spadkowy: cel 6 970 (cena pod nim), unieważnienie 7 266.", notka_en: "Trading Economics, after the session (approximate). Bearish draft: target 6,970 (price below it), invalidation 7,266.", zrodlo: 0 },
+    nasdaq: { kurs: 25794, zmiana: -0.61, tydzien: -2.5, notka: "Trading Economics, po sesji. Szkic spadkowy: cel 24 971, unieważnienie 26 863.", notka_en: "Trading Economics, after the session. Bearish draft: target 24,971, invalidation 26,863.", zrodlo: 0 },
+    xauusd: { kurs: 3709.5, zmiana: 1.2, tydzien: -1.89, notka: "Szkic wzrostowy: cel 3 855, unieważnienie 3 631.", notka_en: "Bullish draft: target 3,855, invalidation 3,631.", zrodlo: 3 },
+    eurusd: { kurs: 1.0773, zmiana: 0.3, tydzien: -0.9, notka: "Szkic wzrostowy: cel 1,0849, unieważnienie 1,0736.", notka_en: "Bullish draft: target 1.0849, invalidation 1.0736.", zrodlo: 2 },
+    gbpusd: { kurs: 1.2849, zmiana: 0.02, tydzien: -1.12, notka: "Szkic wzrostowy: cel 1,3018, unieważnienie 1,2838.", notka_en: "Bullish draft: target 1.3018, invalidation 1.2838.", zrodlo: 2 },
+    usdjpy: { kurs: 161.77, zmiana: -0.04, tydzien: 0.89, notka: "Szkic wzrostowy: cel 162,83, unieważnienie 158,40.", notka_en: "Bullish draft: target 162.83, invalidation 158.40.", zrodlo: 2 },
+    xagusd: { kurs: 42.89, zmiana: 2.28, tydzien: -5.32, notka: "Nowy szkic spadkowy: cel 41,08, unieważnienie 43,88.", notka_en: "New bearish draft: target 41.08, invalidation 43.88.", zrodlo: 3 },
     usdpln: { kurs: 4.1532, zmiana: 0.0, tydzien: 2.07, notka: "Poniedziałkowe zamknięcie (CNBC). Szkic spadkowy: cel 4,1127, unieważnienie 4,1659.", notka_en: "Monday's close (CNBC). Bearish draft: target 4.1127, invalidation 4.1659.", zrodlo: 5 },
-    wti: { kurs: 77.19, zmiana: -0.43, tydzien: -5.39, notka: "Trading Economics (CFD). Szkic spadkowy: cel 75,68, unieważnienie 79,07.", notka_en: "Trading Economics (CFD). Bearish draft: target 75.68, invalidation 79.07.", zrodlo: 3 },
-    dax: { kurs: 25204, zmiana: -0.61, tydzien: -2.31, notka: "Trading Economics, w trakcie sesji. Szkic spadkowy: cel 24 891, unieważnienie 25 649.", notka_en: "Trading Economics, during the session. Bearish draft: target 24,891, invalidation 25,649.", zrodlo: 8 },
-    btcusd: { kurs: 45806, zmiana: 0.23, tydzien: -3.36, notka: "Gemini. Nowy szkic spadkowy: cel 42 884, unieważnienie 48 002.", notka_en: "Gemini. New bearish draft: target 42,884, invalidation 48,002.", zrodlo: 6 }
+    wti: { kurs: 76.01, zmiana: -1.95, tydzien: -6.84, notka: "Trading Economics (CFD). Szkic spadkowy: cel 75,68, unieważnienie 79,07.", notka_en: "Trading Economics (CFD). Bearish draft: target 75.68, invalidation 79.07.", zrodlo: 3 },
+    dax: { kurs: 25133, zmiana: -0.89, tydzien: -2.58, notka: "Zamknięcie według Trading Economics. Szkic spadkowy: cel 24 891, unieważnienie 25 649.", notka_en: "Close according to Trading Economics. Bearish draft: target 24,891, invalidation 25,649.", zrodlo: 8 },
+    btcusd: { kurs: 45211, zmiana: -1.08, tydzien: -4.62, notka: "Gemini. Nowy szkic spadkowy: cel 42 884, unieważnienie 48 002.", notka_en: "Gemini. New bearish draft: target 42,884, invalidation 48,002.", zrodlo: 6 }
   },
   kalendarz: [
 
   ],
   zrodla: [
-    { nazwa: "Trading Economics: giełda w Japonii (15 gru 2026)", nazwa_en: "Trading Economics: Japan stock market (15 Dec 2026)", url: "https://tradingeconomics.com/japan/stock-market" },
+    { nazwa: "Trading Economics: giełda w USA (15 gru 2026, wieczór)", nazwa_en: "Trading Economics: US stock market (15 Dec 2026, evening)", url: "https://tradingeconomics.com/united-states/stock-market" },
     { nazwa: "CNBC: świece dzienne S&P 500", nazwa_en: "CNBC: S&P 500 daily candles", url: "https://www.cnbc.com/quotes/.SPX" },
-    { nazwa: "Trading Economics: dolar amerykański (15 gru 2026)", nazwa_en: "Trading Economics: US dollar (15 Dec 2026)", url: "https://tradingeconomics.com/united-states/currency" },
-    { nazwa: "Trading Economics: ropa naftowa, złoto i srebro (15 gru 2026)", nazwa_en: "Trading Economics: crude oil, gold and silver (15 Dec 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
-    { nazwa: "Trading Economics: produkcja przemysłowa w Chinach (15 gru 2026)", nazwa_en: "Trading Economics: China industrial production (15 Dec 2026)", url: "https://tradingeconomics.com/china/industrial-production" },
+    { nazwa: "Trading Economics: dolar amerykański (15 gru 2026, wieczór)", nazwa_en: "Trading Economics: US dollar (15 Dec 2026, evening)", url: "https://tradingeconomics.com/united-states/currency" },
+    { nazwa: "Trading Economics: ropa naftowa, złoto i srebro (15 gru 2026, wieczór)", nazwa_en: "Trading Economics: crude oil, gold and silver (15 Dec 2026, evening)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+    { nazwa: "Trading Economics: inflacja PPI w USA (15 gru 2026)", nazwa_en: "Trading Economics: US PPI inflation (15 Dec 2026)", url: "https://tradingeconomics.com/united-states/producer-prices-change" },
     { nazwa: "CNBC: zamknięcia USD/PLN i DAX", nazwa_en: "CNBC: USD/PLN and DAX closes", url: "https://www.cnbc.com/quotes/PLN=" },
     { nazwa: "Gemini: notowanie BTC/USD (15 gru 2026)", nazwa_en: "Gemini: BTC/USD quote (15 Dec 2026)", url: "https://www.gemini.com/prices/bitcoin" },
     { nazwa: "Trading Economics: inflacja PPI w USA (kalendarz)", nazwa_en: "Trading Economics: US PPI inflation (calendar)", url: "https://tradingeconomics.com/united-states/producer-prices-change" },
