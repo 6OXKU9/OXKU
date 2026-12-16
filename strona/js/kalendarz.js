@@ -11,7 +11,7 @@
 //   opis        jedno zdanie: dlaczego to ważne
 //   zrodlo      numer źródła z listy `zrodla` (od 0)
 window.KALENDARZ = {
-  aktualizacja: "2026-12-16T07:55:00+01:00",
+  aktualizacja: "2026-12-16T13:55:00+01:00",
   zrodla: [
     { nazwa: "Investrade: Weekly Event Calendar 19–23 paź 2026 (godziny ET)", url: "https://investrade.com/weekly-event-calendar-10-19-2026-10-23-2026/" },
     { nazwa: "Yelza: Economic Calendar 19–23 paź 2026", url: "https://yelza.com/research/economic-calendar-october-19-23-2026" },
@@ -154,6 +154,6 @@ window.KALENDARZ = {
     { czas: "2026-12-15T03:00:00+01:00", kraj: "CN", nazwa: "Produkcja przemysłowa w Chinach (listopad)", wplyw: 2, instrumenty: ["xauusd", "wti"], poprzednio: "4,8% r/r", poprzednio_en: "4.8% y/y", prognoza: "4,9% r/r", prognoza_en: "4.9% y/y", aktualnie: "4,6% r/r (poniżej konsensusu)", aktualnie_en: "4.6% y/y (below consensus)", opis: "Kondycja chińskiego przemysłu i popyt na surowce.", nazwa_en: "China industrial production (November)", opis_en: "The state of Chinese industry and demand for commodities.", zrodlo: 127 },
     { czas: "2026-12-15T03:00:00+01:00", kraj: "CN", nazwa: "Sprzedaż detaliczna w Chinach (listopad)", wplyw: 2, instrumenty: ["xauusd", "wti"], poprzednio: "0,4% r/r", poprzednio_en: "0.4% y/y", prognoza: "0,7% r/r", prognoza_en: "0.7% y/y", aktualnie: null, opis: "Popyt konsumpcyjny w Chinach; w październiku tylko 0,4% r/r.", nazwa_en: "China retail sales (November)", opis_en: "Consumer demand in China; weak in October.", zrodlo: 128 },
     { czas: "2026-12-15T14:30:00+01:00", kraj: "US", nazwa: "Inflacja PPI w USA (listopad)", wplyw: 2, instrumenty: ["eurusd", "sp500", "nasdaq"], poprzednio: "6,5% r/r", poprzednio_en: "6.5% y/y", prognoza: "5,9% r/r", prognoza_en: "5.9% y/y", aktualnie: "5,7% r/r (bazowa 4,9% r/r); poprzedni odczyt skorygowany do 6,3%", aktualnie_en: "5.7% y/y (core 4.9% y/y); previous revised to 6.3%", opis: "Ceny producentów; bazowa inflacja PPI wyższa od oczekiwań.", nazwa_en: "US PPI inflation (November)", opis_en: "Producer prices; core PPI came in hotter than expected.", zrodlo: 126 },
-    { czas: "2026-12-16T08:00:00+01:00", kraj: "GB", nazwa: "Inflacja CPI w Wielkiej Brytanii (listopad)", wplyw: 2, instrumenty: ["gbpusd"], poprzednio: "3,6% r/r", poprzednio_en: "3.6% y/y", prognoza: "3,7% r/r", prognoza_en: "3.7% y/y", aktualnie: null, opis: "Inflacja przed grudniową decyzją Banku Anglii.", nazwa_en: "UK CPI inflation (November)", opis_en: "Inflation ahead of the Bank of England's December decision.", zrodlo: 129 },
+    { czas: "2026-12-16T08:00:00+01:00", kraj: "GB", nazwa: "Inflacja CPI w Wielkiej Brytanii (listopad)", wplyw: 2, instrumenty: ["gbpusd"], poprzednio: "3,6% r/r", poprzednio_en: "3.6% y/y", prognoza: "3,7% r/r", prognoza_en: "3.7% y/y", aktualnie: "3,6% r/r (bazowa 2,8% r/r, bez zmian)", aktualnie_en: "3.6% y/y (core 2.8% y/y, unchanged)", opis: "Inflacja przed grudniową decyzją Banku Anglii.", nazwa_en: "UK CPI inflation (November)", opis_en: "Inflation ahead of the Bank of England's December decision.", zrodlo: 129 },
   ]
 };
