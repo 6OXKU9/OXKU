@@ -24,6 +24,58 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-16-sp500", instrument: "sp500", data: "2026-12-16", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "S&P 500 przy listopadowym minimum, celem odbicia 7 025", tytul_en: "S&P 500 at the November low, rebound target 7,025",
+    lead: "S&P 500 spadł we wtorek o 1,3% do 6 893,46 (CNBC), tuż nad listopadowym minimum 6 882,66. Scenariusz odbicia do 7 025 jest kontrariański; unieważnia go zamknięcie poniżej 6 882,66.",
+    lead_en: "The S&P 500 fell 1.3% on Tuesday to 6,893.46 (CNBC), just above the November low of 6,882.66. The rebound case to 7,025 is contrarian; a close below 6,882.66 invalidates it.",
+    poziomy: { cena: 6893.46, opory: [7025.14, 7124.74], wsparcia: [6882.66] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo odbicie do 7 025,14 (maksimum z 15 grudnia), a wyżej do 7 124,74 (maksimum z 11 grudnia).", tekst_en: "Base case: a rebound to 7,025.14 (the 15 December high), and higher to 7,124.74 (the 11 December high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 6 882,66 (minimum z 20 listopada) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 6,882.66 (the 20 November low) invalidates the setup; there is no lower support in the CNBC data since June." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa S&P 500 trafiła: 15 grudnia indeks zszedł do 6 893,32, poniżej celu 6 970,11.",
+      "Indeks jest daleko pod średnimi 20, 50 i 100 sesji (7 213, 7 477 i 7 571), a bazowa inflacja PPI i jastrzębi Fed ciążą rynkowi. Scenariusz zakłada odbicie od listopadowego minimum i jest kontrariański wobec trendu.",
+      "Cele 7 025,14 i 7 124,74 to maksima z 15 i 11 grudnia (CNBC). Unieważnienie to minimum 6 882,66 z 20 listopada; leży mniej niż 1% pod ceną, ale niższego poziomu w danych nie ma."
+    ],
+    tresc_en: [
+      "The previous bearish S&P 500 analysis was a hit: on 15 December the index fell to 6,893.32, below the 6,970.11 target.",
+      "The index is far below its 20-, 50- and 100-session averages (7,213, 7,477 and 7,571), and core PPI inflation and a hawkish Fed weigh on the market. The setup assumes a rebound from the November low and runs against the trend.",
+      "The 7,025.14 and 7,124.74 targets are the 15 and 11 December highs (CNBC). The invalidation is the 20 November low of 6,882.66; it lies less than 1% below the price, but there is no lower level in the data."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w USA (15 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne S&P 500 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.SPX" }
+    ]
+  },
+  {
+    id: "2026-12-16-usdjpy", instrument: "usdjpy", data: "2026-12-16", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "USD/JPY nad średnimi, celem 163,73", tytul_en: "USD/JPY above its averages, eyeing 163.73",
+    lead: "USD/JPY zamknął wtorek na 161,80 (CNBC), a w środę rano kurs jest przy 162,00. Dopóki kurs nie zamknie się pod 160,13, bazą jest wzrost do lipcowego maksimum 163,73.",
+    lead_en: "USD/JPY closed Tuesday at 161.80 (CNBC), and on Wednesday morning the rate is at 162.00. Unless the rate closes below 160.13, a rise to the July high of 163.73 is the base case.",
+    poziomy: { cena: 161.8, opory: [163.73, 163.98], wsparcia: [160.13, 159.067] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 163,73 (maksimum z 30 lipca), a wyżej do 163,98 (maksimum z 23 lipca).", tekst_en: "Base case: a rise to 163.73 (the 30 July high), and higher to 163.98 (the 23 July high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 160,13 (minimum z 8 grudnia) unieważnia scenariusz; niżej wsparciem jest 159,067 (średnia 50-sesyjna).", tekst_en: "A daily close below 160.13 (the 8 December low) invalidates the setup; lower support is 159.067 (the 50-session average)." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa USD/JPY minęła bez rozstrzygnięcia: przez 10 sesji kurs nie dotknął celu 162,83.",
+      "Kurs jest nad średnimi 20, 50 i 100 sesji (160,26, 159,07 i 158,44), a rynek oczekuje dalszych podwyżek stóp Fed. Słaby eksport Japonii w listopadzie (Trading Economics) nie wspiera jena. Średnią 20-sesyjną 160,26 pominęliśmy, bo leży mniej niż 1% pod ceną. Ryzykiem jest interwencja władz Japonii.",
+      "Cele 163,73 i 163,98 to maksima z 30 i 23 lipca (CNBC). Unieważnienie to minimum 160,13 z 8 grudnia, a niżej średnia 50-sesyjna 159,067."
+    ],
+    tresc_en: [
+      "The previous bullish USD/JPY analysis expired without a resolution: over 10 sessions the rate did not touch the 162.83 target.",
+      "The rate is above its 20-, 50- and 100-session averages (160.26, 159.07 and 158.44), and markets expect more Fed hikes. Weak Japanese exports in November (Trading Economics) do not support the yen. We skipped the 20-session average of 160.26 because it lies less than 1% below the price. The risk is intervention by Japanese authorities.",
+      "The 163.73 and 163.98 targets are the 30 and 23 July highs (CNBC). The invalidation is the 8 December low of 160.13, with the 50-session average of 159.067 below."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w Japonii (16 gru 2026)", url: "https://tradingeconomics.com/japan/stock-market" },
+      { nazwa: "CNBC: świece dzienne USD/JPY (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/JPY=" }
+    ]
+  },
+  {
     id: "2026-12-15-srebro", instrument: "xagusd", data: "2026-12-15", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "Srebro pod średnią 20 sesji, celem 41,08", tytul_en: "Silver below its 20-session average, eyeing 41.08",
@@ -240,6 +292,7 @@ window.ANALIZY = [
     lead: "S&P 500 spadł w czwartek o 2,9% do 7 046,57 (CNBC) na obawach o finansowanie AI i jastrzębim Fed; kontrakty rano tracą około 0,1%. Dopóki indeks nie zamknie się nad 7 266, bazą jest test minimum 6 970.",
     lead_en: "The S&P 500 fell 2.9% on Thursday to 7,046.57 (CNBC) on AI-financing worries and a hawkish Fed; futures lose about 0.1% this morning. Unless the index closes above 7,266, a test of the 6,970 low is the base case.",
     poziomy: { cena: 7046.57, opory: [7266.13, 7372.14], wsparcia: [6970.11, 6882.66] },
+    wynik: { status: "trafiona", data: "2026-12-15", komentarz: "15 gru S&P 500 spadł do 6 893,32, poniżej celu S1 6 970,11; od publikacji żadne zamknięcie nie przekroczyło R1 7 266,13 (najwyżej 7 066,17 11 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 15 Dec the S&P 500 fell to 6,893.32, below the S1 target of 6,970.11; since publication no close exceeded R1 7,266.13 (the highest was 7,066.17 on 11 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 6 970,11 (minimum z 25 listopada), a niżej do 6 882,66 (minimum z 20 listopada).", tekst_en: "Base case: a fall to 6,970.11 (the 25 November low), and lower to 6,882.66 (the 20 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 7 266,13 (maksimum z 10 grudnia) unieważnia scenariusz; dalej oporem jest 7 372,14.", tekst_en: "A daily close above 7,266.13 (the 10 December high) invalidates the setup; further resistance is 7,372.14." }
@@ -776,6 +829,7 @@ window.ANALIZY = [
     lead: "USD/JPY zamknął się we wtorek na 160,81 (CNBC), pierwszy raz od lipca powyżej 160, przy dolarze na najwyższym poziomie od marca 2025. Dopóki kurs jest nad minimum z 20 listopada 158,40, bazą jest ruch do 162,83.",
     lead_en: "USD/JPY closed Tuesday at 160.81 (CNBC), above 160 for the first time since July, with the dollar at its highest since March 2025. While the rate stays above the 20 November low of 158.40, a move to 162.83 is the base case.",
     poziomy: { cena: 160.81, opory: [162.83, 163.98], wsparcia: [158.4, 157.21] },
+    wynik: { status: "bez rozstrzygnięcia", data: "2026-12-15", komentarz: "Przez 10 sesji (2–15 gru) kurs nie dotknął celu R1 162,83 (najwyżej 162,13 15 gru) ani nie zamknął się poniżej S1 158,40 (najniżej 160,35 7 gru). Horyzont minął bez rozstrzygnięcia. Źródło ceny: świece dzienne CNBC.", komentarz_en: "Over 10 sessions (2–15 Dec) the rate neither touched the R1 target of 162.83 (the highest was 162.13 on 15 Dec) nor closed below S1 158.40 (the lowest close was 160.35 on 7 Dec). The horizon passed without a resolution. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 162,83 (maksimum z 1 lipca), a wyżej do 163,98 (maksimum z 23 lipca).", tekst_en: "Base case: a rise to 162.83 (the 1 July high), and higher to 163.98 (the 23 July high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 158,40 (minimum z 20 listopada) unieważnia scenariusz; dalej wsparciem jest 157,21.", tekst_en: "A daily close below 158.40 (the 20 November low) invalidates the setup; further support is 157.21." }
