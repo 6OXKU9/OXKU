@@ -24,6 +24,136 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-17-bitcoin", instrument: "btcusd", data: "2026-12-17", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Bitcoin pod średnimi, celem 42 450", tytul_en: "Bitcoin below its averages, eyeing 42,450",
+    lead: "Bitcoin zamknął środę na 43 982,3 USD (Coinbase), a w czwartek rano odbija do około 45 100 (Gemini). Dopóki cena nie zamknie się nad 46 130,5, bazą jest powrót do środowego minimum 42 450.",
+    lead_en: "Bitcoin closed Wednesday at $43,982.3 (Coinbase), and on Thursday morning bounces to around 45,100 (Gemini). Unless the price closes above 46,130.5, a return to Wednesday's low of 42,450 is the base case.",
+    poziomy: { cena: 43982.3, opory: [46130.5, 48001.9], wsparcia: [42450.0, 41601.7] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 42 450 (minimum z 16 grudnia), a niżej do 41 601,7 (minimum z 4 grudnia).", tekst_en: "Base case: a fall to 42,450 (the 16 December low), and lower to 41,601.7 (the 4 December low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 46 130,5 (maksimum z 15 grudnia) unieważnia scenariusz; dalej oporem jest 48 001,9.", tekst_en: "A daily close above 46,130.5 (the 15 December high) invalidates the setup; further resistance is 48,001.9." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa bitcoina trafiła: 16 grudnia cena zeszła do 42 450, poniżej celu 42 883,6.",
+      "Bitcoin jest daleko pod średnimi 20 i 50 dni (50 638 i 62 193), a dolar blisko najwyższego poziomu od marca 2025 r. Ryzykiem jest odbicie spółek technologicznych, które w nocy pociągnęło Nikkei o 2,8% w górę.",
+      "Cele 42 450 i 41 601,7 to minima z 16 i 4 grudnia (Coinbase). Unieważnienie to maksimum 46 130,5 z 15 grudnia, a wyżej opór 48 001,9 z 14 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish bitcoin analysis was a hit: on 16 December the price fell to 42,450, below the 42,883.6 target.",
+      "Bitcoin is far below its 20- and 50-day averages (50,638 and 62,193), and the dollar is near its highest since March 2025. The risk is a tech rebound, which lifted the Nikkei 2.8% overnight.",
+      "The 42,450 and 41,601.7 targets are the 16 and 4 December lows (Coinbase). The invalidation is the 15 December high of 46,130.5, with resistance at 48,001.9 from 14 December above."
+    ],
+    zrodla: [
+      { nazwa: "Gemini: notowanie BTC/USD (17 gru 2026)", url: "https://www.gemini.com/prices/bitcoin" },
+      { nazwa: "Coinbase: świece dzienne BTC/USD (maksima, minima i średnie)", url: "https://www.coinbase.com/price/bitcoin" }
+    ]
+  },
+  {
+    id: "2026-12-17-ropa", instrument: "wti", data: "2026-12-17", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Ropa WTI odbija pod oporem, celem 75,57", tytul_en: "WTI crude bounces below resistance, eyeing 75.57",
+    lead: "Ropa WTI wzrosła w środę do 78,34 USD (CNBC), a w czwartek rano zyskuje około 1,6% do 79,6 na atakach na tankowce w Zatoce Perskiej. Dopóki cena nie zamknie się nad 79,69, bazą jest powrót do minimum 75,57.",
+    lead_en: "WTI crude rose on Wednesday to $78.34 (CNBC), and on Thursday morning gains about 1.6% to 79.6 on tanker attacks in the Persian Gulf. Unless the price closes above 79.69, a return to the 75.57 low is the base case.",
+    poziomy: { cena: 78.34, opory: [79.69, 81.39], wsparcia: [75.57, 74.57] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 75,57 (minimum z 15 grudnia), a niżej do 74,57 (minimum z 6 sierpnia).", tekst_en: "Base case: a fall to 75.57 (the 15 December low), and lower to 74.57 (the 6 August low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 79,69 (maksimum z 16 grudnia) unieważnia scenariusz; dalej oporem jest 81,39.", tekst_en: "A daily close above 79.69 (the 16 December high) invalidates the setup; further resistance is 81.39." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa ropy trafiła: 15 grudnia cena zeszła do 75,57, poniżej celu 75,68.",
+      "Rynek oczekuje nadwyżki podaży w 2027 r., a cena jest pod średnimi 20 i 50 sesji (81,98 i 89,35). Ryzykiem są ataki na tankowce w rejonie Ormuzu; w czwartek rano cena jest już blisko poziomu unieważnienia.",
+      "Cele 75,57 i 74,57 to minima z 15 grudnia i 6 sierpnia (CNBC). Unieważnienie to maksimum 79,69 z 16 grudnia, a wyżej opór 81,39 z 11 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish crude analysis was a hit: on 15 December the price fell to 75.57, below the 75.68 target.",
+      "Markets expect a supply surplus in 2027, and the price is below its 20- and 50-session averages (81.98 and 89.35). The risk is tanker attacks around Hormuz; on Thursday morning the price is already near the invalidation level.",
+      "The 75.57 and 74.57 targets are the 15 December and 6 August lows (CNBC). The invalidation is the 16 December high of 79.69, with resistance at 81.39 from 11 December above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: ropa naftowa (17 gru 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+      { nazwa: "CNBC: świece dzienne ropy WTI (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/@CL.1" }
+    ]
+  },
+  {
+    id: "2026-12-17-dax", instrument: "dax", data: "2026-12-17", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "DAX na minimum od czerwca, celem 24 557", tytul_en: "DAX at its lowest since June, eyeing 24,557",
+    lead: "DAX spadł w środę o 1,3% do 24 823,4 (CNBC) po słabszym PMI w Niemczech; dziś decyzja EBC. Dopóki indeks nie zamknie się nad 25 345,4, bazą jest spadek do czerwcowego minimum 24 556,8.",
+    lead_en: "The DAX fell 1.3% on Wednesday to 24,823.4 (CNBC) after a weaker German PMI; the ECB decides today. Unless the index closes above 25,345.4, a fall to the June low of 24,556.8 is the base case.",
+    poziomy: { cena: 24823.4, opory: [25345.4, 25411.09], wsparcia: [24556.8, 24421.8] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 24 556,8 (minimum z 29 czerwca), a niżej do 24 421,8 (minimum z 12 czerwca).", tekst_en: "Base case: a fall to 24,556.8 (the 29 June low), and lower to 24,421.8 (the 12 June low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 25 345,4 (maksimum z 15 grudnia) unieważnia scenariusz; dalej oporem jest 25 411,09 (średnia 20-sesyjna).", tekst_en: "A daily close above 25,345.4 (the 15 December high) invalidates the setup; further resistance is 25,411.09 (the 20-session average)." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa DAX trafiła: 16 grudnia indeks zszedł do 24 778,4, poniżej celu 24 890,8.",
+      "Indeks jest pod średnimi 20, 50 i 100 sesji, a rynek oczekuje dziś podwyżki stóp EBC o 25 pb. Maksimum 25 054,2 z 16 grudnia pominęliśmy, bo leży mniej niż 1% nad ceną. Ryzykiem jest odbicie spółek technologicznych w Azji i w USA.",
+      "Cele 24 556,8 i 24 421,8 to minima z 29 i 12 czerwca (CNBC). Unieważnienie to maksimum 25 345,4 z 15 grudnia, a wyżej średnia 20-sesyjna 25 411,09."
+    ],
+    tresc_en: [
+      "The previous bearish DAX analysis was a hit: on 16 December the index fell to 24,778.4, below the 24,890.8 target.",
+      "The index is below its 20-, 50- and 100-session averages, and markets expect a 25bp ECB hike today. We skipped the 25,054.2 high from 16 December because it lies less than 1% above the price. The risk is the tech rebound in Asia and the US.",
+      "The 24,556.8 and 24,421.8 targets are the 29 and 12 June lows (CNBC). The invalidation is the 15 December high of 25,345.4, with the 20-session average of 25,411.09 above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: DAX (16 gru 2026)", url: "https://tradingeconomics.com/germany/stock-market" },
+      { nazwa: "CNBC: świece dzienne DAX (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.GDAXI" }
+    ]
+  },
+  {
+    id: "2026-12-17-eurusd", instrument: "eurusd", data: "2026-12-17", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "EUR/USD przed EBC, celem odbicia 1,0778", tytul_en: "EUR/USD ahead of the ECB, rebound target 1.0778",
+    lead: "EUR/USD spadł w środę o 0,9% do 1,0666 (CNBC), najniżej w danych od czerwca, a w czwartek rano odbija do 1,0679. Podwyżka stóp EBC może wesprzeć euro; scenariusz unieważnia zamknięcie poniżej 1,0662.",
+    lead_en: "EUR/USD fell 0.9% on Wednesday to 1.0666 (CNBC), the lowest in the data since June, and on Thursday morning rebounds to 1.0679. An ECB hike could support the euro; a close below 1.0662 invalidates the setup.",
+    poziomy: { cena: 1.0666, opory: [1.0778, 1.0794], wsparcia: [1.0662] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,0778 (maksimum z 15 grudnia), a wyżej do 1,0794 (maksimum z 14 grudnia).", tekst_en: "Base case: a rebound to 1.0778 (the 15 December high), and higher to 1.0794 (the 14 December high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,0662 (minimum z 16 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.0662 (the 16 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa EUR/USD nie trafiła: 16 grudnia kurs zamknął się na 1,0666, poniżej poziomu unieważnienia 1,0736.",
+      "Konsensus zakłada dziś podwyżkę stóp EBC do 2,90% (Trading Economics), co może wesprzeć euro. Dolar jest jednak blisko najwyższego poziomu od marca 2025 r., więc scenariusz jest kontrariański.",
+      "Cele 1,0778 i 1,0794 to maksima z 15 i 14 grudnia (CNBC). Unieważnienie to minimum 1,0662 z 16 grudnia; leży mniej niż 1% pod ceną, ale niższego poziomu w danych nie ma."
+    ],
+    tresc_en: [
+      "The previous bullish EUR/USD analysis was a miss: on 16 December the rate closed at 1.0666, below the 1.0736 invalidation level.",
+      "Consensus expects an ECB hike to 2.90% today (Trading Economics), which could support the euro. The dollar, however, is near its highest since March 2025, so the setup is contrarian.",
+      "The 1.0778 and 1.0794 targets are the 15 and 14 December highs (CNBC). The invalidation is the 16 December low of 1.0662; it lies less than 1% below the price, but there is no lower level in the data."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: stopy procentowe w strefie euro (kalendarz)", url: "https://tradingeconomics.com/euro-area/interest-rate" },
+      { nazwa: "CNBC: świece dzienne EUR/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/EUR=" }
+    ]
+  },
+  {
+    id: "2026-12-17-usdpln", instrument: "usdpln", data: "2026-12-17", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "USD/PLN na maksimum, celem 4,1352", tytul_en: "USD/PLN at a high, eyeing 4.1352",
+    lead: "USD/PLN wzrósł w środę o 1% do 4,1845 (CNBC), najwyżej w danych od czerwca. W czwartek rano dolar lekko słabnie (indeks -0,1%). Dopóki kurs nie zamknie się nad 4,1923, bazą jest cofnięcie do 4,1352.",
+    lead_en: "USD/PLN rose 1% on Wednesday to 4.1845 (CNBC), the highest in the data since June. On Thursday morning the dollar weakens slightly (index -0.1%). Unless the rate closes above 4.1923, a pullback to 4.1352 is the base case.",
+    poziomy: { cena: 4.1845, opory: [4.1923], wsparcia: [4.1352, 4.0981] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo cofnięcie do 4,1352 (minimum z 16 grudnia), a niżej do 4,0981 (średnia 20-sesyjna).", tekst_en: "Base case: a pullback to 4.1352 (the 16 December low), and lower to 4.0981 (the 20-session average)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 4,1923 (maksimum z 16 grudnia) unieważnia scenariusz; wyżej w danych CNBC od czerwca nie ma oporu.", tekst_en: "A daily close above 4.1923 (the 16 December high) invalidates the setup; there is no higher resistance in the CNBC data since June." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa USD/PLN nie trafiła: 16 grudnia kurs zamknął się na 4,1845, powyżej poziomu unieważnienia 4,1659.",
+      "Środowy wzrost wynikał z umocnienia dolara po mocnej sprzedaży detalicznej w USA. Podwyżka stóp EBC może wesprzeć waluty europejskie, w tym złotego. Scenariusz jest kontrariański wobec trendu.",
+      "Cel 4,1352 to minimum z 16 grudnia, a 4,0981 to średnia 20-sesyjna (CNBC). Unieważnienie to maksimum 4,1923 z 16 grudnia; leży mniej niż 1% nad ceną, ale wyższego poziomu w danych nie ma."
+    ],
+    tresc_en: [
+      "The previous bearish USD/PLN analysis was a miss: on 16 December the rate closed at 4.1845, above the 4.1659 invalidation level.",
+      "Wednesday's rise came from dollar strength after strong US retail sales. An ECB hike could support European currencies, including the zloty. The setup runs against the trend.",
+      "The 4.1352 target is the 16 December low and 4.0981 is the 20-session average (CNBC). The invalidation is the 16 December high of 4.1923; it lies less than 1% above the price, but there is no higher level in the data."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: dolar amerykański (17 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "CNBC: świece dzienne USD/PLN (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/PLN=" }
+    ]
+  },
+  {
     id: "2026-12-16-sp500", instrument: "sp500", data: "2026-12-16", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "S&P 500 przy listopadowym minimum, celem odbicia 7 025", tytul_en: "S&P 500 at the November low, rebound target 7,025",
@@ -108,6 +238,7 @@ window.ANALIZY = [
     lead: "Bitcoin zamknął poniedziałek na 45 702,6 USD (Coinbase), a we wtorek rano spadł do około 43 800 (Gemini). Dopóki cena nie zamknie się nad 48 001,9, bazą jest spadek do 42 883,6.",
     lead_en: "Bitcoin closed Monday at $45,702.6 (Coinbase), and on Tuesday morning fell to around 43,800 (Gemini). Unless the price closes above 48,001.9, a fall to 42,883.6 is the base case.",
     poziomy: { cena: 45702.6, opory: [48001.9, 51449.69], wsparcia: [42883.6, 41601.7] },
+    wynik: { status: "trafiona", data: "2026-12-16", komentarz: "16 gru bitcoin spadł do 42 450 USD, poniżej celu S1 42 883,6; od publikacji żadne zamknięcie nie przekroczyło R1 48 001,9 (najwyżej 44 237,8 15 gru). Źródło ceny: świece dzienne Coinbase.", komentarz_en: "On 16 Dec bitcoin fell to $42,450, below the S1 target of 42,883.6; since publication no close exceeded R1 48,001.9 (the highest was 44,237.8 on 15 Dec). Price source: Coinbase daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 42 883,6 (minimum z 6 grudnia), a niżej do 41 601,7 (minimum z 4 grudnia).", tekst_en: "Base case: a fall to 42,883.6 (the 6 December low), and lower to 41,601.7 (the 4 December low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 48 001,9 (maksimum z 14 grudnia) unieważnia scenariusz; dalej oporem jest 51 449,69 (średnia 20-dniowa).", tekst_en: "A daily close above 48,001.9 (the 14 December high) invalidates the setup; further resistance is 51,449.69 (the 20-day average)." }
@@ -134,6 +265,7 @@ window.ANALIZY = [
     lead: "EUR/USD zamknął poniedziałek na 1,0741 (CNBC), najniżej w danych od czerwca, a we wtorek rano spada do 1,0724. Scenariusz odbicia do 1,0849 jest kontrariański; unieważnia go zamknięcie poniżej 1,0736.",
     lead_en: "EUR/USD closed Monday at 1.0741 (CNBC), the lowest in the data since June, and on Tuesday morning falls to 1.0724. The rebound case to 1.0849 is contrarian; a close below 1.0736 invalidates it.",
     poziomy: { cena: 1.0741, opory: [1.0849, 1.0888], wsparcia: [1.0736] },
+    wynik: { status: "nietrafiona", data: "2026-12-16", komentarz: "16 gru EUR/USD zamknął się na 1,0666, poniżej poziomu unieważnienia S1 1,0736; najwyższe maksimum od publikacji, 1,0778 z 15 gru, nie dotknęło celu R1 1,0849. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 16 Dec EUR/USD closed at 1.0666, below the S1 invalidation level of 1.0736; the highest high since publication, 1.0778 on 15 Dec, did not touch the R1 target of 1.0849. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,0849 (maksimum z 11 grudnia), a wyżej do 1,0888 (średnia 20-sesyjna).", tekst_en: "Base case: a rebound to 1.0849 (the 11 December high), and higher to 1.0888 (the 20-session average)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,0736 (minimum z 14 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.0736 (the 14 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
@@ -186,6 +318,7 @@ window.ANALIZY = [
     lead: "Ropa WTI spadła w piątek o 5,8% do 77,20 USD (CNBC), najniżej od sierpnia, a w poniedziałek rano odbija o około 1% do 78,1. Dopóki cena nie zamknie się nad 79,07, bazą jest powrót do piątkowego minimum 75,68.",
     lead_en: "WTI crude fell 5.8% on Friday to $77.20 (CNBC), the lowest since August, and on Monday morning bounces about 1% to 78.1. Unless the price closes above 79.07, a return to Friday's low of 75.68 is the base case.",
     poziomy: { cena: 77.2, opory: [79.07, 81.39], wsparcia: [75.68, 74.24] },
+    wynik: { status: "trafiona", data: "2026-12-15", komentarz: "15 gru ropa WTI spadła do 75,57 USD, poniżej celu S1 75,68; od publikacji żadne zamknięcie nie przekroczyło R1 79,07 (najwyżej 78,34 16 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 15 Dec WTI crude fell to $75.57, below the S1 target of 75.68; since publication no close exceeded R1 79.07 (the highest was 78.34 on 16 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 75,68 (minimum z 11 grudnia), a niżej do 74,24 (minimum z 5 sierpnia).", tekst_en: "Base case: a fall to 75.68 (the 11 December low), and lower to 74.24 (the 5 August low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 79,07 (minimum z 24 listopada) unieważnia scenariusz; dalej oporem jest 81,39.", tekst_en: "A daily close above 79.07 (the 24 November low) invalidates the setup; further resistance is 81.39." }
@@ -212,6 +345,7 @@ window.ANALIZY = [
     lead: "DAX spadł w piątek o 1,1% do 25 315,6 (CNBC) i jest pod średnimi 20, 50 i 100 sesji. Dopóki indeks nie zamknie się nad średnią 50-sesyjną 25 649, bazą jest test piątkowego minimum 24 891.",
     lead_en: "The DAX fell 1.1% on Friday to 25,315.6 (CNBC) and is below its 20-, 50- and 100-session averages. Unless the index closes above the 50-session average of 25,649, a test of Friday's low of 24,891 is the base case.",
     poziomy: { cena: 25315.6, opory: [25648.73, 25952.2], wsparcia: [24890.8, 24698.2] },
+    wynik: { status: "trafiona", data: "2026-12-16", komentarz: "16 gru DAX spadł do 24 778,4, poniżej celu S1 24 890,8; od publikacji żadne zamknięcie nie przekroczyło R1 25 648,73 (najwyżej 25 358,3 14 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 16 Dec the DAX fell to 24,778.4, below the S1 target of 24,890.8; since publication no close exceeded R1 25,648.73 (the highest was 25,358.3 on 14 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 24 890,8 (minimum z 11 grudnia), a niżej do 24 698,2 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 24,890.8 (the 11 December low), and lower to 24,698.2 (the 25 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 25 648,73 (średnia 50-sesyjna) unieważnia scenariusz; dalej oporem jest 25 952,2.", tekst_en: "A daily close above 25,648.73 (the 50-session average) invalidates the setup; further resistance is 25,952.2." }
@@ -399,6 +533,7 @@ window.ANALIZY = [
     lead: "USD/PLN skoczył w czwartek o 2% do 4,1580 (CNBC), najwyżej w danych od czerwca, a w piątek rano dolar lekko słabnie (EUR/USD +0,1%). Dopóki kurs nie zamknie się nad 4,1659, bazą jest cofnięcie do 4,1127.",
     lead_en: "USD/PLN jumped 2% on Thursday to 4.1580 (CNBC), the highest in the data since June, and on Friday morning the dollar weakens slightly (EUR/USD +0.1%). Unless the rate closes above 4.1659, a pullback to 4.1127 is the base case.",
     poziomy: { cena: 4.158, opory: [4.1659], wsparcia: [4.1127, 4.0677] },
+    wynik: { status: "nietrafiona", data: "2026-12-16", komentarz: "16 gru USD/PLN zamknął się na 4,1845, powyżej poziomu unieważnienia R1 4,1659; najniższe minimum od publikacji, 4,1242 z 11 gru, nie dotknęło celu S1 4,1127. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 16 Dec USD/PLN closed at 4.1845, above the R1 invalidation level of 4.1659; the lowest low since publication, 4.1242 on 11 Dec, did not touch the S1 target of 4.1127. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo cofnięcie do 4,1127 (maksimum z 30 listopada), a niżej do 4,0677 (średnia 20-sesyjna).", tekst_en: "Base case: a pullback to 4.1127 (the 30 November high), and lower to 4.0677 (the 20-session average)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 4,1659 (maksimum z 10 grudnia) unieważnia scenariusz; wyżej w danych CNBC od czerwca nie ma oporu.", tekst_en: "A daily close above 4.1659 (the 10 December high) invalidates the setup; there is no higher resistance in the CNBC data since June." }
