@@ -24,6 +24,110 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-18-ropa", instrument: "wti", data: "2026-12-18", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "Ropa WTI odbija od minimum, celem 83,34", tytul_en: "WTI crude rebounds from its low, eyeing 83.34",
+    lead: "Ropa WTI wzrosła w czwartek o 4% do 81,51 USD (CNBC) po atakach na tankowce w Zatoce Perskiej; w piątek rano stoi w miejscu. Dopóki cena nie zamknie się pod 80,13, bazą jest wzrost do 83,34.",
+    lead_en: "WTI crude rose 4% on Thursday to $81.51 (CNBC) after tanker attacks in the Persian Gulf; on Friday morning it is flat. Unless the price closes below 80.13, a rise to 83.34 is the base case.",
+    poziomy: { cena: 81.51, opory: [83.34, 84.58], wsparcia: [80.13, 75.57] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 83,34 (maksimum z 9 grudnia), a wyżej do 84,58 (maksimum z 4 grudnia).", tekst_en: "Base case: a rise to 83.34 (the 9 December high), and higher to 84.58 (the 4 December high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 80,13 (minimum z 25 listopada) unieważnia scenariusz; niżej wsparciem jest 75,57.", tekst_en: "A daily close below 80.13 (the 25 November low) invalidates the setup; lower support is 75.57." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa ropy nie trafiła: 17 grudnia cena zamknęła się na 81,51, powyżej poziomu unieważnienia 79,69.",
+      "Ataki Iranu na statki handlowe podnoszą ryzyko zakłóceń dostaw (Trading Economics). Cena jest przy średniej 20-sesyjnej 81,90, którą pominęliśmy, bo leży mniej niż 1% nad ceną. Ryzykiem jest oczekiwana nadwyżka podaży w 2027 r.",
+      "Cele 83,34 i 84,58 to maksima z 9 i 4 grudnia (CNBC). Unieważnienie to minimum 80,13 z 25 listopada, a niżej minimum 75,57 z 15 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish crude analysis was a miss: on 17 December the price closed at 81.51, above the 79.69 invalidation level.",
+      "Iranian strikes on commercial vessels raise the risk of supply disruption (Trading Economics). The price is at its 20-session average of 81.90, which we skipped because it lies less than 1% above the price. The risk is the expected supply surplus in 2027.",
+      "The 83.34 and 84.58 targets are the 9 and 4 December highs (CNBC). The invalidation is the 25 November low of 80.13, with the 15 December low of 75.57 below."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: ropa naftowa (18 gru 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+      { nazwa: "CNBC: świece dzienne ropy WTI (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/@CL.1" }
+    ]
+  },
+  {
+    id: "2026-12-18-sp500", instrument: "sp500", data: "2026-12-18", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "S&P 500 po rajdzie chipów, celem 7 288", tytul_en: "S&P 500 after the chip rally, eyeing 7,288",
+    lead: "S&P 500 wzrósł w czwartek o 3,2% do 7 196,6 (CNBC) na rajdzie spółek półprzewodnikowych. Dopóki indeks nie zamknie się pod 7 055,47, bazą jest wzrost do 7 287,51.",
+    lead_en: "The S&P 500 rose 3.2% on Thursday to 7,196.6 (CNBC) on a chipmaker rally. Unless the index closes below 7,055.47, a rise to 7,287.51 is the base case.",
+    poziomy: { cena: 7196.6, opory: [7287.51, 7372.14], wsparcia: [7055.47, 6983.69] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 7 287,51 (maksimum z 9 grudnia), a wyżej do 7 372,14 (maksimum z 4 grudnia).", tekst_en: "Base case: a rise to 7,287.51 (the 9 December high), and higher to 7,372.14 (the 4 December high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 7 055,47 (minimum z 17 grudnia) unieważnia scenariusz; niżej wsparciem jest 6 983,69.", tekst_en: "A daily close below 7,055.47 (the 17 December low) invalidates the setup; lower support is 6,983.69." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa S&P 500 trafiła: 17 grudnia indeks doszedł do 7 198,5, powyżej obu celów.",
+      "Rajd prowadziły spółki półprzewodnikowe po porozumieniu Trumpa i Xi w sprawie chipów; Nvidia zyskała około 12% (Trading Economics). Indeks wrócił nad średnią 20-sesyjną 7 188, którą pominęliśmy, bo leży mniej niż 1% pod ceną. Ryzykiem są słabsze prognozy Micronu i jastrzębi Fed.",
+      "Cele 7 287,51 i 7 372,14 to maksima z 9 i 4 grudnia (CNBC). Unieważnienie to minimum 7 055,47 z 17 grudnia, a niżej minimum 6 983,69 z 14 grudnia."
+    ],
+    tresc_en: [
+      "The previous bullish S&P 500 analysis was a hit: on 17 December the index reached 7,198.5, above both targets.",
+      "Chipmakers led the rally after a Trump–Xi agreement on chips; Nvidia gained about 12% (Trading Economics). The index is back above its 20-session average of 7,188, which we skipped because it lies less than 1% below the price. The risks are Micron's weaker outlook and a hawkish Fed.",
+      "The 7,287.51 and 7,372.14 targets are the 9 and 4 December highs (CNBC). The invalidation is the 17 December low of 7,055.47, with the 14 December low of 6,983.69 below."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w USA (17 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne S&P 500 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.SPX" }
+    ]
+  },
+  {
+    id: "2026-12-18-nasdaq", instrument: "nasdaq", data: "2026-12-18", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "Nasdaq 100 nad średnią 20 sesji, celem 27 747", tytul_en: "Nasdaq 100 above its 20-session average, eyeing 27,747",
+    lead: "Nasdaq 100 wzrósł w czwartek o 4,4% do 27 406,3 (CNBC), a w piątek rano Nikkei zyskuje około 1%. Dopóki indeks nie zamknie się pod 26 715,7, bazą jest wzrost do 27 747,1.",
+    lead_en: "The Nasdaq 100 rose 4.4% on Thursday to 27,406.3 (CNBC), and on Friday morning the Nikkei gains about 1%. Unless the index closes below 26,715.7, a rise to 27,747.1 is the base case.",
+    poziomy: { cena: 27406.3, opory: [27747.1, 27927.43], wsparcia: [26715.7, 26568.65] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 27 747,1 (maksimum z 3 grudnia), a wyżej do 27 927,43 (średnia 50-sesyjna).", tekst_en: "Base case: a rise to 27,747.1 (the 3 December high), and higher to 27,927.43 (the 50-session average)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 26 715,7 (minimum z 17 grudnia) unieważnia scenariusz; niżej wsparciem jest 26 568,65 (średnia 20-sesyjna).", tekst_en: "A daily close below 26,715.7 (the 17 December low) invalidates the setup; lower support is 26,568.65 (the 20-session average)." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa Nasdaq 100 nie trafiła: 17 grudnia indeks zamknął się na 27 406,3, powyżej poziomu unieważnienia 26 863,46.",
+      "Nvidia zyskała około 12%, a AMD i Micron też mocno rosły po porozumieniu w sprawie chipów (Trading Economics). Indeks jest nad średnią 20-sesyjną 26 569. Ryzykiem są słabsze prognozy przychodów Micronu i oczekiwana podwyżka stóp Fed w styczniu.",
+      "Cele 27 747,1 i 27 927,43 to maksimum z 3 grudnia i średnia 50-sesyjna (CNBC). Unieważnienie to minimum 26 715,7 z 17 grudnia, a niżej średnia 20-sesyjna 26 568,65."
+    ],
+    tresc_en: [
+      "The previous bearish Nasdaq 100 analysis was a miss: on 17 December the index closed at 27,406.3, above the 26,863.46 invalidation level.",
+      "Nvidia gained about 12%, and AMD and Micron also rose sharply after the chip agreement (Trading Economics). The index is above its 20-session average of 26,569. The risks are Micron's weaker revenue outlook and the expected Fed hike in January.",
+      "The 27,747.1 and 27,927.43 targets are the 3 December high and the 50-session average (CNBC). The invalidation is the 17 December low of 26,715.7, with the 20-session average of 26,568.65 below."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w USA (17 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne Nasdaq 100 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.NDX" }
+    ]
+  },
+  {
+    id: "2026-12-18-gbpusd", instrument: "gbpusd", data: "2026-12-18", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "GBP/USD po decyzji BoE, celem 1,2927", tytul_en: "GBP/USD after the BoE decision, eyeing 1.2927",
+    lead: "GBP/USD zamknął czwartek na 1,2786 (CNBC), a w piątek rano kurs jest przy 1,2802. Dolar oddaje część wzrostów; dopóki kurs nie zamknie się pod 1,2711, bazą jest odbicie do 1,2927.",
+    lead_en: "GBP/USD closed Thursday at 1.2786 (CNBC), and on Friday morning the rate is at 1.2802. The dollar gives back some gains; unless the rate closes below 1.2711, a rebound to 1.2927 is the base case.",
+    poziomy: { cena: 1.2786, opory: [1.2927, 1.2984], wsparcia: [1.2711] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,2927 (maksimum z 14 grudnia), a wyżej do 1,2984 (średnia 20-sesyjna).", tekst_en: "Base case: a rebound to 1.2927 (the 14 December high), and higher to 1.2984 (the 20-session average)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,2711 (minimum z 17 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.2711 (the 17 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa GBP/USD nie trafiła: 16 grudnia kurs zamknął się na 1,2754, poniżej poziomu unieważnienia 1,2838.",
+      "Bank Anglii utrzymał stopę na 4,00%, ale czterech z dziewięciu członków głosowało za podwyżką, więc kolejna podwyżka pozostaje możliwa. Dolar cofa się z 21-miesięcznego maksimum. Scenariusz jest kontrariański wobec trendu.",
+      "Cele 1,2927 i 1,2984 to maksimum z 14 grudnia i średnia 20-sesyjna (CNBC). Unieważnienie to minimum 1,2711 z 17 grudnia; leży mniej niż 1% pod ceną, ale niższego poziomu w danych nie ma."
+    ],
+    tresc_en: [
+      "The previous bullish GBP/USD analysis was a miss: on 16 December the rate closed at 1.2754, below the 1.2838 invalidation level.",
+      "The Bank of England held at 4.00%, but four of nine members voted for a hike, so another hike remains possible. The dollar is easing from a 21-month high. The setup runs against the trend.",
+      "The 1.2927 and 1.2984 targets are the 14 December high and the 20-session average (CNBC). The invalidation is the 17 December low of 1.2711; it lies less than 1% below the price, but there is no lower level in the data."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: stopy procentowe w Wielkiej Brytanii (17 gru 2026)", url: "https://tradingeconomics.com/united-kingdom/interest-rate" },
+      { nazwa: "CNBC: świece dzienne GBP/USD (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/GBP=" }
+    ]
+  },
+  {
     id: "2026-12-17-bitcoin", instrument: "btcusd", data: "2026-12-17", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "Bitcoin pod średnimi, celem 42 450", tytul_en: "Bitcoin below its averages, eyeing 42,450",
@@ -56,6 +160,7 @@ window.ANALIZY = [
     lead: "Ropa WTI wzrosła w środę do 78,34 USD (CNBC), a w czwartek rano zyskuje około 1,6% do 79,6 na atakach na tankowce w Zatoce Perskiej. Dopóki cena nie zamknie się nad 79,69, bazą jest powrót do minimum 75,57.",
     lead_en: "WTI crude rose on Wednesday to $78.34 (CNBC), and on Thursday morning gains about 1.6% to 79.6 on tanker attacks in the Persian Gulf. Unless the price closes above 79.69, a return to the 75.57 low is the base case.",
     poziomy: { cena: 78.34, opory: [79.69, 81.39], wsparcia: [75.57, 74.57] },
+    wynik: { status: "nietrafiona", data: "2026-12-17", komentarz: "17 gru ropa WTI zamknęła się na 81,51 USD, powyżej poziomu unieważnienia R1 79,69; najniższe minimum od publikacji, 80,92, nie dotknęło celu S1 75,57. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 17 Dec WTI crude closed at $81.51, above the R1 invalidation level of 79.69; the lowest low since publication, 80.92, did not touch the S1 target of 75.57. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 75,57 (minimum z 15 grudnia), a niżej do 74,57 (minimum z 6 sierpnia).", tekst_en: "Base case: a fall to 75.57 (the 15 December low), and lower to 74.57 (the 6 August low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 79,69 (maksimum z 16 grudnia) unieważnia scenariusz; dalej oporem jest 81,39.", tekst_en: "A daily close above 79.69 (the 16 December high) invalidates the setup; further resistance is 81.39." }
@@ -160,6 +265,7 @@ window.ANALIZY = [
     lead: "S&P 500 spadł we wtorek o 1,3% do 6 893,46 (CNBC), tuż nad listopadowym minimum 6 882,66. Scenariusz odbicia do 7 025 jest kontrariański; unieważnia go zamknięcie poniżej 6 882,66.",
     lead_en: "The S&P 500 fell 1.3% on Tuesday to 6,893.46 (CNBC), just above the November low of 6,882.66. The rebound case to 7,025 is contrarian; a close below 6,882.66 invalidates it.",
     poziomy: { cena: 6893.46, opory: [7025.14, 7124.74], wsparcia: [6882.66] },
+    wynik: { status: "trafiona", data: "2026-12-17", komentarz: "17 gru S&P 500 wzrósł do 7 198,5, powyżej celów R1 7 025,14 i R2 7 124,74; od publikacji żadne zamknięcie nie spadło poniżej S1 6 882,66 (najniżej 6 974,08 16 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 17 Dec the S&P 500 rose to 7,198.5, above the R1 target of 7,025.14 and R2 of 7,124.74; since publication no close fell below S1 6,882.66 (the lowest was 6,974.08 on 16 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 7 025,14 (maksimum z 15 grudnia), a wyżej do 7 124,74 (maksimum z 11 grudnia).", tekst_en: "Base case: a rebound to 7,025.14 (the 15 December high), and higher to 7,124.74 (the 11 December high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 6 882,66 (minimum z 20 listopada) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 6,882.66 (the 20 November low) invalidates the setup; there is no lower support in the CNBC data since June." }
@@ -292,6 +398,7 @@ window.ANALIZY = [
     lead: "GBP/USD zamknął poniedziałek na 1,2846 (CNBC), najniżej w danych od czerwca; we wtorek rano kurs stoi w okolicy 1,2835. Scenariusz odbicia do 1,3018 jest kontrariański; unieważnia go zamknięcie poniżej 1,2838.",
     lead_en: "GBP/USD closed Monday at 1.2846 (CNBC), the lowest in the data since June; on Tuesday morning the rate is around 1.2835. The rebound case to 1.3018 is contrarian; a close below 1.2838 invalidates it.",
     poziomy: { cena: 1.2846, opory: [1.3018, 1.3037], wsparcia: [1.2838] },
+    wynik: { status: "nietrafiona", data: "2026-12-16", komentarz: "16 gru GBP/USD zamknął się na 1,2754, poniżej poziomu unieważnienia S1 1,2838; najwyższe maksimum od publikacji, 1,2863 z 15 gru, nie dotknęło celu R1 1,3018. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 16 Dec GBP/USD closed at 1.2754, below the S1 invalidation level of 1.2838; the highest high since publication, 1.2863 on 15 Dec, did not touch the R1 target of 1.3018. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,3018 (maksimum z 3 grudnia), a wyżej do 1,3037 (średnia 20-sesyjna).", tekst_en: "Base case: a rebound to 1.3018 (the 3 December high), and higher to 1.3037 (the 20-session average)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,2838 (minimum z 14 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.2838 (the 14 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
@@ -453,6 +560,7 @@ window.ANALIZY = [
     lead: "Nasdaq 100 spadł w czwartek o 3,2% do 25 980,1 (CNBC), a kontrakty rano tracą około 0,5%. Dopóki indeks nie zamknie się nad średnią 20-sesyjną 26 863, bazą jest test listopadowego minimum 24 971.",
     lead_en: "The Nasdaq 100 fell 3.2% on Thursday to 25,980.1 (CNBC), and futures lose about 0.5% this morning. Unless the index closes above the 20-session average of 26,863, a test of the November low of 24,971 is the base case.",
     poziomy: { cena: 25980.1, opory: [26863.46, 26995.0], wsparcia: [24970.7, 24910.5] },
+    wynik: { status: "nietrafiona", data: "2026-12-17", komentarz: "17 gru Nasdaq 100 zamknął się na 27 406,3, powyżej poziomu unieważnienia R1 26 863,46; najniższe minimum od publikacji, 25 725,9 z 15 gru, nie dotknęło celu S1 24 970,7. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 17 Dec the Nasdaq 100 closed at 27,406.3, above the R1 invalidation level of 26,863.46; the lowest low since publication, 25,725.9 on 15 Dec, did not touch the S1 target of 24,970.7. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 24 970,7 (minimum z 25 listopada), a niżej do 24 910,5 (minimum z 20 listopada).", tekst_en: "Base case: a fall to 24,970.7 (the 25 November low), and lower to 24,910.5 (the 20 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 26 863,46 (średnia 20-sesyjna) unieważnia scenariusz; dalej oporem jest 26 995 (maksimum z 10 grudnia).", tekst_en: "A daily close above 26,863.46 (the 20-session average) invalidates the setup; further resistance is 26,995 (the 10 December high)." }
