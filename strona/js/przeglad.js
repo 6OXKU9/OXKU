@@ -1,37 +1,37 @@
 // PRZEGLĄD RYNKU AI. Plik nadpisywany przez Claude przy każdej aktualizacji.
 // Każda liczba ma źródło. Gdy dana nie została potwierdzona w źródle, pole zostaje puste (null) i strona pokazuje „brak danych”.
 window.PRZEGLAD = {
-  aktualizacja: "2026-12-18T13:58:00+01:00",
-  stanNa_en: "Friday, 18 Dec 2026 (afternoon, before the US session)",
-  stanNa: "piątek, 18 gru 2026 (po południu, przed sesją w USA)",
-  naglowek_en: "The DAX gains about 0.4–0.9% to 25,265–25,390. US futures slip (Nasdaq 100 about -0.7%, S&P 500 -0.4%) after Micron's weak outlook. The dollar heads for an eighth straight weekly gain. At 16:00 Warsaw time, the final University of Michigan sentiment reading.",
-  naglowek: "DAX rośnie o około 0,4–0,9% do 25 265–25 390 pkt. Kontrakty w USA tracą (Nasdaq 100 około -0,7%, S&P 500 -0,4%) po słabej prognozie Micronu. Dolar zmierza do ósmego z rzędu tygodnia wzrostów. O 16:00 finalny odczyt nastrojów Uniwersytetu Michigan.",
+  aktualizacja: "2026-12-18T22:35:00+01:00",
+  stanNa_en: "Friday, 18 Dec 2026 (after the US session)",
+  stanNa: "piątek, 18 gru 2026 (po sesji w USA)",
+  naglowek_en: "Wall Street ends the week higher: S&P 500 about +1.5%, Nasdaq 100 +1.5% (up 2.9% and 5% on the week). US consumer sentiment beat expectations (56.4). The dollar +0.4% and an eighth straight weekly gain, gold at a two-week low.",
+  naglowek: "Wall Street kończy tydzień wzrostami: S&P 500 około +1,5%, Nasdaq 100 +1,5% (w tygodniu +2,9% i +5%). Nastroje konsumentów w USA lepsze od oczekiwań (56,4). Dolar +0,4% i ósmy z rzędu tydzień wzrostów, złoto na dwutygodniowym minimum.",
   punkty: [
-    "DAX zyskuje według Trading Economics od około 0,4% (25 265 pkt) do 0,9% (25 390 pkt); notowania są rozbieżne. Wspiera go stabilizacja ropy i trawienie decyzji banków centralnych, w tym czwartkowej podwyżki EBC. Rosną Adidas, Bayer i BASF, traci Zalando (-1,6%).",
-    "Kontrakty na indeksy w USA są pod kreską po środowym rajdzie: Nasdaq 100 około -0,7%, S&P 500 około -0,4%. Micron traci przed sesją prawie 6% mimo lepszych wyników, a Nvidia, Intel i AMD około 2% (Trading Economics).",
-    "Indeks dolara około 106,1 (+0,1%) zmierza do ósmego z rzędu tygodnia wzrostów, najdłuższej serii od lipca 2023 r. Rynek wycenia około 85% szans na podwyżkę stóp Fed w styczniu. EUR/USD 1,0711, GBP/USD 1,2796, USD/JPY około 161,5 (jen oddał część zysków po podwyżce Banku Japonii).",
-    "Ropa WTI około 80,8 USD (-0,9%), ale zmierza do tygodniowego wzrostu o prawie 5% po atakach na statki w Zatoce Perskiej. Złoto -1% do około 3 658 USD, srebro -1,7% do 42,63. Bitcoin około 44 400 USD (Gemini).",
-    "Żaden otwarty szkic nie został dziś wyraźnie rozstrzygnięty; DAX jest w ciągu dnia nad poziomem unieważnienia szkicu spadkowego (25 345), ale liczy się dopiero zamknięcie dnia. O 16:00 finalny odczyt nastrojów Uniwersytetu Michigan (wstępnie 55,7, konsensus 55,8). Notowania z Trading Economics są przybliżone (CFD)."
+    "Według Trading Economics S&P 500 wzrósł o około 1,5% do około 7 307, Nasdaq 100 o 1,5% do 27 834, a Dow o około 1,3% do 49 625. W tygodniu S&P 500 zyskał 2,9%, a Nasdaq 100 5%. Wspierały je optymizm wokół AI i porozumienie USA i Chin o współpracy w sprawie chipów; Micron stracił 6,2% po słabej prognozie przychodów.",
+    "Finalny odczyt nastrojów konsumentów Uniwersytetu Michigan wyniósł 56,4 wobec 55,7 wstępnie i konsensusu 55,8. Roczne oczekiwania inflacyjne spadły do 3,5%, długoterminowe do 3,2%.",
+    "DAX zamknął się wzrostem o około 1,1–1,3% do około 25 465 pkt (notowania rozbieżne); w tygodniu +0,6%. Rosły Infineon i Adidas, MTU Aero Engines stracił prawie 8%.",
+    "Indeks dolara wzrósł o około 0,4% do 106,4, ósmy tydzień z rzędu, najdłuższa seria od lipca 2023 r.; rynek wycenia około 85% szans na podwyżkę stóp Fed w styczniu. EUR/USD około 1,067, GBP/USD 1,2773, USD/JPY 161,8. Złoto -1,1% do około 3 652 USD (minimum od dwóch tygodni), srebro -1,5% do 42,72. Ropa WTI około 81,5 USD, w tygodniu prawie +6%. Bitcoin około 45 500 USD (Gemini).",
+    "Zamknięcia mogą rozstrzygnąć kilka szkiców: S&P 500 i Nasdaq 100 są nad celami szkiców wzrostowych (7 288 i 27 747), a DAX zamknął się nad poziomem unieważnienia szkicu spadkowego (25 345). Złoto kończy 10. sesję szkicu wzrostowego bez dotknięcia celu. Rozliczenie w poniedziałek rano na świecach dziennych. W nocy z niedzieli na poniedziałek o 2:15 stopy LPR w Chinach; w środę o 14:30 finalny PKB USA za III kwartał."
   ],
   punkty_en: [
-    "According to Trading Economics the DAX is up between about 0.4% (25,265) and 0.9% (25,390); quotes diverge. Stabilising oil and digestion of central bank decisions, including Thursday's ECB hike, support it. Adidas, Bayer and BASF gain, while Zalando falls 1.6%.",
-    "US index futures are lower after Thursday's rally: the Nasdaq 100 about -0.7%, the S&P 500 about -0.4%. Micron falls almost 6% premarket despite beating estimates, while Nvidia, Intel and AMD drop about 2% (Trading Economics).",
-    "The dollar index around 106.1 (+0.1%) heads for an eighth straight weekly gain, the longest streak since July 2023. Markets price about an 85% chance of a Fed hike in January. EUR/USD 1.0711, GBP/USD 1.2796, USD/JPY around 161.5 (the yen gave back some gains after the Bank of Japan hike).",
-    "WTI crude around $80.8 (-0.9%), yet heading for a weekly gain of almost 5% after attacks on ships in the Persian Gulf. Gold -1% to around $3,658, silver -1.7% to 42.63. Bitcoin around $44,400 (Gemini).",
-    "No open draft was clearly decided today; the DAX trades intraday above the invalidation level of its bearish draft (25,345), but only the daily close counts. At 16:00 Warsaw time, the final University of Michigan sentiment reading (preliminary 55.7, consensus 55.8). Trading Economics quotes are approximate (CFD)."
+    "According to Trading Economics the S&P 500 rose about 1.5% to around 7,307, the Nasdaq 100 1.5% to 27,834 and the Dow about 1.3% to 49,625. On the week the S&P 500 gained 2.9% and the Nasdaq 100 5%. AI optimism and a US-China agreement to cooperate on chips supported them; Micron fell 6.2% after a weak revenue outlook.",
+    "The final University of Michigan consumer sentiment reading came in at 56.4, versus 55.7 preliminary and a 55.8 consensus. Year-ahead inflation expectations fell to 3.5%, long-run to 3.2%.",
+    "The DAX closed about 1.1–1.3% higher at around 25,465 (quotes diverge); up 0.6% on the week. Infineon and Adidas rose, while MTU Aero Engines fell almost 8%.",
+    "The dollar index rose about 0.4% to 106.4, its eighth straight weekly gain and the longest streak since July 2023; markets price about an 85% chance of a Fed hike in January. EUR/USD around 1.067, GBP/USD 1.2773, USD/JPY 161.8. Gold -1.1% to around $3,652 (a two-week low), silver -1.5% to 42.72. WTI crude around $81.5, up almost 6% on the week. Bitcoin around $45,500 (Gemini).",
+    "Closes may decide several drafts: the S&P 500 and Nasdaq 100 are above the targets of their bullish drafts (7,288 and 27,747), and the DAX closed above the invalidation level of its bearish draft (25,345). Gold ends the 10th session of its bullish draft without touching the target. Settlement on Monday morning on daily candles. China's LPR at 2:15 Warsaw time overnight into Monday; the final US Q3 GDP on Wednesday at 14:30."
   ],
   instrumenty: {
-    sp500: { kurs: 7196.6, zmiana: 0.0, tydzien: 1.85, notka: "Czwartkowe zamknięcie (CNBC); kontrakty około -0,4%. Szkic wzrostowy: cel 7 288, unieważnienie 7 055.", notka_en: "Thursday's close (CNBC); futures about -0.4%. Bullish draft: target 7,288, invalidation 7,055.", zrodlo: 0 },
-    nasdaq: { kurs: 27406.3, zmiana: 0.0, tydzien: 4.16, notka: "Czwartkowe zamknięcie (CNBC); kontrakty około -0,7%. Szkic wzrostowy: cel 27 747, unieważnienie 26 716.", notka_en: "Thursday's close (CNBC); futures about -0.7%. Bullish draft: target 27,747, invalidation 26,716.", zrodlo: 0 },
-    xauusd: { kurs: 3657.8, zmiana: -0.97, tydzien: -1.92, notka: "Trading Economics. Szkic wzrostowy: cel 3 855, unieważnienie 3 631; dziś 10. sesja.", notka_en: "Trading Economics. Bullish draft: target 3,855, invalidation 3,631; today is the 10th session.", zrodlo: 3 },
-    eurusd: { kurs: 1.0711, zmiana: -0.11, tydzien: -0.66, notka: "Szkic wzrostowy: cel 1,0778, unieważnienie 1,0662.", notka_en: "Bullish draft: target 1.0778, invalidation 1.0662.", zrodlo: 2 },
-    gbpusd: { kurs: 1.2796, zmiana: 0.08, tydzien: -0.97, notka: "Nowy szkic wzrostowy: cel 1,2927, unieważnienie 1,2711.", notka_en: "New bullish draft: target 1.2927, invalidation 1.2711.", zrodlo: 2 },
-    usdjpy: { kurs: 161.49, zmiana: -0.01, tydzien: 0.07, notka: "Szkic wzrostowy: cel 163,73, unieważnienie 160,13.", notka_en: "Bullish draft: target 163.73, invalidation 160.13.", zrodlo: 2 },
-    xagusd: { kurs: 42.63, zmiana: -1.68, tydzien: -2.63, notka: "Szkic spadkowy: cel 41,08, unieważnienie 43,88.", notka_en: "Bearish draft: target 41.08, invalidation 43.88.", zrodlo: 3 },
-    usdpln: { kurs: 4.1437, zmiana: 0.0, tydzien: 0.14, notka: "Zamknięcie czwartkowe (CNBC). Szkic spadkowy: cel 4,1352, unieważnienie 4,1923.", notka_en: "Thursday's close (CNBC). Bearish draft: target 4.1352, invalidation 4.1923.", zrodlo: 5 },
-    wti: { kurs: 80.79, zmiana: -0.88, tydzien: 4.65, notka: "Trading Economics (CFD). Nowy szkic wzrostowy: cel 83,34, unieważnienie 80,13.", notka_en: "Trading Economics (CFD). New bullish draft: target 83.34, invalidation 80.13.", zrodlo: 3 },
-    dax: { kurs: 25391.6, zmiana: 0.86, tydzien: 0.3, notka: "Trading Economics, w trakcie sesji. Szkic spadkowy: cel 24 557, unieważnienie 25 345 (cena nad nim w ciągu dnia).", notka_en: "Trading Economics, intraday. Bearish draft: target 24,557, invalidation 25,345 (price above it intraday).", zrodlo: 8 },
-    btcusd: { kurs: 44393, zmiana: -0.84, tydzien: -5.41, notka: "Gemini. Szkic spadkowy: cel 42 450, unieważnienie 46 131.", notka_en: "Gemini. Bearish draft: target 42,450, invalidation 46,131.", zrodlo: 6 }
+    sp500: { kurs: 7306.8, zmiana: 1.53, tydzien: 3.41, notka: "Trading Economics, po sesji (przybliżone). Szkic wzrostowy: cel 7 288 (cena nad nim), unieważnienie 7 055.", notka_en: "Trading Economics, after the session (approximate). Bullish draft: target 7,288 (price above it), invalidation 7,055.", zrodlo: 0 },
+    nasdaq: { kurs: 27834.1, zmiana: 1.56, tydzien: 5.78, notka: "Trading Economics, po sesji. Szkic wzrostowy: cel 27 747 (cena nad nim), unieważnienie 26 716.", notka_en: "Trading Economics, after the session. Bullish draft: target 27,747 (price above it), invalidation 26,716.", zrodlo: 0 },
+    xauusd: { kurs: 3652.1, zmiana: -1.13, tydzien: -2.07, notka: "Trading Economics. Szkic wzrostowy: cel 3 855, unieważnienie 3 631; 10. sesja zakończona.", notka_en: "Trading Economics. Bullish draft: target 3,855, invalidation 3,631; 10th session completed.", zrodlo: 3 },
+    eurusd: { kurs: 1.0668, zmiana: -0.51, tydzien: -1.06, notka: "Szkic wzrostowy: cel 1,0778, unieważnienie 1,0662.", notka_en: "Bullish draft: target 1.0778, invalidation 1.0662.", zrodlo: 2 },
+    gbpusd: { kurs: 1.2773, zmiana: -0.1, tydzien: -1.15, notka: "Nowy szkic wzrostowy: cel 1,2927, unieważnienie 1,2711.", notka_en: "New bullish draft: target 1.2927, invalidation 1.2711.", zrodlo: 2 },
+    usdjpy: { kurs: 161.82, zmiana: 0.19, tydzien: 0.27, notka: "Szkic wzrostowy: cel 163,73, unieważnienie 160,13.", notka_en: "Bullish draft: target 163.73, invalidation 160.13.", zrodlo: 2 },
+    xagusd: { kurs: 42.72, zmiana: -1.47, tydzien: -2.43, notka: "Szkic spadkowy: cel 41,08, unieważnienie 43,88.", notka_en: "Bearish draft: target 41.08, invalidation 43.88.", zrodlo: 3 },
+    usdpln: { kurs: 4.1437, zmiana: 0.0, tydzien: 0.14, notka: "Czwartkowe zamknięcie (CNBC). Szkic spadkowy: cel 4,1352, unieważnienie 4,1923.", notka_en: "Thursday's close (CNBC). Bearish draft: target 4.1352, invalidation 4.1923.", zrodlo: 5 },
+    wti: { kurs: 81.53, zmiana: 0.02, tydzien: 5.61, notka: "Trading Economics (CFD). Nowy szkic wzrostowy: cel 83,34, unieważnienie 80,13.", notka_en: "Trading Economics (CFD). New bullish draft: target 83.34, invalidation 80.13.", zrodlo: 3 },
+    dax: { kurs: 25465, zmiana: 1.15, tydzien: 0.59, notka: "Zamknięcie według Trading Economics (notowania rozbieżne). Szkic spadkowy: cel 24 557, unieważnienie 25 345 (zamknięcie nad nim).", notka_en: "Close according to Trading Economics (quotes diverge). Bearish draft: target 24,557, invalidation 25,345 (closed above it).", zrodlo: 8 },
+    btcusd: { kurs: 45547, zmiana: 1.73, tydzien: -2.96, notka: "Gemini. Szkic spadkowy: cel 42 450, unieważnienie 46 131.", notka_en: "Gemini. Bearish draft: target 42,450, invalidation 46,131.", zrodlo: 6 }
   },
   kalendarz: [
 
