@@ -24,6 +24,58 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-22-zloto", instrument: "xauusd", data: "2026-12-22", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Złoto blisko 15-miesięcznego minimum, celem 3 571", tytul_en: "Gold near a 15-month low, eyeing 3,571",
+    lead: "Złoto zamknęło poniedziałek na 3 618,43 USD (CNBC), najniżej od 2 grudnia. Dopóki nie zamknie się nad 3 687,65, bazą jest spadek do 3 571,3.",
+    lead_en: "Gold closed Monday at $3,618.43 (CNBC), its lowest since 2 December. Unless it closes above 3,687.65, a fall to 3,571.3 is the base case.",
+    poziomy: { cena: 3618.43, opory: [3687.65, 3711.57], wsparcia: [3571.3, 3546.78] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 3 571,3 (minimum z 2 grudnia), a niżej do 3 546,78 (minimum z 24 listopada).", tekst_en: "Base case: a fall to 3,571.3 (the 2 December low), and lower to 3,546.78 (the 24 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 3 687,65 (maksimum z 21 grudnia) unieważnia scenariusz; wyżej oporem jest 3 711,57.", tekst_en: "A daily close above 3,687.65 (the 21 December high) invalidates the setup; higher resistance is 3,711.57." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa złota trafiła: 21 grudnia cena spadła do 3 612,44 USD, poniżej celu 3 613,99.",
+      "Złoto traci przy poprawie nastrojów na giełdach i jastrzębim Fed; rynek wycenia około 84% szans na styczniową podwyżkę stóp (Trading Economics). Cena jest pod średnimi 20-, 50- i 100-sesyjną (3 678, 3 857 i 4 097).",
+      "Cele 3 571,3 i 3 546,78 to minima z 2 grudnia i 24 listopada (CNBC). Unieważnienie to maksimum 3 687,65 z 21 grudnia, a wyżej maksimum 3 711,57 z 18 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish gold analysis was a hit: on 21 December the price fell to $3,612.44, below the 3,613.99 target.",
+      "Gold is losing ground as equity sentiment improves and the Fed stays hawkish; markets price about an 84% chance of a January rate hike (Trading Economics). The price is below its 20-, 50- and 100-session averages (3,678, 3,857 and 4,097).",
+      "The 3,571.3 and 3,546.78 targets are the 2 December and 24 November lows (CNBC). The invalidation is the 21 December high of 3,687.65, with the 18 December high of 3,711.57 above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: złoto (21 gru 2026)", url: "https://tradingeconomics.com/commodity/gold" },
+      { nazwa: "CNBC: świece dzienne złota (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAU=" }
+    ]
+  },
+  {
+    id: "2026-12-22-usdpln", instrument: "usdpln", data: "2026-12-22", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "USD/PLN nad średnią 20-sesyjną, celem 4,1923", tytul_en: "USD/PLN above its 20-session average, eyeing 4.1923",
+    lead: "USD/PLN zamknął poniedziałek na 4,1342 (CNBC), nad rosnącymi średnimi. Dopóki kurs nie zamknie się pod 4,0702, bazą jest wzrost do 4,1923.",
+    lead_en: "USD/PLN closed Monday at 4.1342 (CNBC), above its rising averages. Unless the rate closes below 4.0702, a rise to 4.1923 is the base case.",
+    poziomy: { cena: 4.1342, opory: [4.1923], wsparcia: [4.0702, 4.0666] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 4,1923 (maksimum z 16 grudnia).", tekst_en: "Base case: a rise to 4.1923 (the 16 December high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 4,0702 (minimum z 10 grudnia) unieważnia scenariusz; niżej wsparciem jest 4,0666.", tekst_en: "A daily close below 4.0702 (the 10 December low) invalidates the setup; lower support is 4.0666." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa USD/PLN trafiła: 21 grudnia kurs spadł do 4,1297, poniżej celu 4,1352.",
+      "Dolar pozostaje blisko najwyższych poziomów od ponad roku przy oczekiwaniach na styczniową podwyżkę stóp Fed (Trading Economics). Średnią 20-sesyjną 4,1104 pominęliśmy, bo leży mniej niż 1% pod ceną; średnie 50- i 100-sesyjna (4,0123 i 3,8916) rosną.",
+      "Cel 4,1923 to maksimum z 16 grudnia (CNBC); wyżej w danych z ostatnich 60 sesji nie ma innego oporu. Unieważnienie to minimum 4,0702 z 10 grudnia, a niżej minimum 4,0666 z 8 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish USD/PLN analysis was a hit: on 21 December the rate fell to 4.1297, below the 4.1352 target.",
+      "The dollar stays near its highest in more than a year as markets expect a January Fed hike (Trading Economics). We skipped the 20-session average of 4.1104 because it lies less than 1% below the price; the 50- and 100-session averages (4.0123 and 3.8916) are rising.",
+      "The 4.1923 target is the 16 December high (CNBC); the last 60 sessions show no other resistance above it. The invalidation is the 10 December low of 4.0702, with the 8 December low of 4.0666 below."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: dolar amerykański (21 gru 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+      { nazwa: "CNBC: świece dzienne USD/PLN (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/PLN=" }
+    ]
+  },
+  {
     id: "2026-12-21-sp500", instrument: "sp500", data: "2026-12-21", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "S&P 500 po mocnym tygodniu, celem 7 422", tytul_en: "S&P 500 after a strong week, eyeing 7,422",
@@ -134,6 +186,7 @@ window.ANALIZY = [
     lead: "Złoto zamknęło piątek na 3 657,2 USD (CNBC), najniżej od dwóch tygodni. Dopóki nie zamknie się nad 3 711,57, bazą jest spadek do 3 613,99.",
     lead_en: "Gold closed Friday at $3,657.2 (CNBC), its lowest in two weeks. Unless it closes above 3,711.57, a fall to 3,613.99 is the base case.",
     poziomy: { cena: 3657.2, opory: [3711.57, 3745.88], wsparcia: [3613.99, 3571.3] },
+    wynik: { status: "trafiona", data: "2026-12-21", komentarz: "21 gru złoto spadło do 3 612,44 USD, poniżej celu S1 3 613,99; od publikacji żadne zamknięcie nie przekroczyło R1 3 711,57 (zamknięcie 21 gru: 3 618,43). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 21 Dec gold fell to $3,612.44, below the S1 target of 3,613.99; since publication no close exceeded R1 3,711.57 (the 21 Dec close was 3,618.43). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 3 613,99 (minimum z 16 grudnia), a niżej do 3 571,3 (minimum z 2 grudnia).", tekst_en: "Base case: a fall to 3,613.99 (the 16 December low), and lower to 3,571.3 (the 2 December low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 3 711,57 (maksimum z 18 grudnia) unieważnia scenariusz; wyżej oporem jest 3 745,88.", tekst_en: "A daily close above 3,711.57 (the 18 December high) invalidates the setup; higher resistance is 3,745.88." }
@@ -373,6 +426,7 @@ window.ANALIZY = [
     lead: "USD/PLN wzrósł w środę o 1% do 4,1845 (CNBC), najwyżej w danych od czerwca. W czwartek rano dolar lekko słabnie (indeks -0,1%). Dopóki kurs nie zamknie się nad 4,1923, bazą jest cofnięcie do 4,1352.",
     lead_en: "USD/PLN rose 1% on Wednesday to 4.1845 (CNBC), the highest in the data since June. On Thursday morning the dollar weakens slightly (index -0.1%). Unless the rate closes above 4.1923, a pullback to 4.1352 is the base case.",
     poziomy: { cena: 4.1845, opory: [4.1923], wsparcia: [4.1352, 4.0981] },
+    wynik: { status: "trafiona", data: "2026-12-21", komentarz: "21 gru USD/PLN spadł do 4,1297, poniżej celu S1 4,1352; od publikacji żadne zamknięcie nie przekroczyło R1 4,1923 (najwyżej 4,1464 18 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 21 Dec USD/PLN fell to 4.1297, below the S1 target of 4.1352; since publication no close exceeded R1 4.1923 (the highest was 4.1464 on 18 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo cofnięcie do 4,1352 (minimum z 16 grudnia), a niżej do 4,0981 (średnia 20-sesyjna).", tekst_en: "Base case: a pullback to 4.1352 (the 16 December low), and lower to 4.0981 (the 20-session average)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 4,1923 (maksimum z 16 grudnia) unieważnia scenariusz; wyżej w danych CNBC od czerwca nie ma oporu.", tekst_en: "A daily close above 4.1923 (the 16 December high) invalidates the setup; there is no higher resistance in the CNBC data since June." }
