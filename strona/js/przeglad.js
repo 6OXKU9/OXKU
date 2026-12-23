@@ -1,37 +1,37 @@
 // PRZEGLĄD RYNKU AI. Plik nadpisywany przez Claude przy każdej aktualizacji.
 // Każda liczba ma źródło. Gdy dana nie została potwierdzona w źródle, pole zostaje puste (null) i strona pokazuje „brak danych”.
 window.PRZEGLAD = {
-  aktualizacja: "2026-12-22T22:35:00+01:00",
-  stanNa_en: "Tuesday, 22 Dec 2026 (after the US session)",
-  stanNa: "wtorek, 22 gru 2026 (po sesji w USA)",
-  naglowek_en: "Chipmakers drag Wall Street lower after new limits on chip exports to China: Nasdaq 100 about -1.3%, S&P 500 -0.4%. WTI crude +3.4% to around $84.4. The DAX +0.6%, a fourth session of gains. Tomorrow at 14:30 Warsaw time, the final US GDP and PCE inflation.",
-  naglowek: "Spółki półprzewodnikowe ciągną Wall Street w dół po nowych ograniczeniach eksportu chipów do Chin: Nasdaq 100 około -1,3%, S&P 500 -0,4%. Ropa WTI +3,4% do około 84,4 USD. DAX +0,6%, czwarta sesja wzrostów. Jutro o 14:30 finalny PKB i inflacja PCE w USA.",
+  aktualizacja: "2026-12-23T07:58:00+01:00",
+  stanNa_en: "Wednesday, 23 Dec 2026 (morning, before the European session)",
+  stanNa: "środa, 23 gru 2026 (rano, przed sesją w Europie)",
+  naglowek_en: "The Nikkei -1.3% to around 60,200 after a chip selloff. WTI crude -0.9% to around $83.6 as Trump ruled out an immediate strike on Iran. Gold falls for a fourth session, below $3,600. Today at 14:30 Warsaw time, the final US Q3 GDP and PCE inflation.",
+  naglowek: "Nikkei -1,3% do około 60 200 pkt po wyprzedaży spółek półprzewodnikowych. Ropa WTI -0,9% do około 83,6 USD, gdy Trump wykluczył natychmiastowy atak na Iran. Złoto czwartą sesję w dół, pod 3 600 USD. Dziś o 14:30 finalny PKB za III kwartał i inflacja PCE w USA.",
   punkty: [
-    "Według Trading Economics S&P 500 spadł o około 0,4% do około 7 317, Nasdaq 100 o 1,3% do 27 540, a Dow zamknął się prawie bez zmian (49 774). Tracili producenci chipów: Nvidia, AMD, Micron i Lam Research, po przyjęciu przez Kongres ograniczeń eksportu do Chin; Nvidii zaszkodziło też obniżenie ratingu przez S&P do AA-.",
-    "DAX zamknął się wzrostem o około 0,6–0,7% do 25 951–25 960 pkt, czwartą sesję z rzędu. Prowadziły Daimler Truck, Porsche i Commerzbank; Infineon stracił około 2%.",
-    "Indeks dolara około 106,1 (bez większych zmian), blisko najwyżej od lutego 2025 r.; rynek wycenia około 85% szans na styczniową podwyżkę stóp Fed. EUR/USD 1,0702, GBP/USD 1,2793, USD/JPY 161,7.",
-    "Ropa WTI wzrosła o około 3,4% do 84,4 USD po atakach na statki w pobliżu Iraku, Omanu, ZEA i na Morzu Czerwonym oraz groźbach Iranu wobec amerykańskiej blokady. Złoto -0,5% do około 3 600 USD, trzecią sesję spada; srebro -1,4% do 41,48. Bitcoin odbił do około 47 600 USD (Gemini).",
-    "Ruchy dnia mogą rozstrzygnąć kilka szkiców: ropa WTI jest nad celem szkicu wzrostowego (83,34), DAX w ciągu dnia przekroczył cel 25 952, srebro schodziło pod cel 41,08, a bitcoin jest nad poziomem unieważnienia szkicu spadkowego (47 438). Rozliczenie jutro rano na świecach dziennych. Jutro o 14:30 finalny PKB za III kwartał (konsensus 4,3%) i bazowa inflacja PCE (konsensus 3,3%). Notowania z Trading Economics są przybliżone (CFD)."
+    "Nikkei 225 spadł o około 1,3% do około 60 200 pkt. Ciążyły obawy o ustawę zakazującą sprzedaży zaawansowanych chipów AI do Chin (Advantest -5,5%, Tokyo Electron -2,6%), choć doniesienia o sceptycyzmie Trumpa wobec niej dały chwilę ulgi. Protokół z październikowego posiedzenia BoJ pokazał szerokie poparcie dla dalszych podwyżek (Trading Economics).",
+    "Indeks dolara wzrósł o około 0,15–0,2% do około 106,3, blisko 21-miesięcznego szczytu, przed dzisiejszymi danymi o inflacji PCE; rynek wycenia około 85% szans na styczniową podwyżkę stóp Fed. EUR/USD 1,0677, GBP/USD 1,2761, USD/JPY 161,7.",
+    "Ropa WTI spadła o około 0,9% do 83,6 USD po tym, jak Trump wykluczył natychmiastowy atak na Iran; API podał wzrost zapasów ropy w USA o 2,5 mln baryłek. Złoto -0,1% do około 3 594 USD (czwarta sesja spadków), srebro -1,5% do 40,96. Bitcoin około 47 100 USD (Gemini).",
+    "Rozliczenia szkiców: trafione złoto i srebro (spadkowe) oraz DAX i ropa WTI (wzrostowe); nietrafiony bitcoin (spadkowy). Dodano nowe szkice dla tych pięciu instrumentów.",
+    "Dziś o 14:30 finalny odczyt PKB USA za III kwartał (konsensus 4,3% k/k zannualizowanego) i bazowa inflacja PCE za listopad (konsensus 3,3% r/r). Notowania z Trading Economics są przybliżone (CFD)."
   ],
   punkty_en: [
-    "According to Trading Economics the S&P 500 fell about 0.4% to around 7,317, the Nasdaq 100 1.3% to 27,540, and the Dow closed nearly flat (49,774). Chipmakers lost ground: Nvidia, AMD, Micron and Lam Research, after Congress approved export limits to China; Nvidia was also hit by an S&P downgrade to AA-.",
-    "The DAX closed about 0.6–0.7% higher at 25,951–25,960, a fourth straight session. Daimler Truck, Porsche and Commerzbank led; Infineon fell about 2%.",
-    "The dollar index around 106.1 (little changed), near its highest since February 2025; markets price about an 85% chance of a January Fed hike. EUR/USD 1.0702, GBP/USD 1.2793, USD/JPY 161.7.",
-    "WTI crude rose about 3.4% to $84.4 after attacks on ships near Iraq, Oman, the UAE and in the Red Sea, and Iran's threats against the US blockade. Gold -0.5% to around $3,600, a third session of losses; silver -1.4% to 41.48. Bitcoin rebounded to around $47,600 (Gemini).",
-    "The day's moves may decide several drafts: WTI crude is above the target of its bullish draft (83.34), the DAX crossed its 25,952 target intraday, silver dipped below its 41.08 target, and bitcoin is above the invalidation level of its bearish draft (47,438). Settlement tomorrow morning on daily candles. Tomorrow at 14:30 Warsaw time, the final Q3 GDP (consensus 4.3%) and core PCE inflation (consensus 3.3%). Trading Economics quotes are approximate (CFD)."
+    "The Nikkei 225 fell about 1.3% to around 60,200. Worries about a bill banning sales of advanced AI chips to China weighed (Advantest -5.5%, Tokyo Electron -2.6%), though reports of Trump's scepticism about it brought some relief. Minutes of the BoJ's October meeting showed broad support for further hikes (Trading Economics).",
+    "The dollar index rose about 0.15–0.2% to around 106.3, near a 21-month high, ahead of today's PCE inflation data; markets price about an 85% chance of a January Fed hike. EUR/USD 1.0677, GBP/USD 1.2761, USD/JPY 161.7.",
+    "WTI crude fell about 0.9% to $83.6 after Trump ruled out an immediate strike on Iran; the API reported a 2.5 million barrel rise in US crude stocks. Gold -0.1% to around $3,594 (a fourth session of losses), silver -1.5% to 40.96. Bitcoin around $47,100 (Gemini).",
+    "Draft settlements: hits for gold and silver (bearish) and for the DAX and WTI crude (bullish); a miss for bitcoin (bearish). New drafts were added for these five instruments.",
+    "Today at 14:30 Warsaw time, the final US Q3 GDP (consensus 4.3% annualised q/q) and November core PCE inflation (consensus 3.3% y/y). Trading Economics quotes are approximate (CFD)."
   ],
   instrumenty: {
-    sp500: { kurs: 7316.7, zmiana: -0.44, tydzien: 6.14, notka: "Trading Economics, po sesji (przybliżone). Szkic wzrostowy: cel 7 422, unieważnienie 7 181.", notka_en: "Trading Economics, after the session (approximate). Bullish draft: target 7,422, invalidation 7,181.", zrodlo: 0 },
-    nasdaq: { kurs: 27540.4, zmiana: -1.28, tydzien: 7.04, notka: "Trading Economics, po sesji. Szkic wzrostowy: cel 28 296, unieważnienie 27 246.", notka_en: "Trading Economics, after the session. Bullish draft: target 28,296, invalidation 27,246.", zrodlo: 0 },
-    xauusd: { kurs: 3599.3, zmiana: -0.53, tydzien: -2.81, notka: "Trading Economics. Szkic spadkowy: cel 3 571, unieważnienie 3 688.", notka_en: "Trading Economics. Bearish draft: target 3,571, invalidation 3,688.", zrodlo: 1 },
-    eurusd: { kurs: 1.0702, zmiana: 0.05, tydzien: -0.56, notka: "Szkic wzrostowy: cel 1,0778, unieważnienie 1,0662.", notka_en: "Bullish draft: target 1.0778, invalidation 1.0662.", zrodlo: 2 },
-    gbpusd: { kurs: 1.2793, zmiana: 0.17, tydzien: -0.38, notka: "Szkic wzrostowy: cel 1,2927, unieważnienie 1,2711.", notka_en: "Bullish draft: target 1.2927, invalidation 1.2711.", zrodlo: 2 },
-    usdjpy: { kurs: 161.66, zmiana: 0.01, tydzien: -0.09, notka: "Szkic wzrostowy: cel 163,73, unieważnienie 160,13.", notka_en: "Bullish draft: target 163.73, invalidation 160.13.", zrodlo: 2 },
-    xagusd: { kurs: 41.48, zmiana: -1.41, tydzien: -3.01, notka: "Trading Economics. Szkic spadkowy: cel 41,08 (cena schodziła pod niego), unieważnienie 43,88.", notka_en: "Trading Economics. Bearish draft: target 41.08 (price dipped below it), invalidation 43.88.", zrodlo: 1 },
-    usdpln: { kurs: 4.1342, zmiana: 0.0, tydzien: -0.17, notka: "Poniedziałkowe zamknięcie (CNBC). Nowy szkic wzrostowy: cel 4,1923, unieważnienie 4,0702.", notka_en: "Monday's close (CNBC). New bullish draft: target 4.1923, invalidation 4.0702.", zrodlo: 5 },
-    wti: { kurs: 84.42, zmiana: 3.9, tydzien: 10.96, notka: "Trading Economics (CFD). Szkic wzrostowy: cel 83,34 (cena nad nim), unieważnienie 80,13.", notka_en: "Trading Economics (CFD). Bullish draft: target 83.34 (price above it), invalidation 80.13.", zrodlo: 3 },
-    dax: { kurs: 25955, zmiana: 0.65, tydzien: 3.23, notka: "Zamknięcie według Trading Economics (notowania rozbieżne). Szkic wzrostowy: cel 25 952 (przekroczony w ciągu dnia), unieważnienie 25 156.", notka_en: "Close according to Trading Economics (quotes diverge). Bullish draft: target 25,952 (crossed intraday), invalidation 25,156.", zrodlo: 8 },
-    btcusd: { kurs: 47565, zmiana: 5.71, tydzien: 7.52, notka: "Gemini. Szkic spadkowy: cel 43 774, unieważnienie 47 438 (cena nad nim).", notka_en: "Gemini. Bearish draft: target 43,774, invalidation 47,438 (price above it).", zrodlo: 6 }
+    sp500: { kurs: 7318.07, zmiana: 0.0, tydzien: 4.93, notka: "Wtorkowe zamknięcie (CNBC). Szkic wzrostowy: cel 7 422, unieważnienie 7 181.", notka_en: "Tuesday's close (CNBC). Bullish draft: target 7,422, invalidation 7,181.", zrodlo: 0 },
+    nasdaq: { kurs: 27528.3, zmiana: 0.0, tydzien: 4.86, notka: "Wtorkowe zamknięcie (CNBC). Szkic wzrostowy: cel 28 296, unieważnienie 27 246.", notka_en: "Tuesday's close (CNBC). Bullish draft: target 28,296, invalidation 27,246.", zrodlo: 0 },
+    xauusd: { kurs: 3593.7, zmiana: -0.16, tydzien: -1.74, notka: "Trading Economics, rano. Nowy szkic spadkowy: cel 3 563, unieważnienie 3 688.", notka_en: "Trading Economics, morning. New bearish draft: target 3,563, invalidation 3,688.", zrodlo: 1 },
+    eurusd: { kurs: 1.0677, zmiana: -0.2, tydzien: 0.1, notka: "Szkic wzrostowy: cel 1,0778, unieważnienie 1,0662.", notka_en: "Bullish draft: target 1.0778, invalidation 1.0662.", zrodlo: 2 },
+    gbpusd: { kurs: 1.2761, zmiana: -0.23, tydzien: 0.05, notka: "Szkic wzrostowy: cel 1,2927, unieważnienie 1,2711.", notka_en: "Bullish draft: target 1.2927, invalidation 1.2711.", zrodlo: 2 },
+    usdjpy: { kurs: 161.73, zmiana: 0.04, tydzien: -0.3, notka: "Szkic wzrostowy: cel 163,73, unieważnienie 160,13.", notka_en: "Bullish draft: target 163.73, invalidation 160.13.", zrodlo: 2 },
+    xagusd: { kurs: 40.96, zmiana: -1.49, tydzien: -3.29, notka: "Trading Economics. Nowy szkic spadkowy: cel 40,70, unieważnienie 42,32.", notka_en: "Trading Economics. New bearish draft: target 40.70, invalidation 42.32.", zrodlo: 1 },
+    usdpln: { kurs: 4.1463, zmiana: 0.0, tydzien: -0.91, notka: "Wtorkowe zamknięcie (CNBC). Szkic wzrostowy: cel 4,1923, unieważnienie 4,0702.", notka_en: "Tuesday's close (CNBC). Bullish draft: target 4.1923, invalidation 4.0702.", zrodlo: 5 },
+    wti: { kurs: 83.6, zmiana: -0.88, tydzien: 6.71, notka: "Trading Economics (CFD). Nowy szkic wzrostowy: cel 85,95, unieważnienie 81,01.", notka_en: "Trading Economics (CFD). New bullish draft: target 85.95, invalidation 81.01.", zrodlo: 3 },
+    dax: { kurs: 25939.9, zmiana: 0.0, tydzien: 4.5, notka: "Wtorkowe zamknięcie (CNBC). Nowy szkic wzrostowy: cel 26 441, unieważnienie 25 620.", notka_en: "Tuesday's close (CNBC). New bullish draft: target 26,441, invalidation 25,620.", zrodlo: 8 },
+    btcusd: { kurs: 47154, zmiana: -1.71, tydzien: 7.21, notka: "Gemini. Nowy szkic wzrostowy: cel 48 721, unieważnienie 46 626.", notka_en: "Gemini. New bullish draft: target 48,721, invalidation 46,626.", zrodlo: 6 }
   },
   kalendarz: [
 
@@ -46,6 +46,6 @@ window.PRZEGLAD = {
     { nazwa: "Gemini: notowanie BTC/USD (17 gru 2026)", nazwa_en: "Gemini: BTC/USD quote (17 Dec 2026)", url: "https://www.gemini.com/prices/bitcoin" },
     { nazwa: "Trading Economics: stopy procentowe w Chinach (LPR, 21 gru 2026)", nazwa_en: "Trading Economics: China interest rate (LPR, 21 Dec 2026)", url: "https://tradingeconomics.com/china/interest-rate" },
     { nazwa: "Trading Economics: DAX (17 gru 2026)", nazwa_en: "Trading Economics: DAX (17 Dec 2026)", url: "https://tradingeconomics.com/germany/stock-market" },
-    { nazwa: "Trading Economics: giełda w Japonii (22 gru 2026)", nazwa_en: "Trading Economics: Japan stock market (22 Dec 2026)", url: "https://tradingeconomics.com/japan/stock-market" }
+    { nazwa: "Trading Economics: giełda w Japonii (23 gru 2026)", nazwa_en: "Trading Economics: Japan stock market (23 Dec 2026)", url: "https://tradingeconomics.com/japan/stock-market" }
   ]
 };
