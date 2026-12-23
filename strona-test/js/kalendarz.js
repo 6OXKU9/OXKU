@@ -11,7 +11,7 @@
 //   opis        jedno zdanie: dlaczego to ważne
 //   zrodlo      numer źródła z listy `zrodla` (od 0)
 window.KALENDARZ = {
-  aktualizacja: "2026-12-23T13:58:00+01:00",
+  aktualizacja: "2026-12-23T22:35:00+01:00",
   zrodla: [
     { nazwa: "Investrade: Weekly Event Calendar 19–23 paź 2026 (godziny ET)", url: "https://investrade.com/weekly-event-calendar-10-19-2026-10-23-2026/" },
     { nazwa: "Yelza: Economic Calendar 19–23 paź 2026", url: "https://yelza.com/research/economic-calendar-october-19-23-2026" },
@@ -159,7 +159,7 @@ window.KALENDARZ = {
 
 
     { czas: "2026-12-21T02:15:00+01:00", kraj: "CN", nazwa: "Stopy LPR w Chinach (1-roczna)", wplyw: 2, instrumenty: ["xauusd", "wti"], poprzednio: "3,0%", poprzednio_en: "3.0%", prognoza: "3,0%", prognoza_en: "3.0%", aktualnie: "3,0% (bez zmian; 5-letnia 3,5%)", aktualnie_en: "3.0% (unchanged; 5-year 3.5%)", opis: "Miesięczne ustalenie referencyjnych stóp kredytowych przez Ludowy Bank Chin.", nazwa_en: "China loan prime rate (1-year)", opis_en: "The People's Bank of China's monthly fixing of benchmark lending rates.", zrodlo: 134 },
-    { czas: "2026-12-23T14:30:00+01:00", kraj: "US", nazwa: "PKB w USA (III kw., odczyt finalny, k/k zannualizowany)", wplyw: 3, instrumenty: ["sp500", "nasdaq", "eurusd"], poprzednio: "2,2%", poprzednio_en: "2.2%", prognoza: "4,3%", prognoza_en: "4.3%", aktualnie: null, opis: "Finalny szacunek wzrostu gospodarczego w III kwartale.", nazwa_en: "US GDP (Q3, final, annualised q/q)", opis_en: "The final estimate of third-quarter growth.", zrodlo: 135 },
-    { czas: "2026-12-23T14:30:00+01:00", kraj: "US", nazwa: "Bazowa inflacja PCE w USA (listopad)", wplyw: 3, instrumenty: ["eurusd", "sp500", "xauusd"], poprzednio: "3,3% r/r", poprzednio_en: "3.3% y/y", prognoza: "3,3% r/r", prognoza_en: "3.3% y/y", aktualnie: null, opis: "Preferowana przez Fed miara inflacji, publikowana razem z finalnym PKB.", nazwa_en: "US core PCE inflation (November)", opis_en: "The Fed's preferred inflation gauge, released alongside the final GDP.", zrodlo: 136 },
+    { czas: "2026-12-23T14:30:00+01:00", kraj: "US", nazwa: "PKB w USA (III kw., odczyt finalny, k/k zannualizowany)", wplyw: 3, instrumenty: ["sp500", "nasdaq", "eurusd"], poprzednio: "2,2%", poprzednio_en: "2.2%", prognoza: "4,3%", prognoza_en: "4.3%", aktualnie: "4,3% (bez zmian wobec drugiego szacunku)", aktualnie_en: "4.3% (unchanged from the second estimate)", opis: "Finalny szacunek wzrostu gospodarczego w III kwartale.", nazwa_en: "US GDP (Q3, final, annualised q/q)", opis_en: "The final estimate of third-quarter growth.", zrodlo: 135 },
+    { czas: "2026-12-23T14:30:00+01:00", kraj: "US", nazwa: "Bazowa inflacja PCE w USA (listopad)", wplyw: 3, instrumenty: ["eurusd", "sp500", "xauusd"], poprzednio: "3,3% r/r", poprzednio_en: "3.3% y/y", prognoza: "3,3% r/r", prognoza_en: "3.3% y/y", aktualnie: "3,4% r/r, najwyżej od trzech lat (m/m 0,2%; ogólna PCE 3,8% r/r)", aktualnie_en: "3.4% y/y, a three-year high (0.2% m/m; headline PCE 3.8% y/y)", opis: "Preferowana przez Fed miara inflacji, publikowana razem z finalnym PKB.", nazwa_en: "US core PCE inflation (November)", opis_en: "The Fed's preferred inflation gauge, released alongside the final GDP.", zrodlo: 136 },
   ]
 };
