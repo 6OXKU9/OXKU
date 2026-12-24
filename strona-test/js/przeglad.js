@@ -1,37 +1,37 @@
 // PRZEGLĄD RYNKU AI. Plik nadpisywany przez Claude przy każdej aktualizacji.
 // Każda liczba ma źródło. Gdy dana nie została potwierdzona w źródle, pole zostaje puste (null) i strona pokazuje „brak danych”.
 window.PRZEGLAD = {
-  aktualizacja: "2026-12-24T13:58:00+01:00",
-  stanNa_en: "Thursday, 24 Dec 2026 (afternoon; Christmas Eve, German exchanges closed)",
-  stanNa: "czwartek, 24 gru 2026 (po południu; Wigilia, giełdy w Niemczech zamknięte)",
-  naglowek_en: "A quiet Christmas Eve: US futures rise after Wednesday's gains, and Wall Street will close early. The dollar -0.1% to 106.2, WTI crude around $80.7, gold +0.4% to around $3,638. Bitcoin around $48,400.",
-  naglowek: "Spokojna Wigilia: kontrakty w USA rosną po środowych wzrostach, a sesja na Wall Street zakończy się wcześniej. Dolar -0,1% do 106,2, ropa WTI około 80,7 USD, złoto +0,4% do około 3 638 USD. Bitcoin około 48 400 USD.",
+  aktualizacja: "2026-12-24T22:35:00+01:00",
+  stanNa_en: "Thursday, 24 Dec 2026 (after the shortened US session)",
+  stanNa: "czwartek, 24 gru 2026 (po skróconej sesji w USA)",
+  naglowek_en: "Wall Street ends the shortened Christmas Eve session higher: S&P 500 about +0.7% to 7,428, Dow +0.8%, Nasdaq 100 +0.5%. The dollar -0.2%, WTI crude -0.8% to around $80.6, gold +0.4%. Bitcoin touched $49,950. US and European exchanges are closed tomorrow.",
+  naglowek: "Wall Street kończy skróconą wigilijną sesję wzrostami: S&P 500 około +0,7% do 7 428, Dow +0,8%, Nasdaq 100 +0,5%. Dolar -0,2%, ropa WTI -0,8% do około 80,6 USD, złoto +0,4%. Bitcoin dotknął 49 950 USD. Jutro giełdy w USA i Europie zamknięte.",
   punkty: [
-    "Kontrakty na indeksy w USA rosną po środowym wzroście Wall Street; giełdy w USA zamkną się dziś wcześniej, w piątek będą nieczynne, a otworzą się w poniedziałek (Trading Economics). Giełdy w Niemczech są zamknięte do 28 grudnia.",
-    "Indeks dolara spadł o około 0,1% do 106,2, ale pozostaje blisko najwyżej od lutego 2025 r.; rynek wycenia około 85% szans na styczniową podwyżkę stóp Fed. EUR/USD 1,0694, GBP/USD 1,2783, USD/JPY 161,9.",
-    "Ropa WTI około 80,7 USD (-0,7%), drugi dzień spadków po wstrzymaniu przez USA dalszych działań wobec Iranu i wzroście zapasów. Złoto +0,4% do około 3 638 USD, srebro +0,9% do 42,46.",
-    "Bitcoin zyskuje do około 48 400 USD (Gemini), zbliżając się do celu szkicu wzrostowego (48 721).",
-    "Żaden otwarty szkic nie został dziś wyraźnie rozstrzygnięty; ropa WTI jest pod poziomem unieważnienia swojego szkicu (81,01), ale liczy się zamknięcie dnia. Dziś brak ważnych danych w kalendarzu. Notowania z Trading Economics są przybliżone (CFD)."
+    "Według Trading Economics S&P 500 wzrósł na skróconej sesji o około 0,7% do około 7 428, Dow o 0,8% do 50 484, a Nasdaq 100 o 0,5% do 27 975. Wzrosty wspierało odbicie spółek związanych z AI i przedłużenie rozejmu handlowego USA i Chin o pół roku.",
+    "Indeks dolara spadł o około 0,2% do 106,1. EUR/USD 1,0701 (+0,2%), GBP/USD 1,2789 (+0,3%), USD/JPY 161,9.",
+    "Ropa WTI spadła drugi dzień, o około 0,8% do 80,6 USD; EIA podała wzrost zapasów ropy o 0,8 mln baryłek. Złoto +0,4% do około 3 639 USD przy słabszym dolarze, srebro +0,8% do 42,45.",
+    "Bitcoin dotknął w ciągu dnia 49 950 USD i notowany jest około 48 400 USD (Gemini).",
+    "Ruchy dnia mogą rozstrzygnąć kilka szkiców: S&P 500 jest nad celem szkicu wzrostowego (7 422), bitcoin przekroczył cel 48 721, a ropa WTI jest pod poziomem unieważnienia swojego szkicu (81,01). Rozliczenie przy następnej porannej aktualizacji na świecach dziennych. 25 grudnia giełdy w USA i w Niemczech są zamknięte. Notowania z Trading Economics są przybliżone (CFD)."
   ],
   punkty_en: [
-    "US index futures rise after Wednesday's Wall Street gains; US exchanges close early today, are shut on Friday and reopen on Monday (Trading Economics). German exchanges are closed until 28 December.",
-    "The dollar index fell about 0.1% to 106.2 but stays near its highest since February 2025; markets price about an 85% chance of a January Fed hike. EUR/USD 1.0694, GBP/USD 1.2783, USD/JPY 161.9.",
-    "WTI crude around $80.7 (-0.7%), a second day of losses as the US held off further action against Iran and stocks rose. Gold +0.4% to around $3,638, silver +0.9% to 42.46.",
-    "Bitcoin gains to around $48,400 (Gemini), approaching the target of its bullish draft (48,721).",
-    "No open draft was clearly decided today; WTI crude is below the invalidation level of its draft (81.01), but only the daily close counts. No major data today. Trading Economics quotes are approximate (CFD)."
+    "According to Trading Economics the S&P 500 rose about 0.7% in the shortened session to around 7,428, the Dow 0.8% to 50,484 and the Nasdaq 100 0.5% to 27,975. A rebound in AI-linked stocks and the six-month extension of the US-China trade truce supported the gains.",
+    "The dollar index fell about 0.2% to 106.1. EUR/USD 1.0701 (+0.2%), GBP/USD 1.2789 (+0.3%), USD/JPY 161.9.",
+    "WTI crude fell for a second day, about 0.8% to $80.6; the EIA reported a 0.8 million barrel rise in crude stocks. Gold +0.4% to around $3,639 on a weaker dollar, silver +0.8% to 42.45.",
+    "Bitcoin touched $49,950 intraday and trades around $48,400 (Gemini).",
+    "The day's moves may decide several drafts: the S&P 500 is above the target of its bullish draft (7,422), bitcoin crossed its 48,721 target, and WTI crude is below the invalidation level of its draft (81.01). Settlement at the next morning update on daily candles. On 25 December US and German exchanges are closed. Trading Economics quotes are approximate (CFD)."
   ],
   instrumenty: {
-    sp500: { kurs: 7378.44, zmiana: 0.0, tydzien: 2.53, notka: "Środowe zamknięcie (CNBC). Szkic wzrostowy: cel 7 422, unieważnienie 7 181.", notka_en: "Wednesday's close (CNBC). Bullish draft: target 7,422, invalidation 7,181.", zrodlo: 0 },
-    nasdaq: { kurs: 27865, zmiana: 0.0, tydzien: 1.67, notka: "Środowe zamknięcie (CNBC). Szkic wzrostowy: cel 28 296, unieważnienie 27 246.", notka_en: "Wednesday's close (CNBC). Bullish draft: target 28,296, invalidation 27,246.", zrodlo: 0 },
-    xauusd: { kurs: 3638.1, zmiana: 0.35, tydzien: -1.5, notka: "Trading Economics. Szkic spadkowy: cel 3 563, unieważnienie 3 688.", notka_en: "Trading Economics. Bearish draft: target 3,563, invalidation 3,688.", zrodlo: 1 },
-    eurusd: { kurs: 1.0694, zmiana: 0.19, tydzien: -0.27, notka: "Szkic wzrostowy: cel 1,0778, unieważnienie 1,0662.", notka_en: "Bullish draft: target 1.0778, invalidation 1.0662.", zrodlo: 2 },
-    gbpusd: { kurs: 1.2783, zmiana: 0.26, tydzien: -0.02, notka: "Szkic wzrostowy: cel 1,2927, unieważnienie 1,2711.", notka_en: "Bullish draft: target 1.2927, invalidation 1.2711.", zrodlo: 2 },
+    sp500: { kurs: 7428.4, zmiana: 0.68, tydzien: 3.22, notka: "Trading Economics, po sesji (przybliżone). Szkic wzrostowy: cel 7 422 (cena nad nim), unieważnienie 7 181.", notka_en: "Trading Economics, after the session (approximate). Bullish draft: target 7,422 (price above it), invalidation 7,181.", zrodlo: 0 },
+    nasdaq: { kurs: 27975.4, zmiana: 0.4, tydzien: 2.08, notka: "Trading Economics, po sesji. Szkic wzrostowy: cel 28 296, unieważnienie 27 246.", notka_en: "Trading Economics, after the session. Bullish draft: target 28,296, invalidation 27,246.", zrodlo: 0 },
+    xauusd: { kurs: 3638.6, zmiana: 0.36, tydzien: -1.49, notka: "Trading Economics. Szkic spadkowy: cel 3 563, unieważnienie 3 688.", notka_en: "Trading Economics. Bearish draft: target 3,563, invalidation 3,688.", zrodlo: 1 },
+    eurusd: { kurs: 1.0701, zmiana: 0.25, tydzien: -0.21, notka: "Szkic wzrostowy: cel 1,0778, unieważnienie 1,0662.", notka_en: "Bullish draft: target 1.0778, invalidation 1.0662.", zrodlo: 2 },
+    gbpusd: { kurs: 1.2789, zmiana: 0.31, tydzien: 0.02, notka: "Szkic wzrostowy: cel 1,2927, unieważnienie 1,2711.", notka_en: "Bullish draft: target 1.2927, invalidation 1.2711.", zrodlo: 2 },
     usdjpy: { kurs: 161.94, zmiana: 0.07, tydzien: 0.27, notka: "Szkic wzrostowy: cel 163,73, unieważnienie 160,13.", notka_en: "Bullish draft: target 163.73, invalidation 160.13.", zrodlo: 2 },
-    xagusd: { kurs: 42.46, zmiana: 0.85, tydzien: -2.07, notka: "Trading Economics. Nowy szkic spadkowy: cel 40,69, unieważnienie 43,24.", notka_en: "Trading Economics. New bearish draft: target 40.69, invalidation 43.24.", zrodlo: 1 },
+    xagusd: { kurs: 42.45, zmiana: 0.82, tydzien: -2.09, notka: "Trading Economics. Nowy szkic spadkowy: cel 40,69, unieważnienie 43,24.", notka_en: "Trading Economics. New bearish draft: target 40.69, invalidation 43.24.", zrodlo: 1 },
     usdpln: { kurs: 4.1488, zmiana: 0.0, tydzien: 0.12, notka: "Środowe zamknięcie (CNBC). Szkic wzrostowy: cel 4,1923, unieważnienie 4,0702.", notka_en: "Wednesday's close (CNBC). Bullish draft: target 4.1923, invalidation 4.0702.", zrodlo: 5 },
-    wti: { kurs: 80.7, zmiana: -0.73, tydzien: -0.99, notka: "Trading Economics (CFD). Szkic wzrostowy: cel 85,95, unieważnienie 81,01 (cena pod nim).", notka_en: "Trading Economics (CFD). Bullish draft: target 85.95, invalidation 81.01 (price below it).", zrodlo: 3 },
+    wti: { kurs: 80.6, zmiana: -0.85, tydzien: -1.12, notka: "Trading Economics (CFD). Szkic wzrostowy: cel 85,95, unieważnienie 81,01 (cena pod nim).", notka_en: "Trading Economics (CFD). Bullish draft: target 85.95, invalidation 81.01 (price below it).", zrodlo: 3 },
     dax: { kurs: 26305.6, zmiana: 0.0, tydzien: 4.49, notka: "Środowe zamknięcie (CNBC); giełda zamknięta do 28 grudnia. Szkic wzrostowy: cel 26 441, unieważnienie 25 620.", notka_en: "Wednesday's close (CNBC); the exchange is closed until 28 December. Bullish draft: target 26,441, invalidation 25,620.", zrodlo: 8 },
-    btcusd: { kurs: 48383, zmiana: 2.94, tydzien: 8.07, notka: "Gemini. Szkic wzrostowy: cel 48 721 (cena blisko), unieważnienie 46 626.", notka_en: "Gemini. Bullish draft: target 48,721 (price close to it), invalidation 46,626.", zrodlo: 6 }
+    btcusd: { kurs: 48440, zmiana: 3.06, tydzien: 8.2, notka: "Gemini. Szkic wzrostowy: cel 48 721 (przekroczony w ciągu dnia), unieważnienie 46 626.", notka_en: "Gemini. Bullish draft: target 48,721 (crossed intraday), invalidation 46,626.", zrodlo: 6 }
   },
   kalendarz: [
 
