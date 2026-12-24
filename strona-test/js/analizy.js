@@ -24,6 +24,32 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-24-srebro", instrument: "xagusd", data: "2026-12-24", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Srebro pod średnią 20-sesyjną, celem 40,69", tytul_en: "Silver below its 20-session average, eyeing 40.69",
+    lead: "Srebro zamknęło środę na 42,103 USD (CNBC) po odbiciu z 40,69. Dopóki nie zamknie się nad 43,235, bazą jest powrót do 40,69.",
+    lead_en: "Silver closed Wednesday at $42.103 (CNBC) after rebounding from 40.69. Unless it closes above 43.235, a return to 40.69 is the base case.",
+    poziomy: { cena: 42.103, opory: [43.235, 43.613], wsparcia: [40.69, 38.179] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 40,69 (minimum z 23 grudnia), a niżej do 38,179 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 40.69 (the 23 December low), and lower to 38.179 (the 25 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 43,235 (maksimum z 16 grudnia) unieważnia scenariusz; wyżej oporem jest 43,613.", tekst_en: "A daily close above 43.235 (the 16 December high) invalidates the setup; higher resistance is 43.613." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa srebra trafiła: 23 grudnia cena spadła do 40,69 USD, poniżej celu 40,70.",
+      "Srebro odbiło w środę razem ze złotem po spadku ropy, ale pozostaje pod średnimi 20- i 50-sesyjną (43,64 i 47,85). Bazowa inflacja PCE w USA wzrosła do 3,4%, najwyżej od trzech lat, co wzmacnia oczekiwania na styczniową podwyżkę stóp Fed (Trading Economics). Maksimum 42,315 z 22 grudnia pominęliśmy, bo leży mniej niż 1% nad ceną.",
+      "Cele 40,69 i 38,179 to minima z 23 grudnia i 25 listopada (CNBC). Unieważnienie to maksimum 43,235 z 16 grudnia, a wyżej maksimum 43,613 z 21 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish silver analysis was a hit: on 23 December the price fell to $40.69, below the 40.70 target.",
+      "Silver rebounded on Wednesday with gold after oil fell, but it stays below its 20- and 50-session averages (43.64 and 47.85). US core PCE inflation rose to 3.4%, a three-year high, reinforcing expectations of a January Fed hike (Trading Economics). We skipped the 22 December high of 42.315 because it lies less than 1% above the price.",
+      "The 40.69 and 38.179 targets are the 23 December and 25 November lows (CNBC). The invalidation is the 16 December high of 43.235, with the 21 December high of 43.613 above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: złoto i srebro (23 gru 2026)", url: "https://tradingeconomics.com/commodity/gold" },
+      { nazwa: "CNBC: świece dzienne srebra (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAG=" }
+    ]
+  },
+  {
     id: "2026-12-23-zloto", instrument: "xauusd", data: "2026-12-23", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "Złoto czwartą sesję w dół, celem 3 563", tytul_en: "Gold down for a fourth session, eyeing 3,563",
@@ -134,6 +160,7 @@ window.ANALIZY = [
     lead: "Srebro zamknęło wtorek na 41,58 USD (CNBC), pod opadającymi średnimi. Dopóki nie zamknie się nad 42,315, bazą jest spadek do 40,70.",
     lead_en: "Silver closed Tuesday at $41.58 (CNBC), below its falling averages. Unless it closes above 42.315, a fall to 40.70 is the base case.",
     poziomy: { cena: 41.58, opory: [42.315, 43.235], wsparcia: [40.7, 38.179] },
+    wynik: { status: "trafiona", data: "2026-12-23", komentarz: "23 gru srebro spadło do 40,69 USD, poniżej celu S1 40,70; od publikacji żadne zamknięcie nie przekroczyło R1 42,315 (zamknięcie 23 gru: 42,103). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 23 Dec silver fell to $40.69, below the S1 target of 40.70; since publication no close exceeded R1 42.315 (the 23 Dec close was 42.103). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 40,70 (minimum z 22 grudnia), a niżej do 38,179 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 40.70 (the 22 December low), and lower to 38.179 (the 25 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 42,315 (maksimum z 22 grudnia) unieważnia scenariusz; wyżej oporem jest 43,235.", tekst_en: "A daily close above 42.315 (the 22 December high) invalidates the setup; higher resistance is 43.235." }
