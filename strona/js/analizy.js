@@ -24,6 +24,84 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-25-sp500", instrument: "sp500", data: "2026-12-25", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "S&P 500 nad średnią 50-sesyjną, celem 7 516", tytul_en: "S&P 500 above its 50-session average, eyeing 7,516",
+    lead: "S&P 500 zamknął wigilijną sesję na 7 430,93 (CNBC), nad średnią 50-sesyjną. Dopóki indeks nie zamknie się pod 7 301,82, bazą jest wzrost do 7 515,6.",
+    lead_en: "The S&P 500 closed the Christmas Eve session at 7,430.93 (CNBC), above its 50-session average. Unless the index closes below 7,301.82, a rise to 7,515.6 is the base case.",
+    poziomy: { cena: 7430.93, opory: [7515.6, 7543.92], wsparcia: [7301.82, 7277.36] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 7 515,6 (maksimum z 16 listopada), a wyżej do 7 543,92 (maksimum z 10 listopada).", tekst_en: "Base case: a rise to 7,515.6 (the 16 November high), and higher to 7,543.92 (the 10 November high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 7 301,82 (minimum z 23 grudnia) unieważnia scenariusz; niżej wsparciem jest 7 277,36.", tekst_en: "A daily close below 7,301.82 (the 23 December low) invalidates the setup; lower support is 7,277.36." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa S&P 500 trafiła: 24 grudnia indeks doszedł do 7 436,59, powyżej celu 7 421,78.",
+      "Wzrosty wspiera odbicie spółek związanych z AI i przedłużenie rozejmu handlowego USA i Chin (Trading Economics). Średnią 50-sesyjną 7 406 pominęliśmy, bo leży mniej niż 1% pod ceną. Ryzykiem jest bazowa inflacja PCE na 3,4% i oczekiwana styczniowa podwyżka stóp Fed; w okresie świątecznym obroty są niskie.",
+      "Cele 7 515,6 i 7 543,92 to maksima z 16 i 10 listopada (CNBC). Unieważnienie to minimum 7 301,82 z 23 grudnia, a niżej minimum 7 277,36 z 22 grudnia."
+    ],
+    tresc_en: [
+      "The previous bullish S&P 500 analysis was a hit: on 24 December the index reached 7,436.59, above the 7,421.78 target.",
+      "A rebound in AI-linked stocks and the extended US-China trade truce support the gains (Trading Economics). We skipped the 50-session average of 7,406 because it lies less than 1% below the price. The risks are core PCE inflation at 3.4% and the expected January Fed hike; holiday trading volumes are thin.",
+      "The 7,515.6 and 7,543.92 targets are the 16 and 10 November highs (CNBC). The invalidation is the 23 December low of 7,301.82, with the 22 December low of 7,277.36 below."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w USA (24 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne S&P 500 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.SPX" }
+    ]
+  },
+  {
+    id: "2026-12-25-bitcoin", instrument: "btcusd", data: "2026-12-25", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "Bitcoin blisko 50 000 USD, celem 49 926", tytul_en: "Bitcoin near $50,000, eyeing 49,926",
+    lead: "Bitcoin zamknął 24 grudnia na 49 181,3 USD (Coinbase). Dopóki nie zamknie się pod 46 850, bazą jest wzrost do 49 926,3.",
+    lead_en: "Bitcoin closed 24 December at $49,181.3 (Coinbase). Unless it closes below 46,850, a rise to 49,926.3 is the base case.",
+    poziomy: { cena: 49181.3, opory: [49926.3, 50437.2], wsparcia: [46850, 46526.1] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 49 926,3 (maksimum z 24 grudnia), a wyżej do 50 437,2 (maksimum z 10 grudnia).", tekst_en: "Base case: a rise to 49,926.3 (the 24 December high), and higher to 50,437.2 (the 10 December high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 46 850 (minimum z 24 grudnia) unieważnia scenariusz; niżej wsparciem jest średnia 20-dniowa 46 526,1.", tekst_en: "A daily close below 46,850 (the 24 December low) invalidates the setup; lower support is the 20-day average of 46,526.1." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa bitcoina trafiła: 24 grudnia kurs doszedł do 49 926,3 USD, powyżej celu 48 720,7.",
+      "Kurs rośnie od trzech dni i jest nad średnią 20-dniową, choć średnie 50- i 100-dniowa (57 129 i 69 559) wciąż opadają. Słabszy dolar w Wigilię sprzyjał aktywom ryzykownym (Trading Economics).",
+      "Cele 49 926,3 i 50 437,2 to maksima z 24 i 10 grudnia (Coinbase). Unieważnienie to minimum 46 850 z 24 grudnia, a niżej średnia 20-dniowa 46 526,1."
+    ],
+    tresc_en: [
+      "The previous bullish bitcoin analysis was a hit: on 24 December the price reached $49,926.3, above the 48,720.7 target.",
+      "The price has risen for three days and is above its 20-day average, although the 50- and 100-day averages (57,129 and 69,559) keep falling. A weaker dollar on Christmas Eve favoured risk assets (Trading Economics).",
+      "The 49,926.3 and 50,437.2 targets are the 24 and 10 December highs (Coinbase). The invalidation is the 24 December low of 46,850, with the 20-day average of 46,526.1 below."
+    ],
+    zrodla: [
+      { nazwa: "Coinbase: świece dzienne BTC-USD (maksima, minima i średnie)", url: "https://www.coinbase.com/price/bitcoin" },
+      { nazwa: "Gemini: notowania BTC/USD", url: "https://www.gemini.com/prices/bitcoin" }
+    ]
+  },
+  {
+    id: "2026-12-25-ropa", instrument: "wti", data: "2026-12-25", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Ropa WTI po dwóch dniach spadków, celem 78,59", tytul_en: "WTI crude after two days of losses, eyeing 78.59",
+    lead: "Ropa WTI zamknęła 24 grudnia na 80,93 USD (CNBC), pod średnią 20-sesyjną. Dopóki nie zamknie się nad 82,73, bazą jest spadek do 78,59.",
+    lead_en: "WTI crude closed 24 December at $80.93 (CNBC), below its 20-session average. Unless it closes above 82.73, a fall to 78.59 is the base case.",
+    poziomy: { cena: 80.93, opory: [82.73, 84.49], wsparcia: [78.59, 75.81] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 78,59 (minimum z 17 grudnia), a niżej do 75,81 (minimum z 16 grudnia).", tekst_en: "Base case: a fall to 78.59 (the 17 December low), and lower to 75.81 (the 16 December low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 82,73 (maksimum z 21 grudnia) unieważnia scenariusz; wyżej oporem jest 84,49.", tekst_en: "A daily close above 82.73 (the 21 December high) invalidates the setup; higher resistance is 84.49." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa ropy WTI nie trafiła: 24 grudnia cena zamknęła się pod poziomem unieważnienia 81,01 USD.",
+      "Ropa tanieje po tym, jak USA wstrzymały dalsze działania wobec Iranu, a zapasy w USA wzrosły (Trading Economics). Średnią 20-sesyjną 81,73 pominęliśmy, bo leży mniej niż 1% nad ceną. Ryzykiem są kolejne ataki na statki na Bliskim Wschodzie.",
+      "Cele 78,59 i 75,81 to minima z 17 i 16 grudnia (CNBC). Unieważnienie to maksimum 82,73 z 21 grudnia, a wyżej maksimum 84,49 z 23 grudnia."
+    ],
+    tresc_en: [
+      "The previous bullish WTI crude analysis was a miss: on 24 December the price closed below the $81.01 invalidation level.",
+      "Oil is falling after the US held off further action against Iran and US stocks rose (Trading Economics). We skipped the 20-session average of 81.73 because it lies less than 1% above the price. The risk is further attacks on ships in the Middle East.",
+      "The 78.59 and 75.81 targets are the 17 and 16 December lows (CNBC). The invalidation is the 21 December high of 82.73, with the 23 December high of 84.49 above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: ropa naftowa (24 gru 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+      { nazwa: "CNBC: świece dzienne ropy WTI (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/@CL.1" }
+    ]
+  },
+  {
     id: "2026-12-24-srebro", instrument: "xagusd", data: "2026-12-24", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "Srebro pod średnią 20-sesyjną, celem 40,69", tytul_en: "Silver below its 20-session average, eyeing 40.69",
@@ -108,6 +186,7 @@ window.ANALIZY = [
     lead: "Bitcoin zamknął wtorek na 47 976,4 USD (Coinbase), nad średnią 20-dniową. Dopóki nie zamknie się pod 46 626, bazą jest wzrost do 48 720,7.",
     lead_en: "Bitcoin closed Tuesday at $47,976.4 (Coinbase), above its 20-day average. Unless it closes below 46,626, a rise to 48,720.7 is the base case.",
     poziomy: { cena: 47976.4, opory: [48720.7, 49500], wsparcia: [46625.98, 44586.9] },
+    wynik: { status: "trafiona", data: "2026-12-24", komentarz: "24 gru bitcoin wzrósł do 49 926,3 USD, powyżej celu R1 48 720,7; od publikacji żadne zamknięcie nie spadło poniżej S1 46 625,98 (najniżej 47 002,8 23 gru). Źródło ceny: świece dzienne Coinbase.", komentarz_en: "On 24 Dec bitcoin rose to $49,926.3, above the R1 target of 48,720.7; since publication no close fell below S1 46,625.98 (the lowest was 47,002.8 on 23 Dec). Price source: Coinbase daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 48 720,7 (maksimum z 13 grudnia), a wyżej do 49 500 (maksimum z 22 grudnia).", tekst_en: "Base case: a rise to 48,720.7 (the 13 December high), and higher to 49,500 (the 22 December high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 46 625,98 (średnia 20-dniowa) unieważnia scenariusz; niżej wsparciem jest 44 586,9.", tekst_en: "A daily close below 46,625.98 (the 20-day average) invalidates the setup; lower support is 44,586.9." }
@@ -134,6 +213,7 @@ window.ANALIZY = [
     lead: "Ropa WTI zamknęła wtorek na 84,34 USD (CNBC) po wzroście o około 3%. Dopóki nie zamknie się pod 81,01, bazą jest wzrost do 85,95.",
     lead_en: "WTI crude closed Tuesday at $84.34 (CNBC) after a gain of about 3%. Unless it closes below 81.01, a rise to 85.95 is the base case.",
     poziomy: { cena: 84.34, opory: [85.95, 86.6], wsparcia: [81.01, 80.36] },
+    wynik: { status: "nietrafiona", data: "2026-12-24", komentarz: "24 gru ropa WTI zamknęła się na 80,93 USD, poniżej poziomu unieważnienia S1 81,01; najwyższe maksimum od publikacji, 84,49 z 23 gru, nie dotknęło celu R1 85,95. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 24 Dec WTI crude closed at $80.93, below the S1 invalidation level of 81.01; the highest high since publication, 84.49 on 23 Dec, did not touch the R1 target of 85.95. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 85,95 (maksimum z 18 listopada), a wyżej do 86,60 (maksimum z 27 listopada).", tekst_en: "Base case: a rise to 85.95 (the 18 November high), and higher to 86.60 (the 27 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 81,01 (minimum z 21 grudnia) unieważnia scenariusz; niżej wsparciem jest 80,36.", tekst_en: "A daily close below 81.01 (the 21 December low) invalidates the setup; lower support is 80.36." }
@@ -240,6 +320,7 @@ window.ANALIZY = [
     lead: "S&P 500 zamknął piątek na 7 301,33 (CNBC), w tygodniu +2,9%. Dopóki indeks nie zamknie się pod 7 181,06, bazą jest wzrost do 7 421,78.",
     lead_en: "The S&P 500 closed Friday at 7,301.33 (CNBC), up 2.9% on the week. Unless the index closes below 7,181.06, a rise to 7,421.78 is the base case.",
     poziomy: { cena: 7301.33, opory: [7421.78, 7439.02], wsparcia: [7181.06, 7055.47] },
+    wynik: { status: "trafiona", data: "2026-12-24", komentarz: "24 gru S&P 500 wzrósł do 7 436,59, powyżej celu R1 7 421,78; od publikacji żadne zamknięcie nie spadło poniżej S1 7 181,06 (najniżej 7 318,07 22 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 24 Dec the S&P 500 rose to 7,436.59, above the R1 target of 7,421.78; since publication no close fell below S1 7,181.06 (the lowest was 7,318.07 on 22 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 7 421,78 (maksimum z 3 grudnia), a wyżej do 7 439,02 (średnia 50-sesyjna).", tekst_en: "Base case: a rise to 7,421.78 (the 3 December high), and higher to 7,439.02 (the 50-session average)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 7 181,06 (minimum z 18 grudnia) unieważnia scenariusz; niżej wsparciem jest 7 055,47.", tekst_en: "A daily close below 7,181.06 (the 18 December low) invalidates the setup; lower support is 7,055.47." }
