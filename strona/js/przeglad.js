@@ -1,24 +1,24 @@
 // PRZEGLĄD RYNKU AI. Plik nadpisywany przez Claude przy każdej aktualizacji.
 // Każda liczba ma źródło. Gdy dana nie została potwierdzona w źródle, pole zostaje puste (null) i strona pokazuje „brak danych”.
 window.PRZEGLAD = {
-  aktualizacja: "2026-12-25T13:58:00+01:00",
-  stanNa_en: "Friday, 25 Dec 2026 (afternoon; Christmas Day, US and European exchanges closed)",
-  stanNa: "piątek, 25 gru 2026 (po południu; Boże Narodzenie, giełdy w USA i Europie zamknięte)",
-  naglowek_en: "Christmas Day: US and European exchanges are closed today, and there is no US data. Bitcoin is back above $50,000 (around 50,250, a 24-hour high of 50,644). The Nikkei closed 0.7% lower.",
-  naglowek: "Boże Narodzenie: giełdy w USA i Europie są dziś zamknięte, dziś nie ma też danych z USA. Bitcoin wrócił nad 50 000 USD (około 50 250, w ciągu doby do 50 644). Nikkei zamknął się spadkiem o 0,7%.",
+  aktualizacja: "2026-12-25T22:35:00+01:00",
+  stanNa_en: "Friday, 25 Dec 2026 (evening; Christmas Day, US and European exchanges closed)",
+  stanNa: "piątek, 25 gru 2026 (wieczór; Boże Narodzenie, giełdy w USA i Europie zamknięte)",
+  naglowek_en: "Christmas Day: US and European exchanges were closed today. Bitcoin touched $50,644 and trades around $49,500 in the evening. US exchanges reopen on Monday, and German ones also on 28 December.",
+  naglowek: "Boże Narodzenie: giełdy w USA i Europie były dziś zamknięte. Bitcoin dotknął 50 644 USD, a wieczorem notowany jest około 49 500 USD. Giełdy w USA otworzą się w poniedziałek, w Niemczech również 28 grudnia.",
   punkty: [
     "Nikkei 225 spadł o około 0,7% do około 60 200 pkt przy niskich obrotach, bo większość rynków regionu była zamknięta. Spółki półprzewodnikowe traciły po zapowiedzi Trumpa, że podpisze ustawę zaostrzającą kontrolę eksportu chipów AI do Chin. Inwestorzy ważyli też szybszą grudniową inflację w Tokio i rekordowy budżet Japonii na 2027 r. (Trading Economics).",
     "Giełdy w USA i w Niemczech są dziś zamknięte; handel na rynku walutowym i surowcowym jest ograniczony, dlatego przy walutach, złocie, srebrze i ropie podajemy czwartkowe zamknięcia (CNBC).",
-    "Bitcoin, notowany także w święta, wzrósł do około 50 250 USD (Gemini); w ciągu doby dotknął 50 644 USD, powyżej celu nowego szkicu wzrostowego (49 926). Rozliczenie przy porannej aktualizacji na świecach dziennych.",
+    "Bitcoin, notowany także w święta, dotknął w ciągu doby 50 644 USD, powyżej celu szkicu wzrostowego (49 926), a wieczorem cofnął się do około 49 500 USD (Gemini). Rozliczenie przy porannej aktualizacji na świecach dziennych.",
     "Rozliczenia szkiców: trafione S&P 500 i bitcoin (wzrostowe), nietrafiona ropa WTI (wzrostowy). Dodano nowe szkice: wzrostowe dla S&P 500 i bitcoina, spadkowy dla ropy WTI.",
-    "Dziś nie ma żadnych danych z USA ani z Europy; giełdy w USA otworzą się w poniedziałek 28 grudnia."
+    "Dziś nie było żadnych danych z USA ani z Europy. W nocy giełda w Tokio działa normalnie; giełdy w USA i w Niemczech otworzą się w poniedziałek 28 grudnia."
   ],
   punkty_en: [
     "The Nikkei 225 fell about 0.7% to around 60,200 in thin trade, as most regional markets were closed. Chipmakers fell after Trump said he would sign the bill tightening AI chip export controls on China. Investors also weighed faster December inflation in Tokyo and Japan's record budget for 2027 (Trading Economics).",
     "US and German exchanges are closed today; currency and commodity trading is thin, so for currencies, gold, silver and oil we show Thursday's closes (CNBC).",
-    "Bitcoin, which trades through the holidays, rose to around $50,250 (Gemini); it touched $50,644 over the past day, above the target of its new bullish draft (49,926). Settlement at the morning update on daily candles.",
+    "Bitcoin, which trades through the holidays, touched $50,644 over the past day, above the target of its bullish draft (49,926), and eased to around $49,500 in the evening (Gemini). Settlement at the morning update on daily candles.",
     "Draft settlements: hits for the S&P 500 and bitcoin (bullish), a miss for WTI crude (bullish). New drafts were added: bullish for the S&P 500 and bitcoin, bearish for WTI crude.",
-    "There is no US or European data today; US exchanges reopen on Monday, 28 December."
+    "There was no US or European data today. The Tokyo exchange trades normally overnight; US and German exchanges reopen on Monday, 28 December."
   ],
   instrumenty: {
     sp500: { kurs: 7430.93, zmiana: 0.0, tydzien: 1.78, notka: "Czwartkowe zamknięcie (CNBC). Nowy szkic wzrostowy: cel 7 516, unieważnienie 7 302.", notka_en: "Thursday's close (CNBC). New bullish draft: target 7,516, invalidation 7,302.", zrodlo: 5 },
@@ -31,7 +31,7 @@ window.PRZEGLAD = {
     usdpln: { kurs: 4.1283, zmiana: 0.0, tydzien: -0.44, notka: "Czwartkowe zamknięcie (CNBC). Szkic wzrostowy: cel 4,1923, unieważnienie 4,0702.", notka_en: "Thursday's close (CNBC). Bullish draft: target 4.1923, invalidation 4.0702.", zrodlo: 5 },
     wti: { kurs: 80.93, zmiana: 0.0, tydzien: -0.39, notka: "Czwartkowe zamknięcie (CNBC). Nowy szkic spadkowy: cel 78,59, unieważnienie 82,73.", notka_en: "Thursday's close (CNBC). New bearish draft: target 78.59, invalidation 82.73.", zrodlo: 5 },
     dax: { kurs: 26305.6, zmiana: 0.0, tydzien: 3.3, notka: "Środowe zamknięcie (CNBC); giełda zamknięta do 28 grudnia. Szkic wzrostowy: cel 26 441, unieważnienie 25 620.", notka_en: "Wednesday's close (CNBC); the exchange is closed until 28 December. Bullish draft: target 26,441, invalidation 25,620.", zrodlo: 5 },
-    btcusd: { kurs: 50250, zmiana: 2.17, tydzien: 9.96, notka: "Gemini. Szkic wzrostowy: cel 49 926 (cena nad nim), unieważnienie 46 850.", notka_en: "Gemini. Bullish draft: target 49,926 (price above it), invalidation 46,850.", zrodlo: 6 }
+    btcusd: { kurs: 49475, zmiana: 0.6, tydzien: 8.27, notka: "Gemini. Szkic wzrostowy: cel 49 926 (cena nad nim), unieważnienie 46 850.", notka_en: "Gemini. Bullish draft: target 49,926 (price above it), invalidation 46,850.", zrodlo: 6 }
   },
   kalendarz: [
 
