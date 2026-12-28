@@ -11,7 +11,7 @@
 //   opis        jedno zdanie: dlaczego to ważne
 //   zrodlo      numer źródła z listy `zrodla` (od 0)
 window.KALENDARZ = {
-  aktualizacja: "2026-12-25T22:35:00+01:00",
+  aktualizacja: "2026-12-28T07:58:00+01:00",
   zrodla: [
     { nazwa: "Investrade: Weekly Event Calendar 19–23 paź 2026 (godziny ET)", url: "https://investrade.com/weekly-event-calendar-10-19-2026-10-23-2026/" },
     { nazwa: "Yelza: Economic Calendar 19–23 paź 2026", url: "https://yelza.com/research/economic-calendar-october-19-23-2026" },
@@ -150,6 +150,7 @@ window.KALENDARZ = {
     { nazwa: "Trading Economics: stopy procentowe w Chinach (LPR, kalendarz)", nazwa_en: "Trading Economics: China interest rate (LPR, calendar)", url: "https://tradingeconomics.com/china/interest-rate" },
     { nazwa: "Trading Economics: PKB w USA (kalendarz)", nazwa_en: "Trading Economics: US GDP growth (calendar)", url: "https://tradingeconomics.com/united-states/gdp-growth" },
     { nazwa: "Trading Economics: bazowa inflacja PCE w USA (kalendarz)", nazwa_en: "Trading Economics: US core PCE inflation (calendar)", url: "https://tradingeconomics.com/united-states/core-pce-price-index-annual-change" },
+    { nazwa: "Trading Economics: dolar amerykański (zapowiedź protokołu Fed, 28 gru 2026)", nazwa_en: "Trading Economics: US dollar (Fed minutes preview, 28 Dec 2026)", url: "https://tradingeconomics.com/united-states/currency" },
   ],
   uwaga: "Daty i godziny pochodzą ze źródeł. Godziny publikacji z Chin (w tym LPR), Wielkiej Brytanii, Niemiec i Kanady oraz godziny decyzji EBC i BoE podano według stałych harmonogramów tych instytucji, bo źródła ich nie wymieniały. Godziny publikacji ISM podano według stałego harmonogramu ISM (10:00 czasu nowojorskiego). Godzina decyzji BoJ jest przybliżona. Godziny decyzji Fed (14:00 w Nowym Jorku) i publikacji CPI w USA (8:30 w Nowym Jorku) podano według stałych harmonogramów. Prognozy i poprzednie odczyty uzupełniamy, gdy pojawią się w źródłach.",
   uwaga_en: "Dates and times are taken from the sources. Release times for China (including the LPR), the UK, Germany and Canada, and the ECB and BoE decision times, follow those institutions' fixed schedules, as the sources did not list them. ISM release times follow ISM's fixed schedule (10:00 New York time). The BoJ decision time is approximate. The Fed decision time (14:00 New York) and the US CPI release time (8:30 New York) follow fixed schedules. Forecasts and previous readings are added once they appear in the sources.",
@@ -158,7 +159,6 @@ window.KALENDARZ = {
 
 
 
-    { czas: "2026-12-23T14:30:00+01:00", kraj: "US", nazwa: "PKB w USA (III kw., odczyt finalny, k/k zannualizowany)", wplyw: 3, instrumenty: ["sp500", "nasdaq", "eurusd"], poprzednio: "2,2%", poprzednio_en: "2.2%", prognoza: "4,3%", prognoza_en: "4.3%", aktualnie: "4,3% (bez zmian wobec drugiego szacunku)", aktualnie_en: "4.3% (unchanged from the second estimate)", opis: "Finalny szacunek wzrostu gospodarczego w III kwartale.", nazwa_en: "US GDP (Q3, final, annualised q/q)", opis_en: "The final estimate of third-quarter growth.", zrodlo: 135 },
-    { czas: "2026-12-23T14:30:00+01:00", kraj: "US", nazwa: "Bazowa inflacja PCE w USA (listopad)", wplyw: 3, instrumenty: ["eurusd", "sp500", "xauusd"], poprzednio: "3,3% r/r", poprzednio_en: "3.3% y/y", prognoza: "3,3% r/r", prognoza_en: "3.3% y/y", aktualnie: "3,4% r/r, najwyżej od trzech lat (m/m 0,2%; ogólna PCE 3,8% r/r)", aktualnie_en: "3.4% y/y, a three-year high (0.2% m/m; headline PCE 3.8% y/y)", opis: "Preferowana przez Fed miara inflacji, publikowana razem z finalnym PKB.", nazwa_en: "US core PCE inflation (November)", opis_en: "The Fed's preferred inflation gauge, released alongside the final GDP.", zrodlo: 136 },
+    { czas: "2026-12-30T20:00:00+01:00", kraj: "US", nazwa: "Protokół z grudniowego posiedzenia Fed", wplyw: 3, instrumenty: ["eurusd", "usdjpy", "sp500", "xauusd"], poprzednio: null, prognoza: null, aktualnie: null, opis: "Rynek wycenia kolejną podwyżkę stóp w styczniu; protokół może pokazać, jak szeroko popiera ją komitet.", nazwa_en: "Minutes of the Fed's December meeting", opis_en: "Markets price another rate hike in January; the minutes may show how broadly the committee supports it.", zrodlo: 137 },
   ]
 };

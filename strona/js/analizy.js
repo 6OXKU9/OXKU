@@ -24,6 +24,32 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-28-bitcoin", instrument: "btcusd", data: "2026-12-28", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "Bitcoin konsoliduje się pod 50 700 USD, celem 50 681", tytul_en: "Bitcoin consolidates below $50,700, eyeing 50,681",
+    lead: "Bitcoin zamknął niedzielę na 49 249,1 USD (Coinbase), nad średnią 20-dniową. Dopóki nie zamknie się pod 47 106,9, bazą jest powrót do 50 681,3.",
+    lead_en: "Bitcoin closed Sunday at $49,249.1 (Coinbase), above its 20-day average. Unless it closes below 47,106.9, a return to 50,681.3 is the base case.",
+    poziomy: { cena: 49249.1, opory: [50681.3, 51134.4], wsparcia: [47106.9, 46850] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 50 681,3 (maksimum z 25 grudnia), a wyżej do 51 134,4 (maksimum z 9 grudnia).", tekst_en: "Base case: a rise to 50,681.3 (the 25 December high), and higher to 51,134.4 (the 9 December high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 47 106,9 (średnia 20-dniowa) unieważnia scenariusz; niżej wsparciem jest 46 850.", tekst_en: "A daily close below 47,106.9 (the 20-day average) invalidates the setup; lower support is 46,850." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa bitcoina trafiła: 25 grudnia kurs doszedł do 50 681,3 USD, powyżej celu 49 926,3.",
+      "Przez święta kurs utrzymywał się w przedziale około 48 600–50 700 USD, nad średnią 20-dniową 47 107, ale pod opadającą 50-dniową 55 548. Minimum 48 619,7 z 26 grudnia pominęliśmy, bo leży mniej niż 1% pod ceną. Ryzykiem jest silny dolar i oczekiwana styczniowa podwyżka stóp Fed.",
+      "Cele 50 681,3 i 51 134,4 to maksima z 25 i 9 grudnia (Coinbase). Unieważnienie to średnia 20-dniowa 47 106,9, a niżej minimum 46 850 z 24 grudnia."
+    ],
+    tresc_en: [
+      "The previous bullish bitcoin analysis was a hit: on 25 December the price reached $50,681.3, above the 49,926.3 target.",
+      "Over the holidays the price held in a range of about $48,600–50,700, above its 20-day average of 47,107 but below the falling 50-day average of 55,548. We skipped the 26 December low of 48,619.7 because it lies less than 1% below the price. The risks are a strong dollar and the expected January Fed hike.",
+      "The 50,681.3 and 51,134.4 targets are the 25 and 9 December highs (Coinbase). The invalidation is the 20-day average of 47,106.9, with the 24 December low of 46,850 below."
+    ],
+    zrodla: [
+      { nazwa: "Coinbase: świece dzienne BTC-USD (maksima, minima i średnie)", url: "https://www.coinbase.com/price/bitcoin" },
+      { nazwa: "Gemini: notowania BTC/USD", url: "https://www.gemini.com/prices/bitcoin" }
+    ]
+  },
+  {
     id: "2026-12-25-sp500", instrument: "sp500", data: "2026-12-25", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "S&P 500 nad średnią 50-sesyjną, celem 7 516", tytul_en: "S&P 500 above its 50-session average, eyeing 7,516",
@@ -56,6 +82,7 @@ window.ANALIZY = [
     lead: "Bitcoin zamknął 24 grudnia na 49 181,3 USD (Coinbase). Dopóki nie zamknie się pod 46 850, bazą jest wzrost do 49 926,3.",
     lead_en: "Bitcoin closed 24 December at $49,181.3 (Coinbase). Unless it closes below 46,850, a rise to 49,926.3 is the base case.",
     poziomy: { cena: 49181.3, opory: [49926.3, 50437.2], wsparcia: [46850, 46526.1] },
+    wynik: { status: "trafiona", data: "2026-12-25", komentarz: "25 gru bitcoin wzrósł do 50 681,3 USD, powyżej celu R1 49 926,3; od publikacji żadne zamknięcie nie spadło poniżej S1 46 850 (najniżej 49 249,1 27 gru). Źródło ceny: świece dzienne Coinbase.", komentarz_en: "On 25 Dec bitcoin rose to $50,681.3, above the R1 target of 49,926.3; since publication no close fell below S1 46,850 (the lowest was 49,249.1 on 27 Dec). Price source: Coinbase daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 49 926,3 (maksimum z 24 grudnia), a wyżej do 50 437,2 (maksimum z 10 grudnia).", tekst_en: "Base case: a rise to 49,926.3 (the 24 December high), and higher to 50,437.2 (the 10 December high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 46 850 (minimum z 24 grudnia) unieważnia scenariusz; niżej wsparciem jest średnia 20-dniowa 46 526,1.", tekst_en: "A daily close below 46,850 (the 24 December low) invalidates the setup; lower support is the 20-day average of 46,526.1." }
