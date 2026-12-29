@@ -24,6 +24,32 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-29-dax", instrument: "dax", data: "2026-12-29", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "DAX po sześciu sesjach wzrostów, celem 26 797", tytul_en: "DAX after six sessions of gains, eyeing 26,797",
+    lead: "DAX zamknął poniedziałek na 26 454,6 (CNBC), szóstą sesję z rzędu wyżej. Dopóki indeks nie zamknie się pod 26 116, bazą jest wzrost do 26 797,2.",
+    lead_en: "The DAX closed Monday at 26,454.6 (CNBC), higher for a sixth straight session. Unless the index closes below 26,116, a rise to 26,797.2 is the base case.",
+    poziomy: { cena: 26454.6, opory: [26797.2, 26832.8], wsparcia: [26116, 25842.7] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 26 797,2 (maksimum z 16 listopada), a wyżej do 26 832,8 (maksimum z 13 listopada).", tekst_en: "Base case: a rise to 26,797.2 (the 16 November high), and higher to 26,832.8 (the 13 November high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 26 116 (minimum z 23 grudnia) unieważnia scenariusz; niżej wsparciem jest 25 842,7.", tekst_en: "A daily close below 26,116 (the 23 December low) invalidates the setup; lower support is 25,842.7." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa DAX trafiła: 28 grudnia indeks doszedł do 26 473,6, powyżej celu 26 440,6.",
+      "Indeks jest najwyżej od sześciu tygodni i około 1% poniżej listopadowego rekordu; prowadzą Rheinmetall i banki, a obroty w okresie noworocznym są niskie (Trading Economics). Średnie 20-, 50- i 100-sesyjna (25 640, 25 719 i 25 727) leżą wyraźnie pod ceną.",
+      "Cele 26 797,2 i 26 832,8 to maksima z 16 i 13 listopada (CNBC). Unieważnienie to minimum 26 116 z 23 grudnia, a niżej minimum 25 842,7 z 22 grudnia."
+    ],
+    tresc_en: [
+      "The previous bullish DAX analysis was a hit: on 28 December the index reached 26,473.6, above the 26,440.6 target.",
+      "The index is at a six-week high and about 1% below November's record; Rheinmetall and banks lead, and New Year volumes are thin (Trading Economics). The 20-, 50- and 100-session averages (25,640, 25,719 and 25,727) lie well below the price.",
+      "The 26,797.2 and 26,832.8 targets are the 16 and 13 November highs (CNBC). The invalidation is the 23 December low of 26,116, with the 22 December low of 25,842.7 below."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w Niemczech (28 gru 2026)", url: "https://tradingeconomics.com/germany/stock-market" },
+      { nazwa: "CNBC: świece dzienne DAX (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.GDAXI" }
+    ]
+  },
+  {
     id: "2026-12-28-bitcoin", instrument: "btcusd", data: "2026-12-28", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "Bitcoin konsoliduje się pod 50 700 USD, celem 50 681", tytul_en: "Bitcoin consolidates below $50,700, eyeing 50,681",
@@ -187,6 +213,7 @@ window.ANALIZY = [
     lead: "DAX zamknął wtorek na 25 939,9 (CNBC), czwartą sesję z rzędu wyżej. Dopóki indeks nie zamknie się pod 25 619,6, bazą jest wzrost do 26 440,6.",
     lead_en: "The DAX closed Tuesday at 25,939.9 (CNBC), higher for a fourth straight session. Unless the index closes below 25,619.6, a rise to 26,440.6 is the base case.",
     poziomy: { cena: 25939.9, opory: [26440.6, 26797.2], wsparcia: [25619.6, 25156.3] },
+    wynik: { status: "trafiona", data: "2026-12-28", komentarz: "28 gru DAX wzrósł do 26 473,6, powyżej celu R1 26 440,6; od publikacji żadne zamknięcie nie spadło poniżej S1 25 619,6 (najniżej 26 305,6 23 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 28 Dec the DAX rose to 26,473.6, above the R1 target of 26,440.6; since publication no close fell below S1 25,619.6 (the lowest was 26,305.6 on 23 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 26 440,6 (maksimum z 17 listopada), a wyżej do 26 797,2 (maksimum z 16 listopada).", tekst_en: "Base case: a rise to 26,440.6 (the 17 November high), and higher to 26,797.2 (the 16 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 25 619,6 (minimum z 21 grudnia) unieważnia scenariusz; niżej wsparciem jest 25 156,3.", tekst_en: "A daily close below 25,619.6 (the 21 December low) invalidates the setup; lower support is 25,156.3." }
