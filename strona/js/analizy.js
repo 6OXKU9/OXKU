@@ -24,6 +24,58 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-30-zloto", instrument: "xauusd", data: "2026-12-30", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Złoto najniżej od listopada, celem 3 503", tytul_en: "Gold at its lowest since November, eyeing 3,503",
+    lead: "Złoto zamknęło wtorek na 3 541,49 USD (CNBC), najniżej od listopada, przy mocnym dolarze. Dopóki cena nie zamknie się nad 3 623, bazą jest spadek do 3 503.",
+    lead_en: "Gold closed Tuesday at $3,541.49 (CNBC), its lowest since November, as the dollar strengthened. Unless the price closes above 3,623, a fall to 3,503 is the base case.",
+    poziomy: { cena: 3541.49, opory: [3623.08, 3641.84], wsparcia: [3502.99, 3430.1] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 3 502,99 (minimum z 20 listopada), a niżej do 3 430,1 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 3,502.99 (the 20 November low), and lower to 3,430.1 (the 25 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 3 623,08 (maksimum z 29 grudnia) unieważnia scenariusz; wyżej oporem jest 3 641,84.", tekst_en: "A daily close above 3,623.08 (the 29 December high) invalidates the setup; higher resistance is 3,641.84." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa złota trafiła: 29 grudnia cena zeszła do 3 537,84, poniżej celu 3 562,99.",
+      "Dolar jest najmocniejszy od 22 miesięcy, a rentowności obligacji rosną przed protokołem z posiedzenia Fed (Trading Economics). Cena leży pod średnimi 20-, 50- i 100-sesyjną (3 678, 3 802 i 4 064).",
+      "Cele 3 502,99 i 3 430,1 to minima z 20 i 25 listopada (CNBC). Unieważnienie to maksimum 3 623,08 z 29 grudnia, a wyżej maksimum 3 641,84 z 28 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish gold analysis was a hit: on 29 December the price fell to 3,537.84, below the 3,562.99 target.",
+      "The dollar is at a 22-month high and bond yields are rising ahead of the Fed minutes (Trading Economics). The price is below the 20-, 50- and 100-session averages (3,678, 3,802 and 4,064).",
+      "The 3,502.99 and 3,430.1 targets are the 20 and 25 November lows (CNBC). The invalidation is the 29 December high of 3,623.08, with the 28 December high of 3,641.84 above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: złoto (30 gru 2026)", url: "https://tradingeconomics.com/commodity/gold" },
+      { nazwa: "CNBC: świece dzienne złota (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAU=" }
+    ]
+  },
+  {
+    id: "2026-12-30-ropa", instrument: "wti", data: "2026-12-30", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Ropa WTI pod 79 USD, celem 76,78", tytul_en: "WTI crude below $79, eyeing 76.78",
+    lead: "Ropa WTI zamknęła wtorek na 78,93 USD (CNBC), czwarty spadek w pięciu sesjach. Dopóki cena nie zamknie się nad 81,43, bazą jest spadek do 76,78.",
+    lead_en: "WTI crude closed Tuesday at $78.93 (CNBC), its fourth fall in five sessions. Unless the price closes above 81.43, a fall to 76.78 is the base case.",
+    poziomy: { cena: 78.93, opory: [81.43, 82.18], wsparcia: [76.78, 75.57] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 76,78 (minimum z 14 grudnia), a niżej do 75,57 (minimum z 15 grudnia).", tekst_en: "Base case: a fall to 76.78 (the 14 December low), and lower to 75.57 (the 15 December low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 81,43 (maksimum z 24 grudnia) unieważnia scenariusz; wyżej oporem jest 82,18.", tekst_en: "A daily close above 81.43 (the 24 December high) invalidates the setup; higher resistance is 82.18." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa ropy trafiła: 29 grudnia WTI zeszła do 78,16, poniżej celu 78,59.",
+      "API podał wzrost zapasów ropy w USA o 8,5 mln baryłek, największy od sierpnia, a rynek oczekuje nadwyżki podaży w przyszłym roku (Trading Economics). Cena leży pod średnimi 20-, 50- i 100-sesyjną (81,40, 87,52 i 89,01).",
+      "Cele 76,78 i 75,57 to minima z 14 i 15 grudnia (CNBC). Unieważnienie to maksimum 81,43 z 24 grudnia, a wyżej maksimum 82,18 z 28 grudnia."
+    ],
+    tresc_en: [
+      "The previous bearish oil analysis was a hit: on 29 December WTI fell to 78.16, below the 78.59 target.",
+      "The API reported an 8.5 million-barrel rise in US crude stocks, the largest since August, and the market expects a supply surplus next year (Trading Economics). The price is below the 20-, 50- and 100-session averages (81.40, 87.52 and 89.01).",
+      "The 76.78 and 75.57 targets are the 14 and 15 December lows (CNBC). The invalidation is the 24 December high of 81.43, with the 28 December high of 82.18 above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: ropa naftowa (30 gru 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+      { nazwa: "CNBC: świece dzienne ropy WTI (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/@CL.1" }
+    ]
+  },
+  {
     id: "2026-12-29-dax", instrument: "dax", data: "2026-12-29", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "DAX po sześciu sesjach wzrostów, celem 26 797", tytul_en: "DAX after six sessions of gains, eyeing 26,797",
@@ -135,6 +187,7 @@ window.ANALIZY = [
     lead: "Ropa WTI zamknęła 24 grudnia na 80,93 USD (CNBC), pod średnią 20-sesyjną. Dopóki nie zamknie się nad 82,73, bazą jest spadek do 78,59.",
     lead_en: "WTI crude closed 24 December at $80.93 (CNBC), below its 20-session average. Unless it closes above 82.73, a fall to 78.59 is the base case.",
     poziomy: { cena: 80.93, opory: [82.73, 84.49], wsparcia: [78.59, 75.81] },
+    wynik: { status: "trafiona", data: "2026-12-29", komentarz: "29 gru ropa WTI spadła do 78,16, poniżej celu S1 78,59; od publikacji żadne zamknięcie nie przekroczyło R1 82,73 (najwyżej 79,89 28 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 29 Dec WTI crude fell to 78.16, below the S1 target of 78.59; since publication no close rose above R1 82.73 (the highest was 79.89 on 28 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 78,59 (minimum z 17 grudnia), a niżej do 75,81 (minimum z 16 grudnia).", tekst_en: "Base case: a fall to 78.59 (the 17 December low), and lower to 75.81 (the 16 December low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 82,73 (maksimum z 21 grudnia) unieważnia scenariusz; wyżej oporem jest 84,49.", tekst_en: "A daily close above 82.73 (the 21 December high) invalidates the setup; higher resistance is 84.49." }
@@ -187,6 +240,7 @@ window.ANALIZY = [
     lead: "Złoto zamknęło wtorek na 3 599,29 USD (CNBC), pod średnimi 20-, 50- i 100-sesyjną. Dopóki nie zamknie się nad 3 687,65, bazą jest spadek do 3 562,99.",
     lead_en: "Gold closed Tuesday at $3,599.29 (CNBC), below its 20-, 50- and 100-session averages. Unless it closes above 3,687.65, a fall to 3,562.99 is the base case.",
     poziomy: { cena: 3599.29, opory: [3687.65, 3711.57], wsparcia: [3562.99, 3546.78] },
+    wynik: { status: "trafiona", data: "2026-12-29", komentarz: "29 gru złoto spadło do 3 537,84, poniżej celu S1 3 562,99; od publikacji żadne zamknięcie nie przekroczyło R1 3 687,65 (najwyżej 3 636,49 24 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 29 Dec gold fell to 3,537.84, below the S1 target of 3,562.99; since publication no close rose above R1 3,687.65 (the highest was 3,636.49 on 24 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 3 562,99 (minimum z 27 listopada), a niżej do 3 546,78 (minimum z 24 listopada).", tekst_en: "Base case: a fall to 3,562.99 (the 27 November low), and lower to 3,546.78 (the 24 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 3 687,65 (maksimum z 21 grudnia) unieważnia scenariusz; wyżej oporem jest 3 711,57.", tekst_en: "A daily close above 3,687.65 (the 21 December high) invalidates the setup; higher resistance is 3,711.57." }
@@ -696,6 +750,7 @@ window.ANALIZY = [
     lead: "EUR/USD spadł w środę o 0,9% do 1,0666 (CNBC), najniżej w danych od czerwca, a w czwartek rano odbija do 1,0679. Podwyżka stóp EBC może wesprzeć euro; scenariusz unieważnia zamknięcie poniżej 1,0662.",
     lead_en: "EUR/USD fell 0.9% on Wednesday to 1.0666 (CNBC), the lowest in the data since June, and on Thursday morning rebounds to 1.0679. An ECB hike could support the euro; a close below 1.0662 invalidates the setup.",
     poziomy: { cena: 1.0666, opory: [1.0778, 1.0794], wsparcia: [1.0662] },
+    wynik: { status: "nietrafiona", data: "2026-12-29", komentarz: "29 gru EUR/USD zamknął się na 1,0624, poniżej S1 1,0662, zanim kurs doszedł do celu R1 1,0778 (najwyżej 1,0745 18 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 29 Dec EUR/USD closed at 1.0624, below S1 1.0662, before reaching the R1 target of 1.0778 (the highest was 1.0745 on 18 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,0778 (maksimum z 15 grudnia), a wyżej do 1,0794 (maksimum z 14 grudnia).", tekst_en: "Base case: a rebound to 1.0778 (the 15 December high), and higher to 1.0794 (the 14 December high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,0662 (minimum z 16 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.0662 (the 16 December low) invalidates the setup; there is no lower support in the CNBC data since June." }
@@ -776,6 +831,7 @@ window.ANALIZY = [
     lead: "USD/JPY zamknął wtorek na 161,80 (CNBC), a w środę rano kurs jest przy 162,00. Dopóki kurs nie zamknie się pod 160,13, bazą jest wzrost do lipcowego maksimum 163,73.",
     lead_en: "USD/JPY closed Tuesday at 161.80 (CNBC), and on Wednesday morning the rate is at 162.00. Unless the rate closes below 160.13, a rise to the July high of 163.73 is the base case.",
     poziomy: { cena: 161.8, opory: [163.73, 163.98], wsparcia: [160.13, 159.067] },
+    wynik: { status: "bez rozstrzygnięcia", data: "2026-12-29", komentarz: "Po 10 sesjach USD/JPY nie doszedł do celu R1 163,73 (najwyżej 162,90 28 gru) ani nie zamknął się poniżej S1 160,13 (najniżej 160,76). Źródło ceny: świece dzienne CNBC.", komentarz_en: "After 10 sessions USD/JPY neither reached the R1 target of 163.73 (the highest was 162.90 on 28 Dec) nor closed below S1 160.13 (the lowest was 160.76). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 163,73 (maksimum z 30 lipca), a wyżej do 163,98 (maksimum z 23 lipca).", tekst_en: "Base case: a rise to 163.73 (the 30 July high), and higher to 163.98 (the 23 July high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 160,13 (minimum z 8 grudnia) unieważnia scenariusz; niżej wsparciem jest 159,067 (średnia 50-sesyjna).", tekst_en: "A daily close below 160.13 (the 8 December low) invalidates the setup; lower support is 159.067 (the 50-session average)." }
