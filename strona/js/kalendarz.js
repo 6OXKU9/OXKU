@@ -11,7 +11,7 @@
 //   opis        jedno zdanie: dlaczego to ważne
 //   zrodlo      numer źródła z listy `zrodla` (od 0)
 window.KALENDARZ = {
-  aktualizacja: "2026-12-30T13:58:00+01:00",
+  aktualizacja: "2026-12-30T22:35:00+01:00",
   zrodla: [
     { nazwa: "Investrade: Weekly Event Calendar 19–23 paź 2026 (godziny ET)", url: "https://investrade.com/weekly-event-calendar-10-19-2026-10-23-2026/" },
     { nazwa: "Yelza: Economic Calendar 19–23 paź 2026", url: "https://yelza.com/research/economic-calendar-october-19-23-2026" },
@@ -159,6 +159,6 @@ window.KALENDARZ = {
 
 
 
-    { czas: "2026-12-30T20:00:00+01:00", kraj: "US", nazwa: "Protokół z grudniowego posiedzenia Fed", wplyw: 3, instrumenty: ["eurusd", "usdjpy", "sp500", "xauusd"], poprzednio: null, prognoza: null, aktualnie: null, opis: "Rynek wycenia kolejną podwyżkę stóp w styczniu; protokół może pokazać, jak szeroko popiera ją komitet.", nazwa_en: "Minutes of the Fed's December meeting", opis_en: "Markets price another rate hike in January; the minutes may show how broadly the committee supports it.", zrodlo: 137 },
+    { czas: "2026-12-30T20:00:00+01:00", kraj: "US", nazwa: "Protokół z grudniowego posiedzenia Fed", wplyw: 3, instrumenty: ["eurusd", "usdjpy", "sp500", "xauusd"], poprzednio: null, prognoza: null, aktualnie: null, opis: "Protokół: niemal wszyscy członkowie FOMC uznali dalsze podwyżki za prawdopodobnie potrzebne. Rynek wycenia podwyżkę w styczniu i możliwą kolejną w marcu lub kwietniu; dolar w górę, akcje i złoto w dół.", nazwa_en: "Minutes of the Fed's December meeting", opis_en: "Minutes: almost all FOMC members saw further hikes as likely needed. Markets price a January hike and a possible further move in March or April; the dollar rose, stocks and gold fell.", zrodlo: 137 },
   ]
 };
