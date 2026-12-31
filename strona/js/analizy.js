@@ -24,6 +24,84 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2026-12-31-bitcoin", instrument: "btcusd", data: "2026-12-31", interwal: "D1",
+    kierunek: "wzrostowy", ai: true, szkic: true,
+    tytul: "Bitcoin powyżej 50 000, celem 53 528", tytul_en: "Bitcoin above 50,000, eyeing 53,528",
+    lead: "Bitcoin zamknął 30 grudnia na 49 949 USD (Coinbase), a 31 grudnia przebił 51 000. Dopóki cena nie zamknie się pod 49 054, bazą jest wzrost do 53 527,6.",
+    lead_en: "Bitcoin closed 30 December at $49,949 (Coinbase) and broke above 51,000 on 31 December. Unless the price closes below 49,054, a rise to 53,527.6 is the base case.",
+    poziomy: { cena: 49949, opory: [53527.6, 59565.3], wsparcia: [49053.9, 48619.7] },
+    scenariusze: [
+      { typ: "wzrostowy", tekst: "Bazowo wzrost do 53 527,6 (maksimum z 4 grudnia), a wyżej do 59 565,3 (maksimum z 3 grudnia).", tekst_en: "Base case: a rise to 53,527.6 (the 4 December high), and higher to 59,565.3 (the 3 December high)." },
+      { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 49 053,9 (minimum z 25 grudnia) unieważnia scenariusz; niżej wsparciem jest 48 619,7.", tekst_en: "A daily close below 49,053.9 (the 25 December low) invalidates the setup; lower support is 48,619.7." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa bitcoina trafiła: 31 grudnia cena doszła do 51 656,6, powyżej celu 50 681,3. Kolejny opór, maksimum 51 134,4 z 9 grudnia, został już przebity w tej samej sesji.",
+      "Cena wyszła nad średnią 20-sesyjną (47 224), ale leży pod 50- i 100-sesyjną (54 013 i 67 689), więc szerszy trend wciąż jest spadkowy (Coinbase).",
+      "Cele 53 527,6 i 59 565,3 to maksima z 4 i 3 grudnia (Coinbase). Unieważnienie to minimum 49 053,9 z 25 grudnia, a niżej minimum 48 619,7 z 26 grudnia."
+    ],
+    tresc_en: [
+      "The previous bullish bitcoin analysis was a hit: on 31 December the price reached 51,656.6, above the 50,681.3 target. The next resistance, the 9 December high of 51,134.4, was already broken in the same session.",
+      "The price moved above the 20-session average (47,224) but is below the 50- and 100-session averages (54,013 and 67,689), so the broader trend is still down (Coinbase).",
+      "The 53,527.6 and 59,565.3 targets are the 4 and 3 December highs (Coinbase). The invalidation is the 25 December low of 49,053.9, with the 26 December low of 48,619.7 below."
+    ],
+    zrodla: [
+      { nazwa: "Coinbase: bitcoin (świece dzienne)", url: "https://www.coinbase.com/price/bitcoin" },
+      { nazwa: "Gemini: bitcoin", url: "https://www.gemini.com/prices/bitcoin" }
+    ]
+  },
+  {
+    id: "2026-12-31-ropa", instrument: "wti", data: "2026-12-31", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Ropa WTI po pięciu spadkach, celem 75,57", tytul_en: "WTI crude after five declines, eyeing 75.57",
+    lead: "Ropa WTI zamknęła 30 grudnia na 76,36 USD (CNBC), po pięciu sesjach spadków, a 31 grudnia odbija w stronę 79. Dopóki cena nie zamknie się nad 81,18, bazą jest spadek do 75,57.",
+    lead_en: "WTI crude closed 30 December at $76.36 (CNBC) after five sessions of losses, and is rebounding towards 79 on 31 December. Unless the price closes above 81.18, a fall to 75.57 is the base case.",
+    poziomy: { cena: 76.36, opory: [81.18, 81.43], wsparcia: [75.57] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 75,57 (minimum z 15 grudnia). Niższych poziomów w danych z ostatnich miesięcy nie ma.", tekst_en: "Base case: a fall to 75.57 (the 15 December low). The data from recent months has no lower level." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 81,18 (maksimum z 29 grudnia) unieważnia scenariusz; wyżej oporem jest 81,43.", tekst_en: "A daily close above 81.18 (the 29 December high) invalidates the setup; higher resistance is 81.43." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa ropy trafiła: 30 grudnia WTI zamknęła się na 76,36, poniżej celu 76,78.",
+      "EIA podała wzrost zapasów ropy w USA o 5 mln baryłek, a prognozy zakładają nadwyżkę podaży w 2027. 31 grudnia cena odbija o blisko 4% na doniesieniach o możliwych nowych atakach USA na Iran i atakach Huti na saudyjskie instalacje (Trading Economics).",
+      "Cel 75,57 to minimum z 15 grudnia (CNBC). Unieważnienie to maksimum 81,18 z 29 grudnia, a wyżej 81,43 z 24 grudnia; średnia 20-sesyjna (80,89) leży tuż pod nimi."
+    ],
+    tresc_en: [
+      "The previous bearish oil analysis was a hit: on 30 December WTI closed at 76.36, below the 76.78 target.",
+      "The EIA reported a 5 million-barrel rise in US crude stocks, and forecasts point to a supply surplus in 2027. On 31 December the price is rebounding nearly 4% on reports of possible new US strikes on Iran and Houthi attacks on Saudi facilities (Trading Economics).",
+      "The 75.57 target is the 15 December low (CNBC). The invalidation is the 29 December high of 81.18, with 81.43 from 24 December above; the 20-session average (80.89) sits just below them."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: ropa naftowa (31 gru 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+      { nazwa: "CNBC: świece dzienne ropy WTI (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/@CL.1" }
+    ]
+  },
+  {
+    id: "2026-12-31-srebro", instrument: "xagusd", data: "2026-12-31", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "Srebro po odbiciu, celem 38,18", tytul_en: "Silver after a rebound, eyeing 38.18",
+    lead: "Srebro zamknęło 30 grudnia na 40,44 USD (CNBC), a 31 grudnia odbija w okolice 42. Dopóki cena nie zamknie się nad 42,315, bazą jest spadek do 38,179.",
+    lead_en: "Silver closed 30 December at $40.44 (CNBC) and is rebounding to around 42 on 31 December. Unless the price closes above 42.315, a fall to 38.179 is the base case.",
+    poziomy: { cena: 40.442, opory: [42.315, 42.871], wsparcia: [38.179] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 38,179 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 38.179 (the 25 November low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 42,315 (maksimum z 22 grudnia) unieważnia scenariusz; wyżej oporem jest 42,871.", tekst_en: "A daily close above 42.315 (the 22 December high) invalidates the setup; higher resistance is 42.871." }
+    ],
+    tresc: [
+      "Poprzednia analiza spadkowa srebra trafiła: 30 grudnia cena zeszła do 40,24, poniżej celu 40,69.",
+      "Jastrzębi protokół Fed i dolar najmocniejszy od 22 miesięcy ciążą metalom; 31 grudnia srebro odbija o około 4%, ale w całym roku traci około 41% (Trading Economics). Cena leży pod średnimi 20-, 50- i 100-sesyjną (43,27, 46,58 i 55,12).",
+      "Cel 38,179 to minimum z 25 listopada (CNBC). Unieważnienie to maksimum 42,315 z 22 grudnia, a wyżej 42,871 z 24 grudnia. Odbicie z 31 grudnia jest już blisko pierwszego oporu."
+    ],
+    tresc_en: [
+      "The previous bearish silver analysis was a hit: on 30 December the price fell to 40.24, below the 40.69 target.",
+      "Hawkish Fed minutes and a dollar at a 22-month high weigh on metals; on 31 December silver is rebounding about 4%, but is down about 41% for the year (Trading Economics). The price is below the 20-, 50- and 100-session averages (43.27, 46.58 and 55.12).",
+      "The 38.179 target is the 25 November low (CNBC). The invalidation is the 22 December high of 42.315, with 42.871 from 24 December above. The 31 December rebound is already close to the first resistance."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: złoto i srebro (31 gru 2026)", url: "https://tradingeconomics.com/commodity/gold" },
+      { nazwa: "CNBC: świece dzienne srebra (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/XAG=" }
+    ]
+  },
+  {
     id: "2026-12-30-zloto", instrument: "xauusd", data: "2026-12-30", interwal: "D1",
     kierunek: "spadkowy", ai: true, szkic: true,
     tytul: "Złoto najniżej od listopada, celem 3 503", tytul_en: "Gold at its lowest since November, eyeing 3,503",
@@ -56,6 +134,7 @@ window.ANALIZY = [
     lead: "Ropa WTI zamknęła wtorek na 78,93 USD (CNBC), czwarty spadek w pięciu sesjach. Dopóki cena nie zamknie się nad 81,43, bazą jest spadek do 76,78.",
     lead_en: "WTI crude closed Tuesday at $78.93 (CNBC), its fourth fall in five sessions. Unless the price closes above 81.43, a fall to 76.78 is the base case.",
     poziomy: { cena: 78.93, opory: [81.43, 82.18], wsparcia: [76.78, 75.57] },
+    wynik: { status: "trafiona", data: "2026-12-30", komentarz: "30 gru ropa WTI zamknęła się na 76,36, poniżej celu S1 76,78; żadne zamknięcie nie przekroczyło R1 81,43. Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 30 Dec WTI crude closed at 76.36, below the S1 target of 76.78; no close rose above R1 81.43. Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 76,78 (minimum z 14 grudnia), a niżej do 75,57 (minimum z 15 grudnia).", tekst_en: "Base case: a fall to 76.78 (the 14 December low), and lower to 75.57 (the 15 December low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 81,43 (maksimum z 24 grudnia) unieważnia scenariusz; wyżej oporem jest 82,18.", tekst_en: "A daily close above 81.43 (the 24 December high) invalidates the setup; higher resistance is 82.18." }
@@ -108,6 +187,7 @@ window.ANALIZY = [
     lead: "Bitcoin zamknął niedzielę na 49 249,1 USD (Coinbase), nad średnią 20-dniową. Dopóki nie zamknie się pod 47 106,9, bazą jest powrót do 50 681,3.",
     lead_en: "Bitcoin closed Sunday at $49,249.1 (Coinbase), above its 20-day average. Unless it closes below 47,106.9, a return to 50,681.3 is the base case.",
     poziomy: { cena: 49249.1, opory: [50681.3, 51134.4], wsparcia: [47106.9, 46850] },
+    wynik: { status: "trafiona", data: "2026-12-31", komentarz: "31 gru bitcoin wzrósł do 51 656,6, powyżej celu R1 50 681,3; od publikacji żadne zamknięcie nie spadło poniżej S1 47 106,9 (najniżej 48 029,2 29 gru). Źródło ceny: świece dzienne Coinbase.", komentarz_en: "On 31 Dec bitcoin rose to 51,656.6, above the R1 target of 50,681.3; since publication no close fell below S1 47,106.9 (the lowest was 48,029.2 on 29 Dec). Price source: Coinbase daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 50 681,3 (maksimum z 25 grudnia), a wyżej do 51 134,4 (maksimum z 9 grudnia).", tekst_en: "Base case: a rise to 50,681.3 (the 25 December high), and higher to 51,134.4 (the 9 December high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 47 106,9 (średnia 20-dniowa) unieważnia scenariusz; niżej wsparciem jest 46 850.", tekst_en: "A daily close below 47,106.9 (the 20-day average) invalidates the setup; lower support is 46,850." }
@@ -214,6 +294,7 @@ window.ANALIZY = [
     lead: "Srebro zamknęło środę na 42,103 USD (CNBC) po odbiciu z 40,69. Dopóki nie zamknie się nad 43,235, bazą jest powrót do 40,69.",
     lead_en: "Silver closed Wednesday at $42.103 (CNBC) after rebounding from 40.69. Unless it closes above 43.235, a return to 40.69 is the base case.",
     poziomy: { cena: 42.103, opory: [43.235, 43.613], wsparcia: [40.69, 38.179] },
+    wynik: { status: "trafiona", data: "2026-12-30", komentarz: "30 gru srebro spadło do 40,24, poniżej celu S1 40,69; od publikacji żadne zamknięcie nie przekroczyło R1 43,235 (najwyżej 42,451 24 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 30 Dec silver fell to 40.24, below the S1 target of 40.69; since publication no close rose above R1 43.235 (the highest was 42.451 on 24 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "spadkowy", tekst: "Bazowo spadek do 40,69 (minimum z 23 grudnia), a niżej do 38,179 (minimum z 25 listopada).", tekst_en: "Base case: a fall to 40.69 (the 23 December low), and lower to 38.179 (the 25 November low)." },
       { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 43,235 (maksimum z 16 grudnia) unieważnia scenariusz; wyżej oporem jest 43,613.", tekst_en: "A daily close above 43.235 (the 16 December high) invalidates the setup; higher resistance is 43.613." }
@@ -402,6 +483,7 @@ window.ANALIZY = [
     lead: "USD/PLN zamknął poniedziałek na 4,1342 (CNBC), nad rosnącymi średnimi. Dopóki kurs nie zamknie się pod 4,0702, bazą jest wzrost do 4,1923.",
     lead_en: "USD/PLN closed Monday at 4.1342 (CNBC), above its rising averages. Unless the rate closes below 4.0702, a rise to 4.1923 is the base case.",
     poziomy: { cena: 4.1342, opory: [4.1923], wsparcia: [4.0702, 4.0666] },
+    wynik: { status: "trafiona", data: "2026-12-30", komentarz: "30 gru USD/PLN wzrósł do 4,1953, powyżej celu R1 4,1923; od publikacji żadne zamknięcie nie spadło poniżej S1 4,0702 (najniżej 4,123 25 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 30 Dec USD/PLN rose to 4.1953, above the R1 target of 4.1923; since publication no close fell below S1 4.0702 (the lowest was 4.123 on 25 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 4,1923 (maksimum z 16 grudnia).", tekst_en: "Base case: a rise to 4.1923 (the 16 December high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 4,0702 (minimum z 10 grudnia) unieważnia scenariusz; niżej wsparciem jest 4,0666.", tekst_en: "A daily close below 4.0702 (the 10 December low) invalidates the setup; lower support is 4.0666." }
@@ -643,6 +725,7 @@ window.ANALIZY = [
     lead: "GBP/USD zamknął czwartek na 1,2786 (CNBC), a w piątek rano kurs jest przy 1,2802. Dolar oddaje część wzrostów; dopóki kurs nie zamknie się pod 1,2711, bazą jest odbicie do 1,2927.",
     lead_en: "GBP/USD closed Thursday at 1.2786 (CNBC), and on Friday morning the rate is at 1.2802. The dollar gives back some gains; unless the rate closes below 1.2711, a rebound to 1.2927 is the base case.",
     poziomy: { cena: 1.2786, opory: [1.2927, 1.2984], wsparcia: [1.2711] },
+    wynik: { status: "nietrafiona", data: "2026-12-30", komentarz: "30 gru GBP/USD zamknął się na 1,2701, poniżej S1 1,2711, zanim kurs doszedł do celu R1 1,2927 (najwyżej 1,2823). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 30 Dec GBP/USD closed at 1.2701, below S1 1.2711, before reaching the R1 target of 1.2927 (the highest was 1.2823). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo odbicie do 1,2927 (maksimum z 14 grudnia), a wyżej do 1,2984 (średnia 20-sesyjna).", tekst_en: "Base case: a rebound to 1.2927 (the 14 December high), and higher to 1.2984 (the 20-session average)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 1,2711 (minimum z 17 grudnia) unieważnia scenariusz; niżej w danych CNBC od czerwca nie ma wsparcia.", tekst_en: "A daily close below 1.2711 (the 17 December low) invalidates the setup; there is no lower support in the CNBC data since June." }

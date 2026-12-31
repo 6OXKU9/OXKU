@@ -11,7 +11,7 @@
 //   opis        jedno zdanie: dlaczego to ważne
 //   zrodlo      numer źródła z listy `zrodla` (od 0)
 window.KALENDARZ = {
-  aktualizacja: "2026-12-30T22:35:00+01:00",
+  aktualizacja: "2026-12-31T07:58:00+01:00",
   zrodla: [
     { nazwa: "Investrade: Weekly Event Calendar 19–23 paź 2026 (godziny ET)", url: "https://investrade.com/weekly-event-calendar-10-19-2026-10-23-2026/" },
     { nazwa: "Yelza: Economic Calendar 19–23 paź 2026", url: "https://yelza.com/research/economic-calendar-october-19-23-2026" },
@@ -151,6 +151,7 @@ window.KALENDARZ = {
     { nazwa: "Trading Economics: PKB w USA (kalendarz)", nazwa_en: "Trading Economics: US GDP growth (calendar)", url: "https://tradingeconomics.com/united-states/gdp-growth" },
     { nazwa: "Trading Economics: bazowa inflacja PCE w USA (kalendarz)", nazwa_en: "Trading Economics: US core PCE inflation (calendar)", url: "https://tradingeconomics.com/united-states/core-pce-price-index-annual-change" },
     { nazwa: "Trading Economics: dolar amerykański (zapowiedź protokołu Fed, 28 gru 2026)", nazwa_en: "Trading Economics: US dollar (Fed minutes preview, 28 Dec 2026)", url: "https://tradingeconomics.com/united-states/currency" },
+    { nazwa: "Trading Economics: PMI przemysłu w Chinach (31 gru 2026)", nazwa_en: "Trading Economics: China manufacturing PMI (31 Dec 2026)", url: "https://tradingeconomics.com/china/business-confidence" },
   ],
   uwaga: "Daty i godziny pochodzą ze źródeł. Godziny publikacji z Chin (w tym LPR), Wielkiej Brytanii, Niemiec i Kanady oraz godziny decyzji EBC i BoE podano według stałych harmonogramów tych instytucji, bo źródła ich nie wymieniały. Godziny publikacji ISM podano według stałego harmonogramu ISM (10:00 czasu nowojorskiego). Godzina decyzji BoJ jest przybliżona. Godziny decyzji Fed (14:00 w Nowym Jorku) i publikacji CPI w USA (8:30 w Nowym Jorku) podano według stałych harmonogramów. Prognozy i poprzednie odczyty uzupełniamy, gdy pojawią się w źródłach.",
   uwaga_en: "Dates and times are taken from the sources. Release times for China (including the LPR), the UK, Germany and Canada, and the ECB and BoE decision times, follow those institutions' fixed schedules, as the sources did not list them. ISM release times follow ISM's fixed schedule (10:00 New York time). The BoJ decision time is approximate. The Fed decision time (14:00 New York) and the US CPI release time (8:30 New York) follow fixed schedules. Forecasts and previous readings are added once they appear in the sources.",
@@ -160,5 +161,6 @@ window.KALENDARZ = {
 
 
     { czas: "2026-12-30T20:00:00+01:00", kraj: "US", nazwa: "Protokół z grudniowego posiedzenia Fed", wplyw: 3, instrumenty: ["eurusd", "usdjpy", "sp500", "xauusd"], poprzednio: null, prognoza: null, aktualnie: null, opis: "Protokół: niemal wszyscy członkowie FOMC uznali dalsze podwyżki za prawdopodobnie potrzebne. Rynek wycenia podwyżkę w styczniu i możliwą kolejną w marcu lub kwietniu; dolar w górę, akcje i złoto w dół.", nazwa_en: "Minutes of the Fed's December meeting", opis_en: "Minutes: almost all FOMC members saw further hikes as likely needed. Markets price a January hike and a possible further move in March or April; the dollar rose, stocks and gold fell.", zrodlo: 137 },
+    { czas: "2026-12-31T02:30:00+01:00", kraj: "CN", nazwa: "PMI przemysłu (NBS), grudzień", wplyw: 2, instrumenty: ["xagusd", "wti"], poprzednio: 49.4, prognoza: 49.5, aktualnie: 49.5, opis: "Trzeci miesiąc z rzędu poniżej 50, ale najłagodniejszy spadek w tej serii; produkcja najwyżej od trzech miesięcy, nowe zamówienia wciąż słabe.", nazwa_en: "Manufacturing PMI (NBS), December", opis_en: "A third straight month below 50, but the mildest contraction in the run; output at a three-month high, new orders still weak.", zrodlo: 138 },
   ]
 };
