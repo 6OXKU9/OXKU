@@ -1,46 +1,46 @@
 // PRZEGLĄD RYNKU AI. Plik nadpisywany przez Claude przy każdej aktualizacji.
 // Każda liczba ma źródło. Gdy dana nie została potwierdzona w źródle, pole zostaje puste (null) i strona pokazuje „brak danych”.
 window.PRZEGLAD = {
-  aktualizacja: "2026-12-31T07:58:00+01:00",
-  stanNa_en: "Thursday, 31 Dec 2026 (morning, the last day of the year)",
-  stanNa: "czwartek, 31 gru 2026 (rano, ostatni dzień roku)",
-  naglowek_en: "The last day of the year, with many exchanges closed. The dollar above 107, a 22-month high. WTI +4% to around $79.4 on reports of possible US strikes on Iran, silver +4%, gold +1.3%. Bitcoin above $51,000. China's manufacturing PMI at 49.5.",
-  naglowek: "Ostatni dzień roku, wiele giełd zamkniętych. Dolar powyżej 107, najwyżej od 22 miesięcy. Ropa WTI +4% do około 79,4 USD na doniesieniach o możliwych atakach USA na Iran, srebro +4%, złoto +1,3%. Bitcoin powyżej 51 000 USD. PMI przemysłu w Chinach 49,5.",
+  aktualizacja: "2026-12-31T13:58:00+01:00",
+  stanNa_en: "Thursday, 31 Dec 2026 (before the US session)",
+  stanNa: "czwartek, 31 gru 2026 (przed sesją w USA)",
+  naglowek_en: "WTI +5.5% to around $80.5 on reports of possible US strikes on Iran. US futures −0.4% on inflation worries and further Fed hikes. The dollar around 107, its best year since 2015. Gold around $3,553, bitcoin around $51,000.",
+  naglowek: "Ropa WTI +5,5% do około 80,5 USD na doniesieniach o możliwych atakach USA na Iran. Kontrakty w USA −0,4% na obawach o inflację i kolejne podwyżki Fed. Dolar około 107, najmocniejszy rok od 2015. Złoto około 3 553 USD, bitcoin około 51 000 USD.",
   punkty: [
-    "Indeks dolara przekroczył 107, najwyżej od 22 miesięcy, po jastrzębim protokole Fed; dolar zmierza po największy roczny wzrost od 2015 roku. EUR/USD 1,0594, GBP/USD 1,2698, USD/JPY 162,4 (Trading Economics).",
-    "Ropa WTI odbija o blisko 4% do około 79,4 USD, kończąc pięć sesji spadków, po doniesieniach, że Trump rozważa nowe ataki na Iran, oraz po atakach Huti na saudyjskie instalacje. Wzrost zapasów w USA o 5 mln baryłek ogranicza zwyżkę.",
-    "Złoto +1,3% do około 3 569 USD, ale zmierza po największy roczny spadek od 2013 roku; srebro +4,2% do 42,13. Bitcoin około 51 100 USD (Gemini). PMI przemysłu w Chinach (NBS) 49,5 wobec 49,4, trzeci miesiąc poniżej 50.",
-    "Rozliczenia: trafiły szkice bitcoina (51 656,6 powyżej celu 50 681,3), ropy (zamknięcie 76,36 pod celem 76,78), srebra (40,24 pod 40,69) i USD/PLN (4,1953 nad 4,1923); nietrafiony jest wzrostowy szkic GBP/USD (zamknięcie 1,2701 pod 1,2711). Dodano nowe szkice: wzrostowy bitcoina oraz spadkowe ropy i srebra.",
-    "Dla USD/PLN, GBP/USD, EUR/USD i USD/JPY nowych szkiców nie dodano, bo kursy są na skraju półrocznego zakresu danych i po jednej stronie brakuje poziomu ze źródeł. Giełda we Frankfurcie jest dziś zamknięta, a w USA sesja odbywa się normalnie."
+    "Ropa WTI rośnie o około 5,5% do około 80,5 USD (w ciągu dnia ponad 81) po doniesieniach, że USA mogą wznowić ataki na Iran; decyzji jeszcze nie ma. Analitycy wciąż oczekują nadwyżki podaży w 2027 (Trading Economics).",
+    "Kontrakty na S&P 500 i Nasdaq 100 tracą po 0,4%, na Dow 0,5%, przy obawach o inflację po zwyżce ropy i o kolejne podwyżki stóp Fed. Giełda we Frankfurcie jest dziś zamknięta.",
+    "Indeks dolara około 107,1, najwyżej od 22 miesięcy; dolar zmierza po najlepszy rok od 2015. EUR/USD 1,0585, GBP/USD 1,2711, USD/JPY 162,6.",
+    "Złoto +0,8% do około 3 553 USD, ale w 2026 traci blisko 18%, najwięcej od 2013 roku. Srebro +3,7% do 41,96. Bitcoin około 51 000 USD (Gemini).",
+    "Szkice: kontrakt CFD na S&P 500 jest poniżej poziomu unieważnienia 7 302, ale liczy się zamknięcie dnia; ropa i srebro są pod oporami swoich szkiców (81,18 i 42,315). Rozliczenia zrobi kolejna poranna aktualizacja. Notowania z Trading Economics są przybliżone (CFD)."
   ],
   punkty_en: [
-    "The dollar index rose above 107, a 22-month high, after the hawkish Fed minutes; the dollar is heading for its biggest annual gain since 2015. EUR/USD 1.0594, GBP/USD 1.2698, USD/JPY 162.4 (Trading Economics).",
-    "WTI crude is rebounding nearly 4% to around $79.4, ending five sessions of losses, on reports that Trump is weighing new strikes on Iran and after Houthi attacks on Saudi facilities. A 5 million-barrel rise in US stocks limits the gain.",
-    "Gold +1.3% to around $3,569, but heading for its biggest annual fall since 2013; silver +4.2% to 42.13. Bitcoin around $51,100 (Gemini). China's NBS manufacturing PMI at 49.5 vs 49.4, a third month below 50.",
-    "Settlements: the bitcoin (51,656.6 above the 50,681.3 target), oil (close 76.36 below the 76.78 target), silver (40.24 below 40.69) and USD/PLN (4.1953 above 4.1923) drafts were hits; the bullish GBP/USD draft missed (close 1.2701 below 1.2711). New drafts were added: bullish bitcoin and bearish oil and silver.",
-    "No new USD/PLN, GBP/USD, EUR/USD or USD/JPY drafts were added, because the rates are at the edge of the six-month data range and one side lacks a sourced level. The Frankfurt exchange is closed today, while the US session runs as normal."
+    "WTI crude is up about 5.5% to around $80.5 (above 81 intraday) on reports that the US may resume strikes on Iran; no decision has been made. Analysts still expect a supply surplus in 2027 (Trading Economics).",
+    "S&P 500 and Nasdaq 100 futures are down 0.4% each, Dow futures 0.5%, on inflation worries after the oil jump and on further Fed rate hikes. The Frankfurt exchange is closed today.",
+    "The dollar index around 107.1, a 22-month high; the dollar is heading for its best year since 2015. EUR/USD 1.0585, GBP/USD 1.2711, USD/JPY 162.6.",
+    "Gold +0.8% to around $3,553, but down nearly 18% in 2026, the most since 2013. Silver +3.7% to 41.96. Bitcoin around $51,000 (Gemini).",
+    "Drafts: the S&P 500 CFD is below the 7,302 invalidation level, but only the daily close counts; oil and silver are below their drafts' resistance levels (81.18 and 42.315). The next morning update will settle them. Trading Economics quotes are approximate (CFD)."
   ],
   instrumenty: {
-    sp500: { kurs: 7331.44, zmiana: 0.0, tydzien: -1.34, notka: "Środowe zamknięcie (CNBC). Szkic wzrostowy: cel 7 516, unieważnienie 7 302.", notka_en: "Wednesday's close (CNBC). Bullish draft: target 7,516, invalidation 7,302.", zrodlo: 5 },
-    nasdaq: { kurs: 27555.2, zmiana: 0.0, tydzien: -1.6, notka: "Środowe zamknięcie (CNBC). Szkic wzrostowy: cel 28 296, unieważnienie 27 246.", notka_en: "Wednesday's close (CNBC). Bullish draft: target 28,296, invalidation 27,246.", zrodlo: 5 },
-    xauusd: { kurs: 3569.43, zmiana: 1.26, tydzien: -1.84, notka: "Trading Economics, rano. Szkic spadkowy: cel 3 503, unieważnienie 3 623.", notka_en: "Trading Economics, morning. Bearish draft: target 3,503, invalidation 3,623.", zrodlo: 1 },
-    eurusd: { kurs: 1.0594, zmiana: -0.04, tydzien: -1.02, notka: "Trading Economics. Brak szkicu (brak poziomu wsparcia ze źródeł).", notka_en: "Trading Economics. No draft (no sourced support level).", zrodlo: 2 },
-    gbpusd: { kurs: 1.2698, zmiana: -0.02, tydzien: -0.72, notka: "Trading Economics. Szkic wzrostowy nietrafiony; nowego brak (brak poziomu wsparcia ze źródeł).", notka_en: "Trading Economics. Bullish draft missed; no new one (no sourced support level).", zrodlo: 2 },
-    usdjpy: { kurs: 162.39, zmiana: -0.03, tydzien: 0.28, notka: "Trading Economics. Brak szkicu (brak poziomu oporu ze źródeł).", notka_en: "Trading Economics. No draft (no sourced resistance level).", zrodlo: 2 },
-    xagusd: { kurs: 42.13, zmiana: 4.17, tydzien: -0.76, notka: "Trading Economics. Nowy szkic spadkowy: cel 38,18, unieważnienie 42,315.", notka_en: "Trading Economics. New bearish draft: target 38.18, invalidation 42.315.", zrodlo: 1 },
+    sp500: { kurs: 7291.94, zmiana: -0.54, tydzien: -1.87, notka: "Trading Economics (CFD). Szkic wzrostowy: cel 7 516, unieważnienie 7 302 (zamknięcie dnia).", notka_en: "Trading Economics (CFD). Bullish draft: target 7,516, invalidation 7,302 (daily close).", zrodlo: 0 },
+    nasdaq: { kurs: 27387.22, zmiana: -0.61, tydzien: -2.2, notka: "Trading Economics (CFD). Szkic wzrostowy: cel 28 296, unieważnienie 27 246.", notka_en: "Trading Economics (CFD). Bullish draft: target 28,296, invalidation 27,246.", zrodlo: 0 },
+    xauusd: { kurs: 3553.18, zmiana: 0.8, tydzien: -2.29, notka: "Trading Economics, w południe. Szkic spadkowy: cel 3 503, unieważnienie 3 623.", notka_en: "Trading Economics, midday. Bearish draft: target 3,503, invalidation 3,623.", zrodlo: 1 },
+    eurusd: { kurs: 1.0585, zmiana: -0.12, tydzien: -1.1, notka: "Trading Economics. Brak szkicu (brak poziomu wsparcia ze źródeł).", notka_en: "Trading Economics. No draft (no sourced support level).", zrodlo: 2 },
+    gbpusd: { kurs: 1.2711, zmiana: 0.08, tydzien: -0.62, notka: "Trading Economics. Szkic wzrostowy nietrafiony; nowego brak (brak poziomu wsparcia ze źródeł).", notka_en: "Trading Economics. Bullish draft missed; no new one (no sourced support level).", zrodlo: 2 },
+    usdjpy: { kurs: 162.56, zmiana: 0.07, tydzien: 0.38, notka: "Trading Economics. Brak szkicu (brak poziomu oporu ze źródeł).", notka_en: "Trading Economics. No draft (no sourced resistance level).", zrodlo: 2 },
+    xagusd: { kurs: 41.96, zmiana: 3.75, tydzien: -1.16, notka: "Trading Economics. Nowy szkic spadkowy: cel 38,18, unieważnienie 42,315.", notka_en: "Trading Economics. New bearish draft: target 38.18, invalidation 42.315.", zrodlo: 1 },
     usdpln: { kurs: 4.1918, zmiana: 0.0, tydzien: 1.54, notka: "Środowe zamknięcie (CNBC). Szkic wzrostowy trafił; nowego brak (brak poziomu oporu ze źródeł).", notka_en: "Wednesday's close (CNBC). Bullish draft hit; no new one (no sourced resistance level).", zrodlo: 5 },
-    wti: { kurs: 79.32, zmiana: 3.88, tydzien: -1.99, notka: "Trading Economics (CFD). Nowy szkic spadkowy: cel 75,57, unieważnienie 81,18.", notka_en: "Trading Economics (CFD). New bearish draft: target 75.57, invalidation 81.18.", zrodlo: 3 },
+    wti: { kurs: 80.53, zmiana: 5.46, tydzien: -0.49, notka: "Trading Economics (CFD). Nowy szkic spadkowy: cel 75,57, unieważnienie 81,18.", notka_en: "Trading Economics (CFD). New bearish draft: target 75.57, invalidation 81.18.", zrodlo: 3 },
     dax: { kurs: 26585.1, zmiana: 0.0, tydzien: 1.06, notka: "Środowe zamknięcie (CNBC). Szkic wzrostowy: cel 26 797, unieważnienie 26 116. Dziś giełda zamknięta.", notka_en: "Wednesday's close (CNBC). Bullish draft: target 26,797, invalidation 26,116. The exchange is closed today.", zrodlo: 5 },
-    btcusd: { kurs: 51100, zmiana: 2.3, tydzien: 3.9, notka: "Gemini. Nowy szkic wzrostowy: cel 53 528, unieważnienie 49 054.", notka_en: "Gemini. New bullish draft: target 53,528, invalidation 49,054.", zrodlo: 6 }
+    btcusd: { kurs: 50954, zmiana: 2.01, tydzien: 3.6, notka: "Gemini. Nowy szkic wzrostowy: cel 53 528, unieważnienie 49 054.", notka_en: "Gemini. New bullish draft: target 53,528, invalidation 49,054.", zrodlo: 6 }
   },
   kalendarz: [
 
   ],
   zrodla: [
-    { nazwa: "Trading Economics: giełda w USA (30 gru 2026, wieczór)", nazwa_en: "Trading Economics: US stock market (30 Dec 2026, evening)", url: "https://tradingeconomics.com/united-states/stock-market" },
-    { nazwa: "Trading Economics: złoto i srebro (31 gru 2026)", nazwa_en: "Trading Economics: gold and silver (31 Dec 2026)", url: "https://tradingeconomics.com/commodity/gold" },
-    { nazwa: "Trading Economics: dolar amerykański (31 gru 2026)", nazwa_en: "Trading Economics: US dollar (31 Dec 2026)", url: "https://tradingeconomics.com/united-states/currency" },
-    { nazwa: "Trading Economics: ropa naftowa (31 gru 2026)", nazwa_en: "Trading Economics: crude oil (31 Dec 2026)", url: "https://tradingeconomics.com/commodity/crude-oil" },
+    { nazwa: "Trading Economics: giełda w USA (31 gru 2026, południe)", nazwa_en: "Trading Economics: US stock market (31 Dec 2026, midday)", url: "https://tradingeconomics.com/united-states/stock-market" },
+    { nazwa: "Trading Economics: złoto i srebro (31 gru 2026, południe)", nazwa_en: "Trading Economics: gold and silver (31 Dec 2026, midday)", url: "https://tradingeconomics.com/commodity/gold" },
+    { nazwa: "Trading Economics: dolar amerykański (31 gru 2026, południe)", nazwa_en: "Trading Economics: US dollar (31 Dec 2026, midday)", url: "https://tradingeconomics.com/united-states/currency" },
+    { nazwa: "Trading Economics: ropa naftowa (31 gru 2026, południe)", nazwa_en: "Trading Economics: crude oil (31 Dec 2026, midday)", url: "https://tradingeconomics.com/commodity/crude-oil" },
     { nazwa: "Trading Economics: euro (30 gru 2026)", nazwa_en: "Trading Economics: euro (30 Dec 2026)", url: "https://tradingeconomics.com/euro-area/currency" },
     { nazwa: "CNBC: zamknięcia dzienne instrumentów (m.in. USD/PLN, DAX, waluty i surowce)", nazwa_en: "CNBC: daily closes of the instruments (incl. USD/PLN, DAX, currencies and commodities)", url: "https://www.cnbc.com/quotes/PLN=" },
     { nazwa: "Gemini: notowanie BTC/USD (17 gru 2026)", nazwa_en: "Gemini: BTC/USD quote (17 Dec 2026)", url: "https://www.gemini.com/prices/bitcoin" },
