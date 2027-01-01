@@ -24,6 +24,32 @@
 // wskazywanych przez analityków w źródłach podanych przy każdym wpisie.
 window.ANALIZY = [
   {
+    id: "2027-01-01-sp500", instrument: "sp500", data: "2027-01-01", interwal: "D1",
+    kierunek: "spadkowy", ai: true, szkic: true,
+    tytul: "S&P 500 po czterech spadkach, celem 7 181", tytul_en: "S&P 500 after four declines, eyeing 7,181",
+    lead: "S&P 500 zamknął rok na 7 265,61 (CNBC), po czterech sesjach spadków. Dopóki indeks nie zamknie się nad 7 366,67, bazą jest spadek do 7 181,06.",
+    lead_en: "The S&P 500 closed the year at 7,265.61 (CNBC), after four sessions of losses. Unless the index closes above 7,366.67, a fall to 7,181.06 is the base case.",
+    poziomy: { cena: 7265.61, opory: [7366.67, 7372.14], wsparcia: [7181.06, 7157.31] },
+    scenariusze: [
+      { typ: "spadkowy", tekst: "Bazowo spadek do 7 181,06 (minimum z 18 grudnia), a niżej do 7 157,31 (minimum z 9 grudnia).", tekst_en: "Base case: a fall to 7,181.06 (the 18 December low), and lower to 7,157.31 (the 9 December low)." },
+      { typ: "wzrostowy", tekst: "Zamknięcie dnia powyżej 7 366,67 (maksimum z 21 grudnia) unieważnia scenariusz; wyżej oporem jest 7 372,14.", tekst_en: "A daily close above 7,366.67 (the 21 December high) invalidates the setup; higher resistance is 7,372.14." }
+    ],
+    tresc: [
+      "Poprzednia analiza wzrostowa S&P 500 jest nietrafiona: 31 grudnia indeks zamknął się na 7 265,61, poniżej poziomu unieważnienia 7 301,82.",
+      "Protokół Fed pokazał, że niemal wszyscy członkowie widzą potrzebę dalszych podwyżek stóp, a zwyżka ropy podsyca obawy o inflację; tracą spółki technologiczne (Trading Economics). Indeks leży pod średnimi 50- i 100-sesyjną (7 378 i 7 541), tuż nad 20-sesyjną (7 239).",
+      "Cele 7 181,06 i 7 157,31 to minima z 18 i 9 grudnia (CNBC). Unieważnienie to maksimum 7 366,67 z 21 grudnia, a wyżej maksimum 7 372,14 z 4 grudnia."
+    ],
+    tresc_en: [
+      "The previous bullish S&P 500 analysis missed: on 31 December the index closed at 7,265.61, below the 7,301.82 invalidation level.",
+      "The Fed minutes showed almost all members see a need for further rate hikes, and the oil jump fuels inflation worries; tech stocks are falling (Trading Economics). The index is below the 50- and 100-session averages (7,378 and 7,541), just above the 20-session one (7,239).",
+      "The 7,181.06 and 7,157.31 targets are the 18 and 9 December lows (CNBC). The invalidation is the 21 December high of 7,366.67, with the 4 December high of 7,372.14 above."
+    ],
+    zrodla: [
+      { nazwa: "Trading Economics: giełda w USA (31 gru 2026)", url: "https://tradingeconomics.com/united-states/stock-market" },
+      { nazwa: "CNBC: świece dzienne S&P 500 (maksima, minima i średnie z danych wykresów na stronie)", url: "https://www.cnbc.com/quotes/.SPX" }
+    ]
+  },
+  {
     id: "2026-12-31-bitcoin", instrument: "btcusd", data: "2026-12-31", interwal: "D1",
     kierunek: "wzrostowy", ai: true, szkic: true,
     tytul: "Bitcoin powyżej 50 000, celem 53 528", tytul_en: "Bitcoin above 50,000, eyeing 53,528",
@@ -214,6 +240,7 @@ window.ANALIZY = [
     lead: "S&P 500 zamknął wigilijną sesję na 7 430,93 (CNBC), nad średnią 50-sesyjną. Dopóki indeks nie zamknie się pod 7 301,82, bazą jest wzrost do 7 515,6.",
     lead_en: "The S&P 500 closed the Christmas Eve session at 7,430.93 (CNBC), above its 50-session average. Unless the index closes below 7,301.82, a rise to 7,515.6 is the base case.",
     poziomy: { cena: 7430.93, opory: [7515.6, 7543.92], wsparcia: [7301.82, 7277.36] },
+    wynik: { status: "nietrafiona", data: "2026-12-31", komentarz: "31 gru S&P 500 zamknął się na 7 265,61, poniżej S1 7 301,82, zanim indeks doszedł do celu R1 7 515,6 (najwyżej 7 422,55 28 gru). Źródło ceny: świece dzienne CNBC.", komentarz_en: "On 31 Dec the S&P 500 closed at 7,265.61, below S1 7,301.82, before reaching the R1 target of 7,515.6 (the highest was 7,422.55 on 28 Dec). Price source: CNBC daily candles." },
     scenariusze: [
       { typ: "wzrostowy", tekst: "Bazowo wzrost do 7 515,6 (maksimum z 16 listopada), a wyżej do 7 543,92 (maksimum z 10 listopada).", tekst_en: "Base case: a rise to 7,515.6 (the 16 November high), and higher to 7,543.92 (the 10 November high)." },
       { typ: "spadkowy", tekst: "Zamknięcie dnia poniżej 7 301,82 (minimum z 23 grudnia) unieważnia scenariusz; niżej wsparciem jest 7 277,36.", tekst_en: "A daily close below 7,301.82 (the 23 December low) invalidates the setup; lower support is 7,277.36." }
